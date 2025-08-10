@@ -1,0 +1,18 @@
+{
+  "account_1": {
+    "phone_number": "+380 99 936 15 42",
+    "session_path": "sessions\\account_1"
+  },
+  "2": {
+    "phone_number": "+380 99 709 31 01",
+    "session_path": "sessions\\2"
+  },
+  "3": {
+    "phone_number": "+380 95 699 22 51",
+    "session_path": "sessions\\3"
+  },
+  "allshop": {
+    "phone_number": "+380999361603",
+    "session_path": "sessions\\allshop"
+  }
+}

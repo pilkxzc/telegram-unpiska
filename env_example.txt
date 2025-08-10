@@ -1,0 +1,5 @@
+# Telegram API credentials
+# Get these from https://my.telegram.org/apps
+# Copy this file to .env and fill in your actual credentials
+API_ID=your_api_id_here
+API_HASH=your_api_hash_here 

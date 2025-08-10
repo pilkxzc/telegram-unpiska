@@ -1,0 +1,1665 @@
+2025-08-10 19:58:53,272 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-10 19:58:55,527 - WARNING - Attempt 1 at new auth_key failed: Step 3 invalid new nonce hash
+2025-08-10 19:58:57,927 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-10 19:59:29,643 - INFO - ���� ������ �������� ��� �������: account_1
+2025-08-10 19:59:32,943 - INFO - [account_1] ������ � ������: FX PRO FOREX SIGNALS
+2025-08-10 19:59:33,062 - ERROR - [account_1] ������� ��� �������� ����� FX PRO FOREX SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:33,411 - INFO - [account_1] ������ � ������: Zlyva
+2025-08-10 19:59:33,506 - ERROR - [account_1] ������� ��� �������� ����� Zlyva: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:33,632 - INFO - [account_1] ������ � ������: Pepperstone XAUUSD Signals
+2025-08-10 19:59:33,737 - ERROR - [account_1] ������� ��� �������� ����� Pepperstone XAUUSD Signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:33,854 - INFO - [account_1] ������ � ������: META TRADER 4&5 FOREX SIGNALS
+2025-08-10 19:59:33,956 - ERROR - [account_1] ������� ��� �������� ����� META TRADER 4&5 FOREX SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:34,063 - INFO - [account_1] ������ � ������: JAI
+2025-08-10 19:59:34,171 - ERROR - [account_1] ������� ��� �������� ����� JAI: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:34,302 - INFO - [account_1] ������ � ������: Binance Killers�
+2025-08-10 19:59:34,438 - ERROR - [account_1] ������� ��� �������� ����� Binance Killers�: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:34,761 - INFO - [account_1] ������ � ������: GARY GOLD TRADER
+2025-08-10 19:59:34,864 - ERROR - [account_1] ������� ��� �������� ����� GARY GOLD TRADER: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:35,013 - INFO - [account_1] ������ � ������: Crypto Mermaids
+2025-08-10 19:59:35,143 - ERROR - [account_1] ������� ��� �������� ����� Crypto Mermaids: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:35,291 - INFO - [account_1] ������ � ������: Daniel Ramsey
+2025-08-10 19:59:35,439 - ERROR - [account_1] ������� ��� �������� ����� Daniel Ramsey: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:35,610 - INFO - [account_1] ������ � ������: Unfolded.
+2025-08-10 19:59:35,759 - ERROR - [account_1] ������� ��� �������� ����� Unfolded.: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:35,926 - INFO - [account_1] ������ � ������: What
+2025-08-10 19:59:36,054 - ERROR - [account_1] ������� ��� �������� ����� What: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:36,230 - INFO - [account_1] ������ � ������: Alex Friedman | Crypto Futures
+2025-08-10 19:59:36,356 - ERROR - [account_1] ������� ��� �������� ����� Alex Friedman | Crypto Futures: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:36,503 - INFO - [account_1] ������ � ������: CryptoSignals.Org
+2025-08-10 19:59:36,628 - ERROR - [account_1] ������� ��� �������� ����� CryptoSignals.Org: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:36,777 - INFO - [account_1] ������ � ������: Coin SignaIs
+2025-08-10 19:59:36,933 - ERROR - [account_1] ������� ��� �������� ����� Coin SignaIs: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:37,514 - INFO - [account_1] ������ � ������: BitcoinHabebeTG
+2025-08-10 19:59:37,668 - ERROR - [account_1] ������� ��� �������� ����� BitcoinHabebeTG: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:38,032 - INFO - [account_1] ������ � ������: Sergio Gold Signals!
+2025-08-10 19:59:38,096 - ERROR - [account_1] ������� ��� �������� ����� Sergio Gold Signals!: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:38,185 - INFO - [account_1] ������ � ������: FxMarshall free channel/signal
+2025-08-10 19:59:38,244 - ERROR - [account_1] ������� ��� �������� ����� FxMarshall free channel/signal: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:38,561 - INFO - [account_1] ������ � ������: PIPS30 OFFICIAL FOREX SIGNAL
+2025-08-10 19:59:38,635 - ERROR - [account_1] ������� ��� �������� ����� PIPS30 OFFICIAL FOREX SIGNAL: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:38,877 - INFO - [account_1] ������ � ������: FX GOLD XAUUSD FREE SIGNALS(free)
+2025-08-10 19:59:38,937 - ERROR - [account_1] ������� ��� �������� ����� FX GOLD XAUUSD FREE SIGNALS(free): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:39,016 - INFO - [account_1] ������ � ������: Weiss Crypto Ratings
+2025-08-10 19:59:39,075 - ERROR - [account_1] ������� ��� �������� ����� Weiss Crypto Ratings: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:39,894 - INFO - [account_1] ������ � ������: MARKRET PULSE (free signals)
+2025-08-10 19:59:39,974 - ERROR - [account_1] ������� ��� �������� ����� MARKRET PULSE (free signals): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:40,256 - INFO - [account_1] ������ � ������: The Crypto Express
+2025-08-10 19:59:40,340 - ERROR - [account_1] ������� ��� �������� ����� The Crypto Express: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:40,476 - INFO - [account_1] ������ � ������: TMC FX
+2025-08-10 19:59:40,573 - ERROR - [account_1] ������� ��� �������� ����� TMC FX: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:40,654 - INFO - [account_1] ������ � ������: TFXC SIGNALS
+2025-08-10 19:59:40,745 - ERROR - [account_1] ������� ��� �������� ����� TFXC SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:40,841 - INFO - [account_1] ������ � ������: Cornix AutoTrading signals
+2025-08-10 19:59:40,925 - ERROR - [account_1] ������� ��� �������� ����� Cornix AutoTrading signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:41,001 - INFO - [account_1] ������ � ������: FOREX BEGINNERS ACADEMY
+2025-08-10 19:59:41,063 - ERROR - [account_1] ������� ��� �������� ����� FOREX BEGINNERS ACADEMY: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:41,745 - INFO - [account_1] ������ � ������: CRYPTO MONK
+2025-08-10 19:59:41,818 - ERROR - [account_1] ������� ��� �������� ����� CRYPTO MONK: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:41,915 - INFO - [account_1] ������ � ������: Cornix AutoTrading signals
+2025-08-10 19:59:41,976 - ERROR - [account_1] ������� ��� �������� ����� Cornix AutoTrading signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:42,050 - INFO - [account_1] ������ � ������: CRYPTOGOD SIGNALS
+2025-08-10 19:59:42,110 - ERROR - [account_1] ������� ��� �������� ����� CRYPTOGOD SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:42,857 - INFO - [account_1] ������ � ������: Crypto Capo TG
+2025-08-10 19:59:42,942 - ERROR - [account_1] ������� ��� �������� ����� Crypto Capo TG: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:43,035 - INFO - [account_1] ������ � ������: CMC MARKETS FOREX SIGNALS
+2025-08-10 19:59:43,121 - ERROR - [account_1] ������� ��� �������� ����� CMC MARKETS FOREX SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:43,239 - INFO - [account_1] ������ � ������: Crude Natural Gas Forex HowToSTATA
+2025-08-10 19:59:43,344 - ERROR - [account_1] ������� ��� �������� ����� Crude Natural Gas Forex HowToSTATA: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:43,487 - INFO - [account_1] ������ � ������: GOLDEN FOREX SIGNAL
+2025-08-10 19:59:43,655 - ERROR - [account_1] ������� ��� �������� ����� GOLDEN FOREX SIGNAL: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:43,837 - INFO - [account_1] ������ � ������: VIP 99% ACCURATE SIGNALS
+2025-08-10 19:59:43,998 - ERROR - [account_1] ������� ��� �������� ����� VIP 99% ACCURATE SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:44,459 - INFO - [account_1] ������ � ������: ETF Signals Trader
+2025-08-10 19:59:44,583 - ERROR - [account_1] ������� ��� �������� ����� ETF Signals Trader: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:44,722 - INFO - [account_1] ������ � ������: PAUL GOLD HUNTER
+2025-08-10 19:59:44,828 - ERROR - [account_1] ������� ��� �������� ����� PAUL GOLD HUNTER: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:44,955 - INFO - [account_1] ������ � ������: Golden Boy Trader
+2025-08-10 19:59:45,075 - ERROR - [account_1] ������� ��� �������� ����� Golden Boy Trader: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:45,494 - INFO - [account_1] ������ � ������: FOREX GENIUS CLUB(FREE)
+2025-08-10 19:59:45,608 - ERROR - [account_1] ������� ��� �������� ����� FOREX GENIUS CLUB(FREE): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:45,718 - INFO - [account_1] ������ � ������: Weltrade and Deriv Signals
+2025-08-10 19:59:45,800 - ERROR - [account_1] ������� ��� �������� ����� Weltrade and Deriv Signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:46,169 - INFO - [account_1] ������ � ������: PAUL GOLD HUNTER
+2025-08-10 19:59:46,228 - ERROR - [account_1] ������� ��� �������� ����� PAUL GOLD HUNTER: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:46,897 - INFO - [account_1] ������ � ������: CRYPTO [BEAST] �
+2025-08-10 19:59:46,957 - ERROR - [account_1] ������� ��� �������� ����� CRYPTO [BEAST] �: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:47,036 - INFO - [account_1] ������ � ������: XAUUSD GOLD SIGNAL
+2025-08-10 19:59:47,099 - ERROR - [account_1] ������� ��� �������� ����� XAUUSD GOLD SIGNAL: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:47,176 - INFO - [account_1] ������ � ������: Wolf of Trading�
+2025-08-10 19:59:47,244 - ERROR - [account_1] ������� ��� �������� ����� Wolf of Trading�: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:47,326 - INFO - [account_1] ������ � ������: XAUUSD GOLD SIGNALS
+2025-08-10 19:59:47,389 - ERROR - [account_1] ������� ��� �������� ����� XAUUSD GOLD SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:47,466 - INFO - [account_1] ������ � ������: Exness Forex Signals
+2025-08-10 19:59:47,528 - ERROR - [account_1] ������� ��� �������� ����� Exness Forex Signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:47,609 - INFO - [account_1] ������ � ������: XAUUSD TRADING SIGNALS (free)
+2025-08-10 19:59:47,679 - ERROR - [account_1] ������� ��� �������� ����� XAUUSD TRADING SIGNALS (free): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:47,902 - INFO - [account_1] ������ � ������: GBP/JPY SIGNALS
+2025-08-10 19:59:47,964 - ERROR - [account_1] ������� ��� �������� ����� GBP/JPY SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:48,040 - INFO - [account_1] ������ � ������: Gold Forex Signals (Free)
+2025-08-10 19:59:48,106 - ERROR - [account_1] ������� ��� �������� ����� Gold Forex Signals (Free): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:48,332 - INFO - [account_1] ������ � ������: Wolf of Trading�
+2025-08-10 19:59:48,397 - ERROR - [account_1] ������� ��� �������� ����� Wolf of Trading�: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:48,617 - INFO - [account_1] ������ � ������: FOREX USOIL GOLD SIGNALS
+2025-08-10 19:59:48,680 - ERROR - [account_1] ������� ��� �������� ����� FOREX USOIL GOLD SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:48,758 - INFO - [account_1] ������ � ������: Axim Trade Signals
+2025-08-10 19:59:48,823 - ERROR - [account_1] ������� ��� �������� ����� Axim Trade Signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:48,901 - INFO - [account_1] ������ � ������: GARY GOLD TRADER
+2025-08-10 19:59:48,963 - ERROR - [account_1] ������� ��� �������� ����� GARY GOLD TRADER: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:49,040 - INFO - [account_1] ������ � ������: SYNTHETICX SIGNALS
+2025-08-10 19:59:49,099 - ERROR - [account_1] ������� ��� �������� ����� SYNTHETICX SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:49,329 - INFO - [account_1] ������ � ������: OPULENCE NETWORK
+2025-08-10 19:59:49,394 - ERROR - [account_1] ������� ��� �������� ����� OPULENCE NETWORK: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:49,616 - INFO - [account_1] ������ � ������: STARDROPE FOREX SIGNALS
+2025-08-10 19:59:49,675 - ERROR - [account_1] ������� ��� �������� ����� STARDROPE FOREX SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:49,749 - INFO - [account_1] ������ � ������: EDUCATE TO TRADE
+2025-08-10 19:59:49,812 - ERROR - [account_1] ������� ��� �������� ����� EDUCATE TO TRADE: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:50,089 - INFO - [account_1] ������ � ������: GEORGE SOROS SIGNALS
+2025-08-10 19:59:50,155 - ERROR - [account_1] ������� ��� �������� ����� GEORGE SOROS SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:50,431 - INFO - [account_1] ������ � ������: NASDAQ+US3O SIGNALS
+2025-08-10 19:59:50,578 - ERROR - [account_1] ������� ��� �������� ����� NASDAQ+US3O SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:50,726 - INFO - [account_1] ������ � ������: GOLD EMPIRE
+2025-08-10 19:59:50,849 - ERROR - [account_1] ������� ��� �������� ����� GOLD EMPIRE: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:50,989 - INFO - [account_1] ������ � ������: United Kings� Signals!
+2025-08-10 19:59:51,121 - ERROR - [account_1] ������� ��� �������� ����� United Kings� Signals!: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:51,244 - INFO - [account_1] ������ � ������: FOREX (SCALPING) KING
+2025-08-10 19:59:51,344 - ERROR - [account_1] ������� ��� �������� ����� FOREX (SCALPING) KING: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:51,494 - INFO - [account_1] ������ � ������: Bukhari Forex Academy
+2025-08-10 19:59:51,652 - ERROR - [account_1] ������� ��� �������� ����� Bukhari Forex Academy: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:51,810 - INFO - [account_1] ������ � ������: Top Gold Trading School
+2025-08-10 19:59:51,953 - ERROR - [account_1] ������� ��� �������� ����� Top Gold Trading School: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:52,117 - INFO - [account_1] ������ � ������: Octa Forex Signals Free
+2025-08-10 19:59:52,261 - ERROR - [account_1] ������� ��� �������� ����� Octa Forex Signals Free: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:52,798 - INFO - [account_1] ������ � ������: Belajar crypto
+2025-08-10 19:59:52,943 - ERROR - [account_1] ������� ��� �������� ����� Belajar crypto: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:53,337 - INFO - [account_1] ������ � ������: Neymar, Gold Trader
+2025-08-10 19:59:53,472 - ERROR - [account_1] ������� ��� �������� ����� Neymar, Gold Trader: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:53,590 - INFO - [account_1] ������ � ������: XM Trading Academy
+2025-08-10 19:59:53,691 - ERROR - [account_1] ������� ��� �������� ����� XM Trading Academy: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:54,703 - INFO - [account_1] ������ � ������: BANGRAZKA SIGNAL SWING
+2025-08-10 19:59:54,921 - ERROR - [account_1] ������� ��� �������� ����� BANGRAZKA SIGNAL SWING: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:55,111 - INFO - [account_1] ������ � ������: XAUUSD PIPS SCALPER
+2025-08-10 19:59:55,245 - ERROR - [account_1] ������� ��� �������� ����� XAUUSD PIPS SCALPER: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:56,076 - INFO - [account_1] ������ � ������: BULLDOG FOREX SIGNALS
+2025-08-10 19:59:56,136 - ERROR - [account_1] ������� ��� �������� ����� BULLDOG FOREX SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:56,218 - INFO - [account_1] ������ � ������: GOLD FOREX SIGNALS ( FREE) OFFICAL GOLD FOREX SIGNALS
+2025-08-10 19:59:56,301 - ERROR - [account_1] ������� ��� �������� ����� GOLD FOREX SIGNALS ( FREE) OFFICAL GOLD FOREX SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:56,395 - INFO - [account_1] ������ � ������: FOREX_MASTERS_SIGNALS
+2025-08-10 19:59:56,466 - ERROR - [account_1] ������� ��� �������� ����� FOREX_MASTERS_SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:56,696 - INFO - [account_1] ������ � ������: LEARN 2 TRADE FOREX
+2025-08-10 19:59:56,759 - ERROR - [account_1] ������� ��� �������� ����� LEARN 2 TRADE FOREX: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:56,835 - INFO - [account_1] ������ � ������: Killerpips Harvard Fx
+2025-08-10 19:59:56,897 - ERROR - [account_1] ������� ��� �������� ����� Killerpips Harvard Fx: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:56,974 - INFO - [account_1] ������ � ������: Hot Forex Signals Free Official
+2025-08-10 19:59:57,041 - ERROR - [account_1] ������� ��� �������� ����� Hot Forex Signals Free Official: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:57,133 - INFO - [account_1] ������ � ������: FOREX SCALPING SIGNALS OFFICIAL
+2025-08-10 19:59:57,206 - ERROR - [account_1] ������� ��� �������� ����� FOREX SCALPING SIGNALS OFFICIAL: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:57,663 - INFO - [account_1] ������ � ������: VANTAGE FOREX SIGNALS OFFICIAL
+2025-08-10 19:59:57,728 - ERROR - [account_1] ������� ��� �������� ����� VANTAGE FOREX SIGNALS OFFICIAL: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:57,820 - INFO - [account_1] ������ � ������: YOUSEFF TRADER
+2025-08-10 19:59:57,878 - ERROR - [account_1] ������� ��� �������� ����� YOUSEFF TRADER: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:58,258 - INFO - [account_1] ������ � ������: FXCM FX SIGNALS (Free)
+2025-08-10 19:59:58,327 - ERROR - [account_1] ������� ��� �������� ����� FXCM FX SIGNALS (Free): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:59,451 - INFO - [account_1] ������ � ������: Xm forex trading signals TM
+2025-08-10 19:59:59,535 - ERROR - [account_1] ������� ��� �������� ����� Xm forex trading signals TM: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:59,655 - INFO - [account_1] ������ � ������: Achik Trader T20
+2025-08-10 19:59:59,763 - ERROR - [account_1] ������� ��� �������� ����� Achik Trader T20: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 19:59:59,894 - INFO - [account_1] ������ � ������: GOLD KILLER 1000PIPS
+2025-08-10 20:00:00,011 - ERROR - [account_1] ������� ��� �������� ����� GOLD KILLER 1000PIPS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:00,165 - INFO - [account_1] ������ � ������: Arsha Capital Fokus Flip
+2025-08-10 20:00:00,313 - ERROR - [account_1] ������� ��� �������� ����� Arsha Capital Fokus Flip: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:00,881 - INFO - [account_1] ������ � ������: TRADING VIEW FX SIGNALS (FREE)
+2025-08-10 20:00:01,086 - ERROR - [account_1] ������� ��� �������� ����� TRADING VIEW FX SIGNALS (FREE): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:01,273 - INFO - [account_1] ������ � ������: SWING TRADING LAB
+2025-08-10 20:00:01,387 - ERROR - [account_1] ������� ��� �������� ����� SWING TRADING LAB: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:01,485 - INFO - [account_1] ������ � ������: TRADING CARTEL OFFICIAL
+2025-08-10 20:00:01,574 - ERROR - [account_1] ������� ��� �������� ����� TRADING CARTEL OFFICIAL: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:01,663 - INFO - [account_1] ������ � ������: PipsPeakSignals
+2025-08-10 20:00:01,725 - ERROR - [account_1] ������� ��� �������� ����� PipsPeakSignals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:01,842 - INFO - [account_1] ������ � ������: Elite Forex Traders �
+2025-08-10 20:00:01,913 - ERROR - [account_1] ������� ��� �������� ����� Elite Forex Traders �: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:01,993 - INFO - [account_1] ������ � ������: Babypips Forex Signals Official
+2025-08-10 20:00:02,054 - ERROR - [account_1] ������� ��� �������� ����� Babypips Forex Signals Official: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:02,277 - INFO - [account_1] ������ � ������: Trading Cartel Scalping
+2025-08-10 20:00:02,349 - ERROR - [account_1] ������� ��� �������� ����� Trading Cartel Scalping: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:02,428 - INFO - [account_1] ������ � ������: ANKIT GOLD MASTER
+2025-08-10 20:00:02,492 - ERROR - [account_1] ������� ��� �������� ����� ANKIT GOLD MASTER: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:02,568 - INFO - [account_1] ������ � ������: Fusion Markets Official - Forex Trade Ideas
+2025-08-10 20:00:02,631 - ERROR - [account_1] ������� ��� �������� ����� Fusion Markets Official - Forex Trade Ideas: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:02,713 - INFO - [account_1] ������ � ������: Bitorex Signals
+2025-08-10 20:00:02,779 - ERROR - [account_1] ������� ��� �������� ����� Bitorex Signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:02,862 - INFO - [account_1] ������ � ������: Forex Expert Management$
+2025-08-10 20:00:02,919 - ERROR - [account_1] ������� ��� �������� ����� Forex Expert Management$: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:00:02,951 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-10 20:00:02,951 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:00:02,959 - INFO - [account_1] ��� ��������
+2025-08-10 20:08:28,659 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-10 20:08:28,710 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:08:29,019 - INFO - Бота успішно запущено для акаунту: account_1
+2025-08-10 20:08:30,307 - INFO - [account_1] Вийшов з каналу: ꧁ Scalping kings ꧂
+2025-08-10 20:08:30,363 - ERROR - [account_1] Помилка при очищенні історії  Scalping kings : An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:30,434 - INFO - [account_1] Вийшов з каналу: 1000Pips BUILDER (FOREX_ MARKET)
+2025-08-10 20:08:30,490 - ERROR - [account_1] Помилка при очищенні історії 1000Pips BUILDER (FOREX_ MARKET): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:30,565 - INFO - [account_1] Вийшов з каналу: Thomas Kralow
+2025-08-10 20:08:30,635 - ERROR - [account_1] Помилка при очищенні історії Thomas Kralow: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:30,745 - INFO - [account_1] Вийшов з каналу: FOREX QUEEN (VIP) 👑 ®
+2025-08-10 20:08:30,843 - ERROR - [account_1] Помилка при очищенні історії FOREX QUEEN (VIP)  : An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:30,971 - INFO - [account_1] Вийшов з каналу: Neider Rivera Trader
+2025-08-10 20:08:31,076 - ERROR - [account_1] Помилка при очищенні історії Neider Rivera Trader: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:31,194 - INFO - [account_1] Вийшов з каналу: Crypto Beast
+2025-08-10 20:08:31,315 - ERROR - [account_1] Помилка при очищенні історії Crypto Beast: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:31,462 - INFO - [account_1] Вийшов з каналу: Forex.Doc by San Shone
+2025-08-10 20:08:31,596 - ERROR - [account_1] Помилка при очищенні історії Forex.Doc by San Shone: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:31,774 - INFO - [account_1] Вийшов з каналу: Yarimi University
+2025-08-10 20:08:31,959 - ERROR - [account_1] Помилка при очищенні історії Yarimi University: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:32,113 - INFO - [account_1] Вийшов з каналу: Forex Salary Connect
+2025-08-10 20:08:32,231 - ERROR - [account_1] Помилка при очищенні історії Forex Salary Connect: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:32,431 - INFO - [account_1] Вийшов з каналу: WORLD of CODES
+2025-08-10 20:08:32,570 - ERROR - [account_1] Помилка при очищенні історії WORLD of CODES: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:32,695 - INFO - [account_1] Вийшов з каналу: Bangladeshi Trader
+2025-08-10 20:08:32,856 - ERROR - [account_1] Помилка при очищенні історії Bangladeshi Trader: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:33,021 - INFO - [account_1] Вийшов з каналу: Kharitonov FX Trading (EN)
+2025-08-10 20:08:33,155 - ERROR - [account_1] Помилка при очищенні історії Kharitonov FX Trading (EN): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:33,283 - INFO - [account_1] Вийшов з каналу: ANABEL FOREX SIGNALS
+2025-08-10 20:08:33,360 - ERROR - [account_1] Помилка при очищенні історії ANABEL FOREX SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:33,471 - INFO - [account_1] Вийшов з каналу: Jenny Trades Hub
+2025-08-10 20:08:33,562 - ERROR - [account_1] Помилка при очищенні історії Jenny Trades Hub: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:33,664 - INFO - [account_1] Вийшов з каналу: WINNERS GOLDEN PIPS️️🏆
+2025-08-10 20:08:33,737 - ERROR - [account_1] Помилка при очищенні історії WINNERS GOLDEN PIPS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:33,809 - INFO - [account_1] Вийшов з каналу: 𝐀𝐉𝐀𝐘 𝐓𝐑𝐀𝐃𝐄𝐑 📈
+2025-08-10 20:08:33,879 - ERROR - [account_1] Помилка при очищенні історії Невідомий чат: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:33,969 - INFO - [account_1] Вийшов з каналу: Sksureshots Official (Quotex)
+2025-08-10 20:08:34,035 - ERROR - [account_1] Помилка при очищенні історії Sksureshots Official (Quotex): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:34,117 - INFO - [account_1] Вийшов з каналу: ForexDana Pocket Trading
+2025-08-10 20:08:34,180 - ERROR - [account_1] Помилка при очищенні історії ForexDana Pocket Trading: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:34,257 - INFO - [account_1] Вийшов з каналу: Quotex Reviews
+2025-08-10 20:08:34,316 - ERROR - [account_1] Помилка при очищенні історії Quotex Reviews: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:34,406 - INFO - [account_1] Вийшов з каналу: Trade View MENA
+2025-08-10 20:08:34,467 - ERROR - [account_1] Помилка при очищенні історії Trade View MENA: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:34,541 - INFO - [account_1] Вийшов з каналу: XM GLOBAL FOREX TRADING SIGNAL
+2025-08-10 20:08:34,617 - ERROR - [account_1] Помилка при очищенні історії XM GLOBAL FOREX TRADING SIGNAL: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:34,687 - INFO - [account_1] Вийшов з каналу: Crypto Pump Club 📈
+2025-08-10 20:08:34,743 - ERROR - [account_1] Помилка при очищенні історії Crypto Pump Club : An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:34,817 - INFO - [account_1] Вийшов з каналу: JACK | DAY TRADING
+2025-08-10 20:08:34,875 - ERROR - [account_1] Помилка при очищенні історії JACK | DAY TRADING: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:34,987 - INFO - [account_1] Вийшов з каналу: Assets EmpireX
+2025-08-10 20:08:35,042 - ERROR - [account_1] Помилка при очищенні історії Assets EmpireX: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:35,118 - INFO - [account_1] Вийшов з каналу: REVO GOLD FX
+2025-08-10 20:08:35,176 - ERROR - [account_1] Помилка при очищенні історії REVO GOLD FX: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:35,256 - INFO - [account_1] Вийшов з каналу: FBS Analytics
+2025-08-10 20:08:35,316 - ERROR - [account_1] Помилка при очищенні історії FBS Analytics: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:35,398 - INFO - [account_1] Вийшов з каналу: GOLD KILLER SCALPING
+2025-08-10 20:08:35,482 - ERROR - [account_1] Помилка при очищенні історії GOLD KILLER SCALPING: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:35,561 - INFO - [account_1] Вийшов з каналу: META TRADER 4&5 FOREX SIGNALS
+2025-08-10 20:08:35,617 - ERROR - [account_1] Помилка при очищенні історії META TRADER 4&5 FOREX SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:35,688 - INFO - [account_1] Вийшов з каналу: GOLD FOREX SIGNALS
+2025-08-10 20:08:35,744 - ERROR - [account_1] Помилка при очищенні історії GOLD FOREX SIGNALS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:35,818 - INFO - [account_1] Вийшов з каналу: آتالانتا | Atalanta
+2025-08-10 20:08:35,874 - ERROR - [account_1] Помилка при очищенні історії  | Atalanta: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:35,948 - INFO - [account_1] Вийшов з каналу: 𝐌𝐚𝐬𝐭𝐞𝐫 𝐃𝐚𝐫𝐫𝐞𝐧 𝐅𝐗
+2025-08-10 20:08:36,009 - ERROR - [account_1] Помилка при очищенні історії Невідомий чат: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:36,081 - INFO - [account_1] Вийшов з каналу: NAMANGAN UY_JOY IJARA OLDI SOTDI
+2025-08-10 20:08:36,137 - ERROR - [account_1] Помилка при очищенні історії NAMANGAN UY_JOY IJARA OLDI SOTDI: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:36,215 - INFO - [account_1] Вийшов з каналу: DeFi Million
+2025-08-10 20:08:36,273 - ERROR - [account_1] Помилка при очищенні історії DeFi Million: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:36,383 - INFO - [account_1] Вийшов з каналу: Binance Spot & FutuRes Signals
+2025-08-10 20:08:36,483 - ERROR - [account_1] Помилка при очищенні історії Binance Spot & FutuRes Signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:36,613 - INFO - [account_1] Вийшов з каналу: Evelyn Morgan | Options Trading
+2025-08-10 20:08:36,723 - ERROR - [account_1] Помилка при очищенні історії Evelyn Morgan | Options Trading: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:36,847 - INFO - [account_1] Вийшов з каналу: XenFX
+2025-08-10 20:08:36,930 - ERROR - [account_1] Помилка при очищенні історії XenFX: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:37,036 - INFO - [account_1] Вийшов з каналу: Kelvin Gold Master
+2025-08-10 20:08:37,138 - ERROR - [account_1] Помилка при очищенні історії Kelvin Gold Master: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:37,277 - INFO - [account_1] Вийшов з каналу: NOVATRADES 💎
+2025-08-10 20:08:37,406 - ERROR - [account_1] Помилка при очищенні історії NOVATRADES : An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:37,568 - INFO - [account_1] Вийшов з каналу: 🎮GAMEON PSN🎮
+2025-08-10 20:08:37,700 - ERROR - [account_1] Помилка при очищенні історії GAMEON PSN: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:37,842 - INFO - [account_1] Вийшов з каналу: KP FOREX TRADING
+2025-08-10 20:08:37,944 - ERROR - [account_1] Помилка при очищенні історії KP FOREX TRADING: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:38,093 - INFO - [account_1] Вийшов з каналу: TrippaTrading | AI trading bot
+2025-08-10 20:08:38,230 - ERROR - [account_1] Помилка при очищенні історії TrippaTrading | AI trading bot: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:38,391 - INFO - [account_1] Вийшов з каналу: Tori Trades
+2025-08-10 20:08:38,521 - ERROR - [account_1] Помилка при очищенні історії Tori Trades: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:38,693 - INFO - [account_1] Вийшов з каналу: Craig Percoco Signals
+2025-08-10 20:08:38,822 - ERROR - [account_1] Помилка при очищенні історії Craig Percoco Signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:38,991 - INFO - [account_1] Вийшов з каналу: وام فوری بدون ضامن(بانک مرکزی)/ سرمایه گذاری
+2025-08-10 20:08:39,168 - ERROR - [account_1] Помилка при очищенні історії    ( )/  : An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:39,340 - INFO - [account_1] Вийшов з каналу: DustBag Calls
+2025-08-10 20:08:39,448 - ERROR - [account_1] Помилка при очищенні історії DustBag Calls: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:39,558 - INFO - [account_1] Вийшов з каналу: Andres Garzaa
+2025-08-10 20:08:39,614 - ERROR - [account_1] Помилка при очищенні історії Andres Garzaa: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:39,689 - INFO - [account_1] Вийшов з каналу: Gold Trader Mo🤴(new)
+2025-08-10 20:08:39,750 - ERROR - [account_1] Помилка при очищенні історії Gold Trader Mo(new): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:39,827 - INFO - [account_1] Вийшов з каналу: CRIPTO 🧠 por Bernardo Pascowitch [OFICIAL]
+2025-08-10 20:08:39,886 - ERROR - [account_1] Помилка при очищенні історії CRIPTO  por Bernardo Pascowitch [OFICIAL]: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:39,959 - INFO - [account_1] Вийшов з каналу: CAPITAL TRADING ®️
+2025-08-10 20:08:40,015 - ERROR - [account_1] Помилка при очищенні історії CAPITAL TRADING : An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:40,085 - INFO - [account_1] Вийшов з каналу: 🤑EL TRADER//GAME OVER🔥
+2025-08-10 20:08:40,160 - ERROR - [account_1] Помилка при очищенні історії EL TRADER//GAME OVER: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:40,256 - INFO - [account_1] Вийшов з каналу: Javi Linares
+2025-08-10 20:08:40,315 - ERROR - [account_1] Помилка при очищенні історії Javi Linares: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:40,409 - INFO - [account_1] Вийшов з каналу: ⚡𝗙𝗜𝗥𝗘 𝗣𝗜𝗣𝗦 𝗦𝗜𝗚𝗡𝗔𝗟𝗦📈
+2025-08-10 20:08:40,481 - ERROR - [account_1] Помилка при очищенні історії Невідомий чат: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:40,580 - INFO - [account_1] Вийшов з каналу: GARY GOLD LEGACY
+2025-08-10 20:08:40,671 - ERROR - [account_1] Помилка при очищенні історії GARY GOLD LEGACY: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:40,747 - INFO - [account_1] Вийшов з каналу: Ben, Gold Trader
+2025-08-10 20:08:40,808 - ERROR - [account_1] Помилка при очищенні історії Ben, Gold Trader: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:40,885 - INFO - [account_1] Вийшов з каналу: ایرانیان برزیل (همدلی)
+2025-08-10 20:08:40,941 - ERROR - [account_1] Помилка при очищенні історії   (): An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:41,016 - INFO - [account_1] Вийшов з каналу: The Trading Geek
+2025-08-10 20:08:41,072 - ERROR - [account_1] Помилка при очищенні історії The Trading Geek: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:41,142 - INFO - [account_1] Вийшов з каналу: DUBAI GOLD SCALPERS CLUB
+2025-08-10 20:08:41,198 - ERROR - [account_1] Помилка при очищенні історії DUBAI GOLD SCALPERS CLUB: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:41,271 - INFO - [account_1] Вийшов з каналу: KNIGHTS OF GOLD AND FOREX ANALYSIS
+2025-08-10 20:08:41,327 - ERROR - [account_1] Помилка при очищенні історії KNIGHTS OF GOLD AND FOREX ANALYSIS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:41,411 - INFO - [account_1] Вийшов з каналу: Vollybal
+2025-08-10 20:08:41,466 - ERROR - [account_1] Помилка при очищенні історії Vollybal: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:41,553 - INFO - [account_1] Вийшов з каналу: کانال آهنگ کوردی
+2025-08-10 20:08:41,641 - ERROR - [account_1] Помилка при очищенні історії Невідомий чат: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:41,719 - INFO - [account_1] Вийшов з каналу: Jonny's Exclusive Trading School
+2025-08-10 20:08:41,778 - ERROR - [account_1] Помилка при очищенні історії Jonny's Exclusive Trading School: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:41,855 - INFO - [account_1] Вийшов з каналу: CryptoManiaks
+2025-08-10 20:08:41,910 - ERROR - [account_1] Помилка при очищенні історії CryptoManiaks: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:41,981 - INFO - [account_1] Вийшов з каналу: کانال شهر نایسر
+2025-08-10 20:08:42,046 - ERROR - [account_1] Помилка при очищенні історії Невідомий чат: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:42,135 - INFO - [account_1] Вийшов з каналу: آهنگ فارسی
+2025-08-10 20:08:42,199 - ERROR - [account_1] Помилка при очищенні історії Невідомий чат: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:42,287 - INFO - [account_1] Вийшов з каналу: STANDARD TRADERS
+2025-08-10 20:08:42,343 - ERROR - [account_1] Помилка при очищенні історії STANDARD TRADERS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:42,442 - INFO - [account_1] Вийшов з каналу: CHANNSANKARAN TIPS
+2025-08-10 20:08:42,525 - ERROR - [account_1] Помилка при очищенні історії CHANNSANKARAN TIPS: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:42,632 - INFO - [account_1] Вийшов з каналу: Zenpn
+2025-08-10 20:08:42,719 - ERROR - [account_1] Помилка при очищенні історії Zenpn: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:42,817 - INFO - [account_1] Вийшов з каналу: Goldsignal.io
+2025-08-10 20:08:42,873 - ERROR - [account_1] Помилка при очищенні історії Goldsignal.io: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:42,945 - INFO - [account_1] Вийшов з каналу: Goldsignal.io📈
+2025-08-10 20:08:43,005 - ERROR - [account_1] Помилка при очищенні історії Goldsignal.io: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:43,079 - INFO - [account_1] Вийшов з каналу: META5 TRADE📈
+2025-08-10 20:08:43,134 - ERROR - [account_1] Помилка при очищенні історії META5 TRADE: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:43,217 - INFO - [account_1] Вийшов з каналу: META5 EXCLUSIVE TRADE
+2025-08-10 20:08:43,273 - ERROR - [account_1] Помилка при очищенні історії META5 EXCLUSIVE TRADE: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:43,360 - INFO - [account_1] Вийшов з каналу: Exness Forex Signals
+2025-08-10 20:08:43,439 - ERROR - [account_1] Помилка при очищенні історії Exness Forex Signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:43,530 - INFO - [account_1] Вийшов з каналу: Rajabanks
+2025-08-10 20:08:43,588 - ERROR - [account_1] Помилка при очищенні історії Rajabanks: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:43,676 - INFO - [account_1] Вийшов з каналу: Fxalexg
+2025-08-10 20:08:43,735 - ERROR - [account_1] Помилка при очищенні історії Fxalexg: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:43,805 - INFO - [account_1] Вийшов з каналу: Nourtrades
+2025-08-10 20:08:43,872 - ERROR - [account_1] Помилка при очищенні історії Nourtrades: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:43,951 - INFO - [account_1] Вийшов з каналу: Ben Gold Trader
+2025-08-10 20:08:44,013 - ERROR - [account_1] Помилка при очищенні історії Ben Gold Trader: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:44,097 - INFO - [account_1] Вийшов з каналу: RLinda Trading
+2025-08-10 20:08:44,162 - ERROR - [account_1] Помилка при очищенні історії RLinda Trading: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:44,256 - INFO - [account_1] Вийшов з каналу: 𝐌𝐀𝐌𝐁𝐀 𝐅𝐗 𝐒𝐈𝐆𝐍𝐀𝐋𝐒 ®
+2025-08-10 20:08:44,323 - ERROR - [account_1] Помилка при очищенні історії Невідомий чат: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:44,415 - INFO - [account_1] Вийшов з каналу: Jduntrades
+2025-08-10 20:08:44,487 - ERROR - [account_1] Помилка при очищенні історії Jduntrades: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:44,579 - INFO - [account_1] Вийшов з каналу: DTI | Lamboraul 💎
+2025-08-10 20:08:44,635 - ERROR - [account_1] Помилка при очищенні історії DTI | Lamboraul : An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:44,717 - INFO - [account_1] Вийшов з каналу: 𝐁𝐓𝐂𝐔𝐒𝐃 𝐄𝐓𝐇𝐔𝐒𝐃 𝐆𝐁𝐏𝐉𝐏𝐘 𝐔𝐒𝐃𝐉𝐏𝐘 𝐔𝐒𝟑𝟎
+2025-08-10 20:08:44,778 - ERROR - [account_1] Помилка при очищенні історії Невідомий чат: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:44,854 - INFO - [account_1] Вийшов з каналу: Auto trade forex lord 👽💣|ربات اتو ترید فارکس لورد کریپتو|forex/gold /فارکس/سیگنال فارکس/سیگنال طلا
+2025-08-10 20:08:44,944 - ERROR - [account_1] Помилка при очищенні історії Auto trade forex lord |     |forex/gold // / : An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:45,057 - INFO - [account_1] Вийшов з каналу: Eaconomy signals
+2025-08-10 20:08:45,138 - ERROR - [account_1] Помилка при очищенні історії Eaconomy signals: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:45,300 - INFO - [account_1] Вийшов з каналу: METRICKZ GOLD TRADER
+2025-08-10 20:08:45,421 - ERROR - [account_1] Помилка при очищенні історії METRICKZ GOLD TRADER: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:45,558 - INFO - [account_1] Вийшов з каналу: Green_Trader’s 💸
+2025-08-10 20:08:45,673 - ERROR - [account_1] Помилка при очищенні історії Green_Traders : An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:45,846 - INFO - [account_1] Вийшов з каналу: GOLDHUNTER🦁| PAUL FX 🇳🇱.
+2025-08-10 20:08:46,001 - ERROR - [account_1] Помилка при очищенні історії GOLDHUNTER| PAUL FX .: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:46,152 - INFO - [account_1] Вийшов з каналу: PIPS RADAR
+2025-08-10 20:08:46,275 - ERROR - [account_1] Помилка при очищенні історії PIPS RADAR: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:46,450 - INFO - [account_1] Вийшов з каналу: Gobal fx signal
+2025-08-10 20:08:46,572 - ERROR - [account_1] Помилка при очищенні історії Gobal fx signal: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:46,706 - INFO - [account_1] Вийшов з каналу: Cryptotoy
+2025-08-10 20:08:46,808 - ERROR - [account_1] Помилка при очищенні історії Cryptotoy: An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:46,931 - INFO - [account_1] Вийшов з каналу: Funny 😂 kulgili 🤣
+2025-08-10 20:08:47,028 - ERROR - [account_1] Помилка при очищенні історії Funny  kulgili : An invalid Peer was used. Make sure to pass the right peer type and that the value is valid (for instance, bots cannot start conversations) (caused by DeleteHistoryRequest)
+2025-08-10 20:08:47,142 - INFO - [account_1] Вийшов з каналу: GOLD PRO TRADER ™️🔝
+2025-08-10 20:08:47,188 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-10 20:08:47,188 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:08:47,206 - INFO - [account_1] Бот зупинено
+2025-08-10 20:11:13,863 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-10 20:11:13,911 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:11:14,196 - INFO - Бота успішно запущено для акаунту: account_1
+2025-08-10 20:11:15,161 - INFO - [account_1] Вийшов з каналу: Alex Friedman | Crypto Signals
+2025-08-10 20:11:15,236 - INFO - [account_1] Вийшов з каналу: STANDARD TRADERS
+2025-08-10 20:11:15,327 - INFO - [account_1] Вийшов з каналу: BEST FOREX GOLD SIGNALS🎗️
+2025-08-10 20:11:15,407 - INFO - [account_1] Вийшов з каналу: R. Linda Trading
+2025-08-10 20:11:15,493 - INFO - [account_1] Вийшов з каналу: PIPSWIN FOREX SIGNALS [Free] 🔔🏅
+2025-08-10 20:11:15,569 - INFO - [account_1] Вийшов з каналу: BTCUSD GOLD XUAUSD SIGNALS
+2025-08-10 20:11:15,653 - INFO - [account_1] Вийшов з каналу: HABBY fOREX ACAdEMy
+2025-08-10 20:11:15,725 - INFO - [account_1] Вийшов з каналу: ONLY PROFIT ACADEMY 📊™️
+2025-08-10 20:11:15,797 - INFO - [account_1] Вийшов з каналу: Gold signals forex
+2025-08-10 20:11:15,879 - INFO - [account_1] Вийшов з каналу: FX HUNTER’S KAWUMBI CHART MASTERY✍️
+2025-08-10 20:11:15,956 - INFO - [account_1] Вийшов з каналу: Academy Scalpers Fx
+2025-08-10 20:11:16,033 - INFO - [account_1] Вийшов з каналу: 𝐓𝐑𝐀𝐃𝐄𝐖𝐈𝐒𝐄 𝐅𝐎𝐑𝐄𝐗 📊
+2025-08-10 20:11:16,101 - INFO - [account_1] Вийшов з каналу: Stonks FX 🇪🇺🇦🇺
+2025-08-10 20:11:16,194 - INFO - [account_1] Вийшов з каналу: US30 DOW JONES 🇺🇸
+2025-08-10 20:11:16,264 - INFO - [account_1] Вийшов з каналу: ☾♱𝖆𝖘𝖍𝖇𝖔𝖗𝖓♱
+2025-08-10 20:11:16,340 - INFO - [account_1] Вийшов з каналу: اخبار دانشگاه غیر انتفاعی خیام
+2025-08-10 20:11:16,410 - INFO - [account_1] Вийшов з каналу: CALLISTO FX
+2025-08-10 20:11:16,490 - INFO - [account_1] Вийшов з каналу: ARRTRADE UMUM (NEW CH)
+2025-08-10 20:11:16,566 - INFO - [account_1] Вийшов з каналу: RUDY BANK INDICATOR
+2025-08-10 20:11:16,636 - INFO - [account_1] Вийшов з каналу: سەکۆی میدیای یەکێتی
+2025-08-10 20:11:16,708 - INFO - [account_1] Вийшов з каналу: DEEPAK WADHWA OFFICIAL™
+2025-08-10 20:11:16,788 - INFO - [account_1] Вийшов з каналу: THE FOREX COMPLEX
+2025-08-10 20:11:16,864 - INFO - [account_1] Вийшов з каналу: PLUTO FX SIGNALS
+2025-08-10 20:11:16,934 - INFO - [account_1] Вийшов з каналу: The Trading Geek
+2025-08-10 20:11:17,012 - INFO - [account_1] Вийшов з каналу: Gold Trader Sunny 🏆
+2025-08-10 20:11:17,093 - INFO - [account_1] Вийшов з каналу: HUGO TRADER™
+2025-08-10 20:11:17,161 - INFO - [account_1] Вийшов з каналу: GOLD DADDY HENRY
+2025-08-10 20:11:17,232 - INFO - [account_1] Вийшов з каналу: ICT TRADERS CHANNAL
+2025-08-10 20:11:17,304 - INFO - [account_1] Вийшов з каналу: Earn Extra Income | 🇮🇳🇼🇸🇬🇧🇱🇷
+2025-08-10 20:11:17,400 - INFO - [account_1] Вийшов з каналу: SKY EXCHANGE CRYPTO
+2025-08-10 20:11:17,477 - INFO - [account_1] Вийшов з каналу: Trader / CEO Araucaria Investments
+2025-08-10 20:11:17,553 - INFO - [account_1] Вийшов з каналу: TestDaF | Deutsch 🇩🇪
+2025-08-10 20:11:17,625 - INFO - [account_1] Вийшов з каналу: 𝑷𝒊𝒙 𝑬𝒂𝒓𝒏
+2025-08-10 20:11:17,699 - INFO - [account_1] Вийшов з каналу: TMA OFFICIAL®
+2025-08-10 20:11:17,775 - INFO - [account_1] Вийшов з каналу: UK TRADING ACADEMY
+2025-08-10 20:11:17,851 - INFO - [account_1] Вийшов з каналу: Verified Crypto Traders ®
+2025-08-10 20:11:17,925 - INFO - [account_1] Вийшов з каналу: Alex Gold Killer
+2025-08-10 20:11:18,012 - INFO - [account_1] Вийшов з каналу: Coin Signals
+2025-08-10 20:11:18,087 - INFO - [account_1] Вийшов з каналу: XNESS AOREX USDT
+2025-08-10 20:11:18,156 - INFO - [account_1] Вийшов з каналу: MambaFx Trading
+2025-08-10 20:11:18,230 - INFO - [account_1] Вийшов з каналу: FXStreet Forex Signals
+2025-08-10 20:11:18,318 - INFO - [account_1] Вийшов з каналу: KOJOFOREX COMMUNITY 📈📉
+2025-08-10 20:11:18,412 - INFO - [account_1] Вийшов з каналу: King James FX
+2025-08-10 20:11:18,494 - INFO - [account_1] Вийшов з каналу: Premier بالعربي | Pro Trading Signals
+2025-08-10 20:11:18,570 - INFO - [account_1] Вийшов з каналу: XAUUD SINGNAL EXPERT
+2025-08-10 20:11:18,640 - INFO - [account_1] Вийшов з каналу: XAUUSD PIPS KILLER 🔥
+2025-08-10 20:11:18,715 - INFO - [account_1] Вийшов з каналу: AHSIN FX
+2025-08-10 20:11:18,798 - INFO - [account_1] Вийшов з каналу: SuperTrades Academy Free👨‍💻
+2025-08-10 20:11:18,862 - INFO - [account_1] Вийшов з каналу: ELITE SIGNALS
+2025-08-10 20:11:18,943 - INFO - [account_1] Вийшов з каналу: GBPUSD FOREX SIGNAL
+2025-08-10 20:11:19,022 - INFO - [account_1] Вийшов з каналу: BTCUSD EURUSD FOREX SIGNAL
+2025-08-10 20:11:19,098 - INFO - [account_1] Вийшов з каналу: 𝖫𝖾𝗀𝖺𝖼𝗒 𝖯𝗋𝗈 𝖳𝗋𝖺𝖽𝖾𝗋𝗌 FX
+2025-08-10 20:11:19,169 - INFO - [account_1] Вийшов з каналу: TRADEWISE FOREX📊
+2025-08-10 20:11:19,245 - INFO - [account_1] Вийшов з каналу: 𝙅𝙊𝙉𝙉𝘼𝙎𝙏𝙍𝘼𝘿𝙀𝙎 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇™️
+2025-08-10 20:11:19,323 - INFO - [account_1] Вийшов з каналу: Forex GDP - Free Signals
+2025-08-10 20:11:19,392 - INFO - [account_1] Вийшов з каналу: چشم انداز فاز10پردیس (کوی الهیه)💰💵🏫
+2025-08-10 20:11:19,472 - INFO - [account_1] Вийшов з каналу: 𝗙𝗢𝗥𝗘𝗫 𝗙𝗨𝗥𝗬 𝗘𝗔 𝗥𝗢𝗕𝗢𝗧 📈
+2025-08-10 20:11:19,552 - INFO - [account_1] Вийшов з каналу: FlippaTrading | AI Trading Bot
+2025-08-10 20:11:19,650 - INFO - [account_1] Вийшов з каналу: FX GOLD XAUUSD FREE SIGNALS
+2025-08-10 20:11:19,725 - INFO - [account_1] Вийшов з каналу: Alpha Gold Machine 🇲🇾
+2025-08-10 20:11:19,824 - INFO - [account_1] Вийшов з каналу: Turbo Traders International ⚡️
+2025-08-10 20:11:19,885 - INFO - [account_1] Вийшов з каналу: Nazirov FX
+2025-08-10 20:11:19,976 - INFO - [account_1] Вийшов з каналу: BRB FX
+2025-08-10 20:11:20,045 - INFO - [account_1] Вийшов з каналу: PTJG Free Trading Signals⚡️
+2025-08-10 20:11:20,118 - INFO - [account_1] Вийшов з каналу: BCCI FATHER
+2025-08-10 20:11:20,192 - INFO - [account_1] Вийшов з каналу: Offer Brothers
+2025-08-10 20:11:20,273 - INFO - [account_1] Вийшов з каналу: (GOLD) إشارات فوركس عربية مجانية
+2025-08-10 20:11:20,351 - INFO - [account_1] Вийшов з каналу: Forex Hepa
+2025-08-10 20:11:20,430 - INFO - [account_1] Вийшов з каналу: آهنگ کرمانشاهی🎵
+2025-08-10 20:11:20,499 - INFO - [account_1] Вийшов з каналу: 𝐌𝐫 𝐂𝐡𝐞𝐫𝐫𝐲 𝐆𝐨𝐥𝐝 𝐒𝐢𝐠𝐧𝐚𝐥𝐬
+2025-08-10 20:11:20,570 - INFO - [account_1] Вийшов з каналу: 𝙑𝙖𝙣𝙘𝙚 𝙁𝙓
+2025-08-10 20:11:20,640 - INFO - [account_1] Вийшов з каналу: ازدواج موقت و صیغه حلال
+2025-08-10 20:11:20,715 - INFO - [account_1] Вийшов з каналу: BINANCE CRYPTO CURRENCY TRADING
+2025-08-10 20:11:20,790 - INFO - [account_1] Вийшов з каналу: 𝑻𝑯𝑬 𝑮𝑯𝑶𝑺𝑻 MENTOR
+2025-08-10 20:11:20,915 - INFO - [account_1] Вийшов з каналу: DOCTOR PIPS OFFICIAL
+2025-08-10 20:11:20,990 - INFO - [account_1] Вийшов з каналу: husu tech
+2025-08-10 20:11:21,065 - INFO - [account_1] Вийшов з каналу: GOLD MARKET ANALYSIS
+2025-08-10 20:11:21,137 - INFO - [account_1] Вийшов з каналу: شیک شو (همدان)
+2025-08-10 20:11:21,209 - INFO - [account_1] Вийшов з каналу: Lewis Kelly Forex Signals
+2025-08-10 20:11:21,342 - INFO - [account_1] Вийшов з каналу: H.E. Justin Sun
+2025-08-10 20:11:21,409 - INFO - [account_1] Вийшов з каналу: Crypto Universe
+2025-08-10 20:11:21,486 - INFO - [account_1] Вийшов з каналу: AayushBazzigarmalik
+2025-08-10 20:11:21,578 - INFO - [account_1] Вийшов з каналу: Fibo Fullmargin
+2025-08-10 20:11:21,646 - INFO - [account_1] Вийшов з каналу: Colour trading loss recover 📈
+2025-08-10 20:11:21,733 - INFO - [account_1] Вийшов з каналу: 🔱🦈CAZADORES DE PIPS 🔱🦈
+2025-08-10 20:11:21,810 - INFO - [account_1] Вийшов з каналу: GoldTeam TRADING 🏆
+2025-08-10 20:11:21,897 - INFO - [account_1] Вийшов з каналу: Sureshot FX 🎯
+2025-08-10 20:11:21,973 - INFO - [account_1] Вийшов з каналу: UK ALPARI TRADERS (OFFICIAL)®
+2025-08-10 20:11:22,043 - INFO - [account_1] Вийшов з каналу: Jorgon Gold Hunter
+2025-08-10 20:11:22,115 - INFO - [account_1] Вийшов з каналу: ANN Zerofloat 🇵🇸
+2025-08-10 20:11:22,192 - INFO - [account_1] Вийшов з каналу: Forexpipgain📈💸
+2025-08-10 20:11:22,279 - INFO - [account_1] Вийшов з каналу: JASON NOAH FX
+2025-08-10 20:11:22,351 - INFO - [account_1] Вийшов з каналу: Crypto Navigator
+2025-08-10 20:11:22,428 - INFO - [account_1] Вийшов з каналу: Coin Signals®
+2025-08-10 20:11:22,503 - INFO - [account_1] Вийшов з каналу: Tiago Goetten - TELEGRAM OFICIAL
+2025-08-10 20:11:22,580 - INFO - [account_1] Вийшов з каналу: STOXIOFOREX|COMMUNlTY™️📉📈
+2025-08-10 20:11:22,647 - INFO - [account_1] Вийшов з каналу: 𝗣𝗖𝗡𝗘𝗦𝗧𝗨𝗭 🖥
+2025-08-10 20:11:22,722 - INFO - [account_1] Вийшов з каналу: Forex premium signals FX (Free)
+2025-08-10 20:11:22,805 - INFO - [account_1] Вийшов з каналу: Shree book 24*7
+2025-08-10 20:11:22,886 - INFO - [account_1] Вийшов з каналу: 𝑷𝒍𝒂𝒏𝒕 𝑴𝒖𝒔𝒊𝒄
+2025-08-10 20:11:22,970 - INFO - [account_1] Вийшов з каналу: Natiy creative.com
+2025-08-10 20:11:23,041 - INFO - [account_1] Вийшов з каналу: HoldKeyz Services
+2025-08-10 20:11:23,114 - INFO - [account_1] Вийшов з каналу: FOREX LEAGUE TRADING AND INVESTMENT
+2025-08-10 20:11:23,187 - INFO - [account_1] Вийшов з каналу: [[ ایده کار و پولسازی با گوشی ]]
+2025-08-10 20:11:23,261 - INFO - [account_1] Вийшов з каналу: Wolf of Trading® Signals
+2025-08-10 20:11:23,339 - INFO - [account_1] Вийшов з каналу: Gold Pro Trader
+2025-08-10 20:11:23,427 - INFO - [account_1] Вийшов з каналу: v2ray
+2025-08-10 20:11:23,499 - INFO - [account_1] Вийшов з каналу: FX GOLD XAUUSD FREE SIGNAL
+2025-08-10 20:11:23,578 - INFO - [account_1] Вийшов з каналу: SAVAGE FX FREE COMMUNITY
+2025-08-10 20:11:23,645 - INFO - [account_1] Вийшов з каналу: GARY GOLD LEGACY
+2025-08-10 20:11:23,740 - INFO - [account_1] Вийшов з каналу: USDJPY EURUSD AUDUSD USDCAD
+2025-08-10 20:11:23,809 - INFO - [account_1] Вийшов з каналу: Pine Trades Free Signals
+2025-08-10 20:11:23,883 - INFO - [account_1] Вийшов з каналу: Bernd Skorupinski - Online Trading Campus
+2025-08-10 20:11:23,956 - INFO - [account_1] Вийшов з каналу: Scarface Trades
+2025-08-10 20:11:24,031 - INFO - [account_1] Вийшов з каналу: DIGITAL_ACADEMY_SIRDARYO
+2025-08-10 20:11:24,099 - INFO - [account_1] Вийшов з каналу: Bybit ®️(Future/Spot)
+2025-08-10 20:11:24,175 - INFO - [account_1] Вийшов з каналу: (𝐌𝐘𝐂𝐇𝐀𝐋) 𝐆𝐎𝐋𝐃 𝐊𝐈𝐋𝐋𝐄𝐑
+2025-08-10 20:11:24,253 - INFO - [account_1] Вийшов з каналу: جعل کارنامه کنکور / امتحان نهایی / ادیت کارنامه / فتوشاپ / جعل اسناد / نوبیتکس / جعل اسناد کارنامه جعلی
+2025-08-10 20:11:24,324 - INFO - [account_1] Вийшов з каналу: 𝗧𝗵𝗲 𝗙𝗼𝗿𝗲𝘅 𝗖𝗼𝗺𝗽𝗹𝗲𝘅
+2025-08-10 20:11:24,400 - INFO - [account_1] Вийшов з каналу: USH COMMUNITY OF TRADERS📊
+2025-08-10 20:11:24,480 - INFO - [account_1] Вийшов з каналу: amad ck tak jaga mm
+2025-08-10 20:11:24,565 - INFO - [account_1] Вийшов з каналу: خبير الأوبشن (أبو ديما)
+2025-08-10 20:11:24,647 - INFO - [account_1] Вийшов з каналу: GOLD TRADER SHIRLEY 🫅 (NEW)
+2025-08-10 20:11:24,744 - INFO - [account_1] Вийшов з каналу: MyFlashTrading
+2025-08-10 20:11:24,840 - INFO - [account_1] Вийшов з каналу: United Kings™ Signals!
+2025-08-10 20:11:24,918 - INFO - [account_1] Вийшов з каналу: GARY GOLD LEGACY
+2025-08-10 20:11:24,993 - INFO - [account_1] Вийшов з каналу: 💠 Sure Shot Forex 💠
+2025-08-10 20:11:25,069 - INFO - [account_1] Вийшов з каналу: Ben, Gold Trader
+2025-08-10 20:11:25,143 - INFO - [account_1] Вийшов з каналу: پابجی
+2025-08-10 20:11:25,221 - INFO - [account_1] Вийшов з каналу: 𝟙𝟘𝟘𝟘𝕡𝕚𝕡 𝔹𝕌𝕀𝕃𝔻𝔼ℝ
+2025-08-10 20:11:25,295 - INFO - [account_1] Вийшов з каналу: 𝓑𝓮𝓪𝓾𝓽𝔂 𝓼𝓱𝓸𝓹 💅🏻🌝🎀
+2025-08-10 20:11:25,380 - INFO - [account_1] Вийшов з каналу: 👩🏻‍💻Hellena Trade Forecasts & Signals
+2025-08-10 20:11:25,483 - INFO - [account_1] Вийшов з каналу: Fixed Master Tips️️
+2025-08-10 20:11:25,559 - INFO - [account_1] Вийшов з каналу: Hema
+2025-08-10 20:11:25,638 - INFO - [account_1] Вийшов з каналу: علی احمدیانی💎
+2025-08-10 20:11:25,709 - INFO - [account_1] Вийшов з каналу: فرشاد امینی♥️
+2025-08-10 20:11:25,784 - INFO - [account_1] Вийшов з каналу: آوات بوکانی♥️💣
+2025-08-10 20:11:25,858 - INFO - [account_1] Вийшов з каналу: كابوس⚡تسريب🥷 [ الرسمية ]
+2025-08-10 20:11:25,941 - INFO - [account_1] Вийшов з каналу: زینب صفدری | روانشناسی
+2025-08-10 20:11:26,026 - INFO - [account_1] Вийшов з каналу: FOREX SIGNALS DAILY 📈
+2025-08-10 20:11:26,099 - INFO - [account_1] Вийшов з каналу: Aladine trading
+2025-08-10 20:11:26,180 - INFO - [account_1] Вийшов з каналу: Namangan Uy oldi soti
+2025-08-10 20:11:26,254 - INFO - [account_1] Вийшов з каналу: CasinoRoots/LiveStyle
+2025-08-10 20:11:26,326 - INFO - [account_1] Вийшов з каналу: Membersgram - Boost Telegram Channel & Group
+2025-08-10 20:11:26,400 - INFO - [account_1] Вийшов з каналу: Bexchange 💸💰
+2025-08-10 20:11:26,470 - INFO - [account_1] Вийшов з каналу: የኢትዮጵያ ፓስፖርት
+2025-08-10 20:11:26,562 - INFO - [account_1] Вийшов з каналу: TRADEPEX
+2025-08-10 20:11:26,638 - INFO - [account_1] Вийшов з каналу: TRADEPEK
+2025-08-10 20:11:26,711 - INFO - [account_1] Вийшов з каналу: دیجی بنیامین/ Dj beni ریمیکس/پادکست
+2025-08-10 20:11:26,785 - INFO - [account_1] Вийшов з каналу: Xwaves call
+2025-08-10 20:11:26,863 - INFO - [account_1] Вийшов з каналу: Flight Tickets USA ✈️ 🛫 🛬
+2025-08-10 20:11:26,931 - INFO - [account_1] Вийшов з каналу: 🦋آرایشی‌مراقبتی‌هستی‌
+2025-08-10 20:11:27,007 - INFO - [account_1] Вийшов з каналу: KeyvanMir
+2025-08-10 20:11:27,079 - INFO - [account_1] Вийшов з каналу: BradPitt Lovers
+2025-08-10 20:11:27,151 - INFO - [account_1] Вийшов з каналу: AME TECH SOLUTION
+2025-08-10 20:11:27,228 - INFO - [account_1] Вийшов з каналу: Severance Season 2
+2025-08-10 20:11:27,299 - INFO - [account_1] Вийшов з каналу: CoinMaster ®
+2025-08-10 20:11:27,377 - INFO - [account_1] Вийшов з каналу: INTERACTIVE BROKERS
+2025-08-10 20:11:27,377 - WARNING - [account_1] Не вдалося вийти з групи: Cannot cast InputPeerChat to any kind of InputChannel.
+2025-08-10 20:11:27,449 - INFO - [account_1] Вийшов з каналу: CRYPTOSYSTEM
+2025-08-10 20:11:27,531 - INFO - [account_1] Вийшов з каналу: Tiznet|تیزنت
+2025-08-10 20:11:27,601 - INFO - [account_1] Вийшов з каналу: Sparkzxc
+2025-08-10 20:11:27,677 - INFO - [account_1] Вийшов з каналу: پارچه سرای آلان
+2025-08-10 20:11:27,757 - INFO - [account_1] Вийшов з каналу: لینک چنل های میلاد وینستون
+2025-08-10 20:11:27,832 - INFO - [account_1] Вийшов з каналу: BETCORE
+2025-08-10 20:11:27,908 - INFO - [account_1] Вийшов з каналу: BETMART
+2025-08-10 20:11:27,979 - INFO - [account_1] Вийшов з каналу: RAVEN Signals Pro
+2025-08-10 20:11:28,059 - INFO - [account_1] Вийшов з каналу: Forex GDP
+2025-08-10 20:11:28,059 - INFO - [account_1] Операція завершена: вийшов з 167 каналів, 0 груп, оброблено 192 діалогів, помилок: 0
+2025-08-10 20:11:28,062 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-10 20:11:28,063 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:11:28,068 - INFO - [account_1] Бот зупинено
+2025-08-10 20:12:25,070 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-10 20:12:26,571 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:12:37,640 - INFO - Бота успішно запущено для акаунту: 2
+2025-08-10 20:12:38,243 - INFO - [2] Вийшов з каналу: Zlyva
+2025-08-10 20:12:38,342 - INFO - [2] Вийшов з каналу: BETCORE
+2025-08-10 20:12:38,452 - INFO - [2] Вийшов з каналу: BETMART
+2025-08-10 20:12:38,560 - INFO - [2] Вийшов з каналу: Forex GDP
+2025-08-10 20:12:38,644 - INFO - [2] Вийшов з каналу: LOAN BTC RECEIVED
+2025-08-10 20:12:38,748 - INFO - [2] Вийшов з каналу: PAY AFTER ለሁሉም🇪🇹
+2025-08-10 20:12:38,749 - INFO - [2] Операція завершена: вийшов з 6 каналів, 0 груп, оброблено 249 діалогів, помилок: 0
+2025-08-10 20:12:38,750 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-10 20:12:38,751 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:12:38,756 - INFO - [2] Бот зупинено
+2025-08-10 20:16:00,709 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-10 20:16:02,671 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:16:18,014 - INFO - Бота успішно запущено для акаунту: 3
+2025-08-10 20:16:20,580 - INFO - [3] Вийшов з каналу: Baza Ambosadora💦
+2025-08-10 20:16:20,662 - INFO - [3] Вийшов з каналу: Куми❤️❤️❤️
+2025-08-10 20:16:20,747 - INFO - [3] Вийшов з каналу: Zlyva
+2025-08-10 20:16:20,820 - INFO - [3] Вийшов з каналу: omid
+2025-08-10 20:16:20,914 - INFO - [3] Вийшов з каналу: ရည်းစားရှာမယ် စကားပြောမယ်
+2025-08-10 20:16:21,005 - INFO - [3] Вийшов з каналу: [[ گروه قزوین گپ Qazvin ]]
+2025-08-10 20:16:21,081 - INFO - [3] Вийшов з каналу: به وقت ديوانگى
+2025-08-10 20:16:21,153 - INFO - [3] Вийшов з каналу: SOVEREIGNS 👑
+2025-08-10 20:16:21,240 - INFO - [3] Вийшов з каналу: ☣️❤️‍🔥چت کده ایران ☣️❤️‍🔥
+2025-08-10 20:16:21,388 - INFO - [3] Вийшов з каналу: Premium Investment and Signals
+2025-08-10 20:16:21,507 - INFO - [3] Вийшов з каналу: Футурум Чат
+2025-08-10 20:16:21,598 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-10 20:16:21,598 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:16:21,609 - INFO - [3] Бот зупинено
+2025-08-10 20:17:00,584 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-10 20:17:00,634 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:17:00,933 - INFO - Бота успішно запущено для акаунту: 3
+2025-08-10 20:17:03,421 - INFO - [3] Вийшов з каналу: Gʻijduvonda eʼlon bering
+2025-08-10 20:17:03,499 - INFO - [3] Вийшов з каналу: Futurum Chat
+2025-08-10 20:17:03,578 - INFO - [3] Вийшов з каналу: ترول فوتبال | Troll Football
+2025-08-10 20:17:03,650 - INFO - [3] Вийшов з каналу: Forex Scalping Signals (Free)🚀
+2025-08-10 20:17:03,726 - INFO - [3] Вийшов з каналу: BINANCE CRYPTO BULL ® 🌎 Free (Crypto Future|spot Signals) Trading signals
+2025-08-10 20:17:03,823 - INFO - [3] Вийшов з каналу: BOOM ACCESS LIMITED INVESTMENT COMPANY🇹🇯🇨🇭🇸🇱🇷🇼🇵🇱🇷🇸🇸🇸🇹🇷🇦🇫🇺🇸🇸🇾🇸🇩🇸🇸🇵🇷🇵🇦🇳
+2025-08-10 20:17:03,931 - INFO - [3] Вийшов з каналу: Magic Trader Signals
+2025-08-10 20:17:04,022 - INFO - [3] Вийшов з каналу: MCLEAN’S FX TRADING📉📈
+2025-08-10 20:17:04,098 - INFO - [3] Вийшов з каналу: ꧁ Scalping kings ꧂
+2025-08-10 20:17:04,171 - INFO - [3] Вийшов з каналу: Arixander X
+2025-08-10 20:17:04,254 - INFO - [3] Вийшов з каналу: Forexpipgrabber
+2025-08-10 20:17:04,330 - INFO - [3] Вийшов з каналу: FxProfitSignals
+2025-08-10 20:17:04,408 - INFO - [3] Вийшов з каналу: PipXpert - Forex Signals
+2025-08-10 20:17:04,489 - INFO - [3] Вийшов з каналу: FOREXFARO | SIGNALS & ANALYSIS
+2025-08-10 20:17:04,567 - INFO - [3] Вийшов з каналу: Forexero - Forex Signals
+2025-08-10 20:17:04,647 - INFO - [3] Вийшов з каналу: Exness trading team
+2025-08-10 20:17:04,728 - INFO - [3] Вийшов з каналу: Manara Trade ideas & Sessions™
+2025-08-10 20:17:04,801 - INFO - [3] Вийшов з каналу: Forex GDP
+2025-08-10 20:17:04,873 - INFO - [3] Вийшов з каналу: Forex GDP - Free Signals
+2025-08-10 20:17:04,941 - INFO - [3] Вийшов з каналу: ManaraFX Trading Signals 📈
+2025-08-10 20:17:05,012 - INFO - [3] Вийшов з каналу: BEYOND | Futures Signals
+2025-08-10 20:17:05,097 - INFO - [3] Вийшов з каналу: ManaraFX Trading Signals 📊
+2025-08-10 20:17:05,172 - INFO - [3] Вийшов з каналу: GOLD XAUUSD ANALYSIS
+2025-08-10 20:17:05,260 - INFO - [3] Вийшов з каналу: Maizane derivative trading signal
+2025-08-10 20:17:05,363 - INFO - [3] Вийшов з каналу: APLGO BILAN YANGI HAYOT BOSHLANG
+2025-08-10 20:17:05,458 - INFO - [3] Вийшов з каналу: ایران خودرو
+2025-08-10 20:17:05,542 - INFO - [3] Вийшов з каналу: 🏅 GoldSignals.io 🏅
+2025-08-10 20:17:05,636 - INFO - [3] Вийшов з каналу: GOLD FOREX SIGNALS ( FREE) OFFICAL GOLD FOREX SIGNALS
+2025-08-10 20:17:05,714 - INFO - [3] Вийшов з каналу: FP Markets
+2025-08-10 20:17:05,792 - INFO - [3] Вийшов з каналу: BULLDOG FOREX SIGNALS
+2025-08-10 20:17:05,898 - INFO - [3] Вийшов з каналу: НАМАНГАН ИЖАРА, АРЕНДА УЙЛАР ОЛДИ- СОТДИ 🇺🇿🤝🏨💒
+2025-08-10 20:17:05,983 - INFO - [3] Вийшов з каналу: Forex Scalping Signals (Free)🚀
+2025-08-10 20:17:06,059 - INFO - [3] Вийшов з каналу: Exness forex signals (free)
+2025-08-10 20:17:06,135 - INFO - [3] Вийшов з каналу: FirePips Forex Channel 📈
+2025-08-10 20:17:06,207 - INFO - [3] Вийшов з каналу: 𝐂𝐑𝐀𝐙𝐘𝐁𝐔𝐋𝐋 𝐒𝐈𝐆𝐍𝐀𝐋𝐒™® 📈
+2025-08-10 20:17:06,281 - INFO - [3] Вийшов з каналу: Killerpips Harvard Fx
+2025-08-10 20:17:06,351 - INFO - [3] Вийшов з каналу: Forex Signals Official 👑
+2025-08-10 20:17:06,431 - INFO - [3] Вийшов з каналу: FOREX SCALPING SIGNALS OFFICIAL
+2025-08-10 20:17:06,505 - INFO - [3] Вийшов з каналу: GOLD FOREX SIGNALS (Free) OFFICIAL
+2025-08-10 20:17:06,577 - INFO - [3] Вийшов з каналу: VANTAGE FOREX SIGNALS OFFICIAL
+2025-08-10 20:17:06,653 - INFO - [3] Вийшов з каналу: CMC MARKETS FOREX SIGNALS
+2025-08-10 20:17:06,748 - INFO - [3] Вийшов з каналу: 20-Minute Trader
+2025-08-10 20:17:06,828 - INFO - [3] Вийшов з каналу: Crude Natural Gas Forex HowToSTATA
+2025-08-10 20:17:06,914 - INFO - [3] Вийшов з каналу: EURUSD USDJPY GBPUSD SIGNALS
+2025-08-10 20:17:06,993 - INFO - [3] Вийшов з каналу: GOLD SNIPER OFFICIAL 🥇
+2025-08-10 20:17:07,074 - INFO - [3] Вийшов з каналу: Golden Results Free Official 🔥
+2025-08-10 20:17:07,156 - INFO - [3] Вийшов з каналу: YOUSEFF TRADER
+2025-08-10 20:17:07,233 - INFO - [3] Вийшов з каналу: Forex Pro Signals🌀
+2025-08-10 20:17:07,306 - INFO - [3] Вийшов з каналу: World Trader Community 🌎
+2025-08-10 20:17:07,394 - INFO - [3] Вийшов з каналу: Gold Signals Daily 🔔🏆
+2025-08-10 20:17:07,466 - INFO - [3] Вийшов з каналу: Fxpro forex signals USA🇺🇸
+2025-08-10 20:17:07,540 - INFO - [3] Вийшов з каналу: 🏅GoldSignals. io🏅
+2025-08-10 20:17:07,632 - INFO - [3] Вийшов з каналу: TopTrading Signals Official🔥
+2025-08-10 20:17:07,717 - INFO - [3] Вийшов з каналу: 💥🌛QADIRDONLARIM🌜💥
+2025-08-10 20:17:07,795 - INFO - [3] Вийшов з каналу: قلقلک
+2025-08-10 20:17:07,872 - INFO - [3] Вийшов з каналу: "🌘"
+2025-08-10 20:17:07,944 - INFO - [3] Вийшов з каналу: 💙ZEHNEABI💙
+2025-08-10 20:17:08,025 - INFO - [3] Вийшов з каналу: BANGRAZKA SIGNAL SWING
+2025-08-10 20:17:08,107 - INFO - [3] Вийшов з каналу: Broker killers official (free)
+2025-08-10 20:17:08,177 - INFO - [3] Вийшов з каналу: 📉EURUSD USDCHF USDCAD AUDUSD GBPUSD USDJPY GBPJPY EURGBP USDNOK CADCHF NZDUSD CHFJPY EURNZD (Free)
+2025-08-10 20:17:08,249 - INFO - [3] Вийшов з каналу: XAUUSD KILLER 2025 (free)
+2025-08-10 20:17:08,325 - INFO - [3] Вийшов з каналу: Trade with Pat 🆓 (FRN) free
+2025-08-10 20:17:08,405 - INFO - [3] Вийшов з каналу: MEXC FUTURES/𝐒𝐏𝐎𝐓 SIGNALS
+2025-08-10 20:17:08,487 - INFO - [3] Вийшов з каналу: ᴅɪꜱᴄᴜꜱꜱɪᴏɴꜱ ɢʀᴏᴜᴘ
+2025-08-10 20:17:08,563 - INFO - [3] Вийшов з каналу: 🥇Nour Trades.io 🌍
+2025-08-10 20:17:08,641 - INFO - [3] Вийшов з каналу: 1000Pips BUILDER (FOREX_ MARKET)
+2025-08-10 20:17:08,721 - INFO - [3] Вийшов з каналу: Thomas Kralow
+2025-08-10 20:17:08,801 - INFO - [3] Вийшов з каналу: fxalexg
+2025-08-10 20:17:08,904 - INFO - [3] Вийшов з каналу: 𝐆𝐁𝐏𝐔𝐒𝐃 𝐅𝐎𝐑𝐄𝐗 𝐒𝐈𝐆𝐍𝐀𝐋𝐒🇬🇧🇺🇲
+2025-08-10 20:17:08,988 - INFO - [3] Вийшов з каналу: 𝐒𝐌𝐀𝐑𝐓 𝐌𝐎𝐍𝐄𝐘 𝐓𝐑𝐀𝐃𝐈𝐍𝐆
+2025-08-10 20:17:09,099 - INFO - [3] Вийшов з каналу: Manara ai Jifu Forex Ai Bot 🆓📊
+2025-08-10 20:17:09,198 - INFO - [3] Вийшов з каналу: EURO FX SIGNALS📊 free
+2025-08-10 20:17:09,291 - INFO - [3] Вийшов з каналу: BYBIT SIGNAL HUB®
+2025-08-10 20:17:09,400 - INFO - [3] Вийшов з каналу: 𝗢𝗞𝗫 𝗙𝘂𝘁𝘂𝗿𝗲𝘀 𝗧𝗿𝗮𝗱𝗲𝗿𝘀
+2025-08-10 20:17:09,509 - INFO - [3] Вийшов з каналу: ТРЕШ ХАТА
+2025-08-10 20:17:09,638 - INFO - [3] Вийшов з каналу: CRYPTO [BEAST] ™
+2025-08-10 20:17:09,768 - INFO - [3] Вийшов з каналу: Crypto Spot & Future Signal By Mr Amins💣
+2025-08-10 20:17:09,952 - INFO - [3] Вийшов з каналу: Клуб Гифтомании
+2025-08-10 20:17:10,165 - INFO - [3] Вийшов з каналу: Ak mishra
+2025-08-10 20:17:10,392 - INFO - [3] Вийшов з каналу: FX_SNIPERBOT03
+2025-08-10 20:17:10,594 - INFO - [3] Вийшов з каналу: American Crypto Signals®️
+2025-08-10 20:17:10,729 - INFO - [3] Вийшов з каналу: Free Crypto Signal Panda
+2025-08-10 20:17:10,837 - INFO - [3] Вийшов з каналу: FOREX QUEEN (VIP) 👑 ®
+2025-08-10 20:17:10,917 - INFO - [3] Вийшов з каналу: Fat Pig Signals ®
+2025-08-10 20:17:10,995 - INFO - [3] Вийшов з каналу: GOLD SCALPING TRADER
+2025-08-10 20:17:11,072 - INFO - [3] Вийшов з каналу: ПСИХОЛОГ Малика Досбергенова
+2025-08-10 20:17:11,142 - INFO - [3] Вийшов з каналу: شــرک
+2025-08-10 20:17:11,223 - INFO - [3] Вийшов з каналу: Emran BitMiner | Signal 📈
+2025-08-10 20:17:11,298 - INFO - [3] Вийшов з каналу: Lengchai Double G 📊💹💸💰
+2025-08-10 20:17:11,370 - INFO - [3] Вийшов з каналу: Cpl match toss predictions
+2025-08-10 20:17:11,445 - INFO - [3] Вийшов з каналу: (لیــــــلی آزاد) 🍁🎤📖
+2025-08-10 20:17:11,522 - INFO - [3] Вийшов з каналу: 𝗠𝗿-(𝗔𝗤𝗖) -𝗚𝗢𝗟𝗗 𝗖𝗹𝘂𝗯
+2025-08-10 20:17:11,602 - INFO - [3] Вийшов з каналу: AT Forex signals
+2025-08-10 20:17:11,674 - INFO - [3] Вийшов з каналу: Binance 360
+2025-08-10 20:17:11,750 - INFO - [3] Вийшов з каналу: FX MARKET MAKERS 📈
+2025-08-10 20:17:11,827 - INFO - [3] Вийшов з каналу: Crypto Kirby Trading
+2025-08-10 20:17:11,899 - INFO - [3] Вийшов з каналу: I🇹🇷لفساتين المناسبات DINA🇹🇷
+2025-08-10 20:17:11,970 - INFO - [3] Вийшов з каналу: CRYPTO COVE - By Banana Bot
+2025-08-10 20:17:12,053 - INFO - [3] Вийшов з каналу: PIPS REVOLUTION
+2025-08-10 20:17:12,125 - INFO - [3] Вийшов з каналу: SURE=SHOT GOLD
+2025-08-10 20:17:12,195 - INFO - [3] Вийшов з каналу: Ibrahim Gold Traders
+2025-08-10 20:17:12,274 - INFO - [3] Вийшов з каналу: META 5 TRADE SIGNAL
+2025-08-10 20:17:12,394 - INFO - [3] Вийшов з каналу: PLUS+500 XAUUSD SIGNALS
+2025-08-10 20:17:12,471 - INFO - [3] Вийшов з каналу: Crypto Daily Feed ®️
+2025-08-10 20:17:12,541 - INFO - [3] Вийшов з каналу: LOWKEY FX FREE CHANNEL
+2025-08-10 20:17:12,614 - INFO - [3] Вийшов з каналу: Online Cashout Tutorial (MoneyMakerTutorials2025)
+2025-08-10 20:17:12,688 - INFO - [3] Вийшов з каналу: ✂️_ CHEVARLARGA_ISH_BOR🔥
+2025-08-10 20:17:12,767 - INFO - [3] Вийшов з каналу: Труха⚡️Жесть 18+
+2025-08-10 20:17:12,860 - INFO - [3] Вийшов з каналу: NASDAQ100 GOLD TRADING SIGNAL📉
+2025-08-10 20:17:12,942 - INFO - [3] Вийшов з каналу: SUNIL BHATIA™(2016)
+2025-08-10 20:17:13,038 - INFO - [3] Вийшов з каналу: Betting Guruji Aryan™
+2025-08-10 20:17:13,138 - INFO - [3] Вийшов з каналу: BETTING GURUJI ARYAN™
+2025-08-10 20:17:13,232 - INFO - [3] Вийшов з каналу: The Inner Circle Trader (ICT)
+2025-08-10 20:17:13,330 - INFO - [3] Вийшов з каналу: XAUUSD FOREX SCHOOL OF TRADER
+2025-08-10 20:17:13,443 - INFO - [3] Вийшов з каналу: Xauusd Trading Signal (Free)
+2025-08-10 20:17:13,528 - INFO - [3] Вийшов з каналу: Crypto World® 🌎 Free (Crypto Future|Spot Signals)
+2025-08-10 20:17:13,603 - INFO - [3] Вийшов з каналу: EURO/USD FOREX SIGNALS
+2025-08-10 20:17:13,674 - INFO - [3] Вийшов з каналу: 9.0 | Shermuhammad's IELTS
+2025-08-10 20:17:13,766 - INFO - [3] Вийшов з каналу: Trade Bulls | News and Signals
+2025-08-10 20:17:13,854 - INFO - [3] Вийшов з каналу: ❤️Sevgi ❤️ va❤️ doʻstlik ❤️
+2025-08-10 20:17:13,932 - INFO - [3] Вийшов з каналу: KP FOREX TRADING
+2025-08-10 20:17:14,005 - INFO - [3] Вийшов з каналу: Callisto Fx
+2025-08-10 20:17:14,092 - INFO - [3] Вийшов з каналу: Telegram Airdrops Hrum ، بلوم Blum و ایردراپ‌های ترند تلگرام
+2025-08-10 20:17:14,169 - INFO - [3] Вийшов з каналу: BTC Tech&Fund Analysis 📊📈
+2025-08-10 20:17:14,336 - INFO - [3] Вийшов з каналу: TFXC SIGNALS UK 🇬🇧🔥
+2025-08-10 20:17:14,712 - INFO - [3] Вийшов з каналу: Casper SMC smart trading blueprint
+2025-08-10 20:17:14,961 - INFO - [3] Вийшов з каналу: ⚡Thomas Kralow Alert🔹
+2025-08-10 20:17:15,199 - INFO - [3] Вийшов з каналу: Mamba Forex Signals
+2025-08-10 20:17:15,352 - INFO - [3] Вийшов з каналу: META TRADER 5 SIGNALS
+2025-08-10 20:17:15,472 - INFO - [3] Вийшов з каналу: FirePips Forex Signals/Charts
+2025-08-10 20:17:15,577 - INFO - [3] Вийшов з каналу: Arixander X
+2025-08-10 20:17:15,651 - INFO - [3] Вийшов з каналу: GOLD SIGNALS FX
+2025-08-10 20:17:15,721 - INFO - [3] Вийшов з каналу: XAUSD VIP SIGNALS ROOM
+2025-08-10 20:17:15,793 - INFO - [3] Вийшов з каналу: RAJPOOT TRADER
+2025-08-10 20:17:15,872 - INFO - [3] Вийшов з каналу: KP FOREX TRADING
+2025-08-10 20:17:15,945 - INFO - [3] Вийшов з каналу: FOREX.com
+2025-08-10 20:17:16,018 - INFO - [3] Вийшов з каналу: CUE BANKS FOREX ACADEMY
+2025-08-10 20:17:16,107 - INFO - [3] Вийшов з каналу: 55FIVE INDONESIA OFFICIAL
+2025-08-10 20:17:16,241 - INFO - [3] Вийшов з каналу: BTCUSD FOREX TRADING SIGNALS🌏🇺🇸📉
+2025-08-10 20:17:16,335 - INFO - [3] Вийшов з каналу: Online daromat 🇺🇿
+2025-08-10 20:17:16,407 - INFO - [3] Вийшов з каналу: WWE Night Show | کشتی کج | WWE LIVE Stream | WWE SmackDown
+2025-08-10 20:17:16,488 - INFO - [3] Вийшов з каналу: Pound King Forex Trading
+2025-08-10 20:17:16,569 - INFO - [3] Вийшов з каналу: 🔰Best ScalpingEA🔰
+2025-08-10 20:17:16,672 - INFO - [3] Вийшов з каналу: Unlock The G Club
+2025-08-10 20:17:16,756 - INFO - [3] Вийшов з каналу: FOREX XAUUSD EURUSD GOLD SIGNALS
+2025-08-10 20:17:16,828 - INFO - [3] Вийшов з каналу: Crypto Fund Trader
+2025-08-10 20:17:16,899 - INFO - [3] Вийшов з каналу: KOJOFOREX COMMUNITY 📈📉
+2025-08-10 20:17:16,968 - INFO - [3] Вийшов з каналу: KOJOFOREX COMMUNITY 📈📉
+2025-08-10 20:17:17,038 - INFO - [3] Вийшов з каналу: WANDA FOREX (CRT + ICT TRADING )
+2025-08-10 20:17:17,110 - INFO - [3] Вийшов з каналу: VIP 99% ACCURATE SIGNALS
+2025-08-10 20:17:17,188 - INFO - [3] Вийшов з каналу: XM Trading Academy
+2025-08-10 20:17:17,262 - INFO - [3] Вийшов з каналу: Henry GoldDigger
+2025-08-10 20:17:17,334 - INFO - [3] Вийшов з каналу: Binance Killers®
+2025-08-10 20:17:17,408 - INFO - [3] Вийшов з каналу: FXPROEXPERT.COM
+2025-08-10 20:17:17,484 - INFO - [3] Вийшов з каналу: CYBERUPDATE^^2025
+2025-08-10 20:17:17,559 - INFO - [3] Вийшов з каналу: GARY GOLD TRADER
+2025-08-10 20:17:17,645 - INFO - [3] Вийшов з каналу: Crypto Mermaids
+2025-08-10 20:17:17,719 - INFO - [3] Вийшов з каналу: Daniel Ramsey
+2025-08-10 20:17:17,803 - INFO - [3] Вийшов з каналу: Unfolded.
+2025-08-10 20:17:17,878 - INFO - [3] Вийшов з каналу: What
+2025-08-10 20:17:17,952 - INFO - [3] Вийшов з каналу: Binance Spot & FutuRes Signals
+2025-08-10 20:17:18,031 - INFO - [3] Вийшов з каналу: Alex Friedman | Crypto Futures
+2025-08-10 20:17:18,102 - INFO - [3] Вийшов з каналу: Coin SignaIs
+2025-08-10 20:17:18,177 - INFO - [3] Вийшов з каналу: BitcoinHabebeTG
+2025-08-10 20:17:18,251 - INFO - [3] Вийшов з каналу: MANISH TRADER 🟦
+2025-08-10 20:17:18,329 - INFO - [3] Вийшов з каналу: DOVYFX
+2025-08-10 20:17:18,407 - INFO - [3] Вийшов з каналу: Babypips Forex signals
+2025-08-10 20:17:18,483 - INFO - [3] Вийшов з каналу: FxMarshall free channel/signal
+2025-08-10 20:17:18,556 - INFO - [3] Вийшов з каналу: L4X🦉 Trading channel
+2025-08-10 20:17:18,627 - INFO - [3] Вийшов з каналу: የኔታ🎅 𝐅𝐗♾️
+2025-08-10 20:17:18,704 - INFO - [3] Вийшов з каналу: Apuestas👉 ⚽️ 🏀 ⚾️
+2025-08-10 20:17:18,782 - INFO - [3] Вийшов з каналу: PIPS30 OFFICIAL FOREX SIGNAL
+2025-08-10 20:17:18,863 - INFO - [3] Вийшов з каналу: FX GOLD XAUUSD FREE SIGNALS(free)
+2025-08-10 20:17:18,936 - INFO - [3] Вийшов з каналу: Weiss Crypto Ratings
+2025-08-10 20:17:19,007 - INFO - [3] Вийшов з каналу: 𝗙𝗢𝗥𝗘𝗫 𝗣𝗜𝗣𝗦 𝗪𝗢𝗥𝗟𝗗
+2025-08-10 20:17:19,076 - INFO - [3] Вийшов з каналу: FXCM FOREX SIGNALS (Free)🌏
+2025-08-10 20:17:19,149 - INFO - [3] Вийшов з каналу: Blockchainplus
+2025-08-10 20:17:19,237 - INFO - [3] Вийшов з каналу: ManaraFx Trading Signals
+2025-08-10 20:17:19,312 - INFO - [3] Вийшов з каналу: CRYPTO QUALITY SIGNALS
+2025-08-10 20:17:19,401 - INFO - [3] Вийшов з каналу: RLinda Trading Signals 📈
+2025-08-10 20:17:19,502 - INFO - [3] Вийшов з каналу: ድንቅ ንግግሮች😱 chat
+2025-08-10 20:17:19,580 - INFO - [3] Вийшов з каналу: TMC FX
+2025-08-10 20:17:19,662 - INFO - [3] Вийшов з каналу: TRADING 212
+2025-08-10 20:17:19,741 - INFO - [3] Вийшов з каналу: FX Blueprints
+2025-08-10 20:17:19,813 - INFO - [3] Вийшов з каналу: Liquidity Trading
+2025-08-10 20:17:19,881 - INFO - [3] Вийшов з каналу: TFXC SIGNALS
+2025-08-10 20:17:19,951 - INFO - [3] Вийшов з каналу: Toptradingsignals
+2025-08-10 20:17:20,029 - INFO - [3] Вийшов з каналу: ACCURATE 99% VIP FOREX TRADING SIGNALS 💯📊📉📈
+2025-08-10 20:17:20,099 - INFO - [3] Вийшов з каналу: FOREX FUSION SIGNAL 📊📈📉
+2025-08-10 20:17:20,174 - INFO - [3] Вийшов з каналу: صندوق اعطای وام و سرمایه گذاری(اکسیر فارکس)
+2025-08-10 20:17:20,255 - INFO - [3] Вийшов з каналу: Cornix AutoTrading signals
+2025-08-10 20:17:20,331 - INFO - [3] Вийшов з каналу: CRYPTOGOD SIGNALS
+2025-08-10 20:17:20,409 - INFO - [3] Вийшов з каналу: Wall Street Queen Official®️
+2025-08-10 20:17:20,488 - INFO - [3] Вийшов з каналу: 𝐁𝐘𝐁𝐈𝐓 𝐓𝐑𝐀𝐃𝐈𝐍𝐆 𝐒𝐈𝐆𝐍𝐀𝐋𝐒
+2025-08-10 20:17:20,561 - INFO - [3] Вийшов з каналу: 𝐁𝐘𝐁𝐈𝐓 𝐂𝐑𝐘𝐏𝐓𝐎 𝐒𝐈𝐆𝐍𝐀𝐋𝐒 (𝐒𝐏𝐎𝐓𝐒 & 𝐃𝐄𝐑𝐈𝐕𝐀𝐓𝐈𝐕𝐄𝐒)
+2025-08-10 20:17:20,638 - INFO - [3] Вийшов з каналу: FOREX GOLD SIGNAL
+2025-08-10 20:17:20,713 - INFO - [3] Вийшов з каналу: GOLD FOREX TRADING SIGNALS (FREE)
+2025-08-10 20:17:20,785 - INFO - [3] Вийшов з каналу: VIP 99% ACCURATE SIGNALS
+2025-08-10 20:17:20,875 - INFO - [3] Вийшов з каналу: TFXC SIGNALS UK 🇬🇧🔥
+2025-08-10 20:17:20,961 - INFO - [3] Вийшов з каналу: ETF Signals Trader
+2025-08-10 20:17:21,040 - INFO - [3] Вийшов з каналу: PAUL GOLD HUNTER
+2025-08-10 20:17:21,111 - INFO - [3] Вийшов з каналу: NASDAQ HUNTER
+2025-08-10 20:17:21,182 - INFO - [3] Вийшов з каналу: 𝙂𝙤𝙡𝙙 𝙋𝙧𝙤𝙛𝙞𝙩 𝙎𝙞𝙜𝙣𝙖𝙡𝙨
+2025-08-10 20:17:21,253 - INFO - [3] Вийшов з каналу: GHP 🦁 VIP-JACKPOT 🇳🇱 FX
+2025-08-10 20:17:21,324 - INFO - [3] Вийшов з каналу: XAUDXB | XAUUSD SIGNALS
+2025-08-10 20:17:21,410 - INFO - [3] Вийшов з каналу: ICC MAFIA FOREX TRADING COMMUNITY 🇱🇷
+2025-08-10 20:17:21,488 - INFO - [3] Вийшов з каналу: NFP News Signals Free ®
+2025-08-10 20:17:21,558 - INFO - [3] Вийшов з каналу: Rose Paid Crypto Free ™🔒
+2025-08-10 20:17:21,630 - INFO - [3] Вийшов з каналу: PAUL GOLD HUNTER
+2025-08-10 20:17:21,701 - INFO - [3] Вийшов з каналу: King Dino Trader
+2025-08-10 20:17:21,779 - INFO - [3] Вийшов з каналу: IsmailBlogger Spot Crypto Signals
+2025-08-10 20:17:21,849 - INFO - [3] Вийшов з каналу: XAUUSD GOLD SIGNAL
+2025-08-10 20:17:21,919 - INFO - [3] Вийшов з каналу: Wolf of Trading®
+2025-08-10 20:17:21,995 - INFO - [3] Вийшов з каналу: Ben, Gold Trader Vip🔥
+2025-08-10 20:17:22,065 - INFO - [3] Вийшов з каналу: XAUUSD GOLD SIGNALS
+2025-08-10 20:17:22,136 - INFO - [3] Вийшов з каналу: Exness Forex Signals
+2025-08-10 20:17:22,215 - INFO - [3] Вийшов з каналу: RALLY TRADE FX
+2025-08-10 20:17:22,289 - INFO - [3] Вийшов з каналу: XAUUSD TRADING SIGNALS (free)
+2025-08-10 20:17:22,369 - INFO - [3] Вийшов з каналу: GBP/JPY SIGNALS
+2025-08-10 20:17:22,443 - INFO - [3] Вийшов з каналу: 🌐💹ICT Research Trading
+2025-08-10 20:17:22,513 - INFO - [3] Вийшов з каналу: FOREX USOIL GOLD SIGNALS
+2025-08-10 20:17:22,593 - INFO - [3] Вийшов з каналу: HENTAK MARKET
+2025-08-10 20:17:22,663 - INFO - [3] Вийшов з каналу: 𝔹𝕀𝕋ℂ𝕆𝕀ℕ ℍ𝕆𝕌ℝ𝕃𝕐 𝔼𝔸ℝℕ📊📊
+2025-08-10 20:17:22,739 - INFO - [3] Вийшов з каналу: CryptoRadar 📡 | Airdrops & Projets
+2025-08-10 20:17:22,809 - INFO - [3] Вийшов з каналу: BTCUSD TRADING SIGNALS 📊
+2025-08-10 20:17:22,882 - INFO - [3] Вийшов з каналу: Axim Trade Signals
+2025-08-10 20:17:22,952 - INFO - [3] Вийшов з каналу: JustMarkets Signals
+2025-08-10 20:17:23,022 - INFO - [3] Вийшов з каналу: SYNTHETICX SIGNALS
+2025-08-10 20:17:23,104 - INFO - [3] Вийшов з каналу: GOLDUSD TRADING SIGNALS🌎📈📉
+2025-08-10 20:17:23,182 - INFO - [3] Вийшов з каналу: Btcusd Xauusd Trading Signals🌎🇺🇸
+2025-08-10 20:17:23,259 - INFO - [3] Вийшов з каналу: OPULENCE NETWORK
+2025-08-10 20:17:23,336 - INFO - [3] Вийшов з каналу: 𝐆𝐋𝐎𝐁𝐀𝐋 𝐗 𝐀𝐂𝐀𝐃𝐄𝐌𝐘 ACCOUNT MANAGEMENT SERVICE 📊
+2025-08-10 20:17:23,412 - INFO - [3] Вийшов з каналу: STARDROPE FOREX SIGNALS
+2025-08-10 20:17:23,491 - INFO - [3] Вийшов з каналу: ForexSignals.io
+2025-08-10 20:17:23,562 - INFO - [3] Вийшов з каналу: EDUCATE TO TRADE
+2025-08-10 20:17:23,636 - INFO - [3] Вийшов з каналу: TRADING 212 PIP SIGNALS
+2025-08-10 20:17:23,706 - INFO - [3] Вийшов з каналу: GEORGE SOROS SIGNALS
+2025-08-10 20:17:23,779 - INFO - [3] Вийшов з каналу: Trading Crypto Bitcoin signals🚀
+2025-08-10 20:17:23,858 - INFO - [3] Вийшов з каналу: BOSS TRADERS
+2025-08-10 20:17:23,933 - INFO - [3] Вийшов з каналу: BOSS TRADERS FREE SIGNALS 🌍
+2025-08-10 20:17:24,007 - INFO - [3] Вийшов з каналу: NASDAQ+US3O SIGNALS
+2025-08-10 20:17:24,081 - INFO - [3] Вийшов з каналу: GOLD EMPIRE
+2025-08-10 20:17:24,149 - INFO - [3] Вийшов з каналу: XM FOREX BROKER📈️(free signals)
+2025-08-10 20:17:24,223 - INFO - [3] Вийшов з каналу: GARY GOLD TRADER
+2025-08-10 20:17:24,295 - INFO - [3] Вийшов з каналу: Bukhari Forex Academy
+2025-08-10 20:17:24,367 - INFO - [3] Вийшов з каналу: LYONNSTRADES 👑
+2025-08-10 20:17:24,448 - INFO - [3] Вийшов з каналу: Top Gold Trading School
+2025-08-10 20:17:24,526 - INFO - [3] Вийшов з каналу: Octa Forex Signals Free
+2025-08-10 20:17:24,611 - INFO - [3] Вийшов з каналу: XAU - USD - GOLD SIGNAL ALERT
+2025-08-10 20:17:24,683 - INFO - [3] Вийшов з каналу: BDG Officials
+2025-08-10 20:17:24,760 - INFO - [3] Вийшов з каналу: Belajar crypto
+2025-08-10 20:17:24,833 - INFO - [3] Вийшов з каналу: FOREX GLOBAL SIGNALS
+2025-08-10 20:17:24,914 - INFO - [3] Вийшов з каналу: VIP 99% ACCURATE SIGNALS
+2025-08-10 20:17:24,992 - INFO - [3] Вийшов з каналу: Bitcoin Traffic®️
+2025-08-10 20:17:25,060 - INFO - [3] Вийшов з каналу: Coin Bureau Insider Free Crypto & Forex Signals
+2025-08-10 20:17:25,132 - INFO - [3] Вийшов з каналу: Neymar, Gold Trader
+2025-08-10 20:17:25,204 - INFO - [3] Вийшов з каналу: یالاه حاجی
+2025-08-10 20:17:25,272 - INFO - [3] Вийшов з каналу: XM Trading Academy
+2025-08-10 20:17:25,344 - INFO - [3] Вийшов з каналу: Forex Trading Signals 🚀
+2025-08-10 20:17:25,428 - INFO - [3] Вийшов з каналу: 🏅AltSignals. io🏅
+2025-08-10 20:17:25,503 - INFO - [3] Вийшов з каналу: XAUUSD PIPS SCALPER
+2025-08-10 20:17:25,579 - INFO - [3] Вийшов з каналу: OKX Crypto Futures/Spot
+2025-08-10 20:17:25,653 - INFO - [3] Вийшов з каналу: DehghanLi
+2025-08-10 20:17:25,723 - INFO - [3] Вийшов з каналу: 🛍HALOL va TABIIY MAXSULOTLAR NL SHOPPINGDA🛍
+2025-08-10 20:17:25,818 - INFO - [3] Вийшов з каналу: 𓄂𝐐𝐔𝐄𝐄𝐍 ™𝟐𝟎𝐤 𝐜𝐡𝐚𝐧𝐧𝐞𝐥 𝐛𝐚𝐧
+2025-08-10 20:17:25,927 - INFO - [3] Вийшов з каналу: ༒︎✧𝐂𝐞𝐨_Ꮲᴀʏᴀʟ🦋⃟ 💞✧༒︎
+2025-08-10 20:17:26,008 - INFO - [3] Вийшов з каналу: PRIMUM STOCK
+2025-08-10 20:17:26,083 - INFO - [3] Вийшов з каналу: ИИ Представляет
+2025-08-10 20:17:26,158 - INFO - [3] Вийшов з каналу: Xm forex trading signals TM
+2025-08-10 20:17:26,231 - INFO - [3] Вийшов з каналу: فن برتر کشتی
+2025-08-10 20:17:26,299 - INFO - [3] Вийшов з каналу: Futurum News
+2025-08-10 20:17:26,385 - INFO - [3] Вийшов з каналу: ANN Zerofloat 🇵🇸
+2025-08-10 20:17:26,457 - INFO - [3] Вийшов з каналу: Achik Trader T20
+2025-08-10 20:17:26,527 - INFO - [3] Вийшов з каналу: Arsha Capital Fokus Flip
+2025-08-10 20:17:26,599 - INFO - [3] Вийшов з каналу: MAVERICKS FOREX SIGNALS 📊
+2025-08-10 20:17:26,677 - INFO - [3] Вийшов з каналу: TRADING VIEW FX SIGNALS (FREE)
+2025-08-10 20:17:26,745 - INFO - [3] Вийшов з каналу: MQL5 Algo Trading
+2025-08-10 20:17:26,818 - INFO - [3] Вийшов з каналу: 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥 𝗙𝗢𝗥𝗘𝗫
+2025-08-10 20:17:26,889 - INFO - [3] Вийшов з каналу: The Daily Traders💯
+2025-08-10 20:17:26,976 - INFO - [3] Вийшов з каналу: Elite Forex Traders ®
+2025-08-10 20:17:27,056 - INFO - [3] Вийшов з каналу: Babypips Forex Signals Official
+2025-08-10 20:17:27,130 - INFO - [3] Вийшов з каналу: 💯 99% FX SCALPING - FOREX & GOLD SCALPING
+2025-08-10 20:17:27,204 - INFO - [3] Вийшов з каналу: The Inner Circle Trader (ICT)
+2025-08-10 20:17:27,274 - INFO - [3] Вийшов з каналу: Fusion Markets Official - Forex Trade Ideas
+2025-08-10 20:17:27,354 - INFO - [3] Вийшов з каналу: Bitorex Signals
+2025-08-10 20:17:27,439 - INFO - [3] Вийшов з каналу: Fortuno Global Signals
+2025-08-10 20:17:27,519 - INFO - [3] Вийшов з каналу: Forex Expert Management$
+2025-08-10 20:17:27,599 - INFO - [3] Вийшов з каналу: Neider Rivera Trader
+2025-08-10 20:17:27,667 - INFO - [3] Вийшов з каналу: 💰SIMON | SMART TRADING💰
+2025-08-10 20:17:27,778 - INFO - [3] Вийшов з каналу: KSA CRYPTO CALLS
+2025-08-10 20:17:27,891 - INFO - [3] Вийшов з каналу: Xm forex trading signals TM
+2025-08-10 20:17:27,963 - INFO - [3] Вийшов з каналу: Ross Cameron Warrior Trading
+2025-08-10 20:17:28,035 - INFO - [3] Вийшов з каналу: Футурум Neшs
+2025-08-10 20:17:28,105 - INFO - [3] Вийшов з каналу: Crypto Beast
+2025-08-10 20:17:28,174 - INFO - [3] Вийшов з каналу: Yarimi University
+2025-08-10 20:17:28,249 - INFO - [3] Вийшов з каналу: Сын Дурова
+2025-08-10 20:17:28,321 - INFO - [3] Вийшов з каналу: WORLD of CODES
+2025-08-10 20:17:28,399 - INFO - [3] Вийшов з каналу: Kharitonov FX Trading (EN)
+2025-08-10 20:17:28,488 - INFO - [3] Вийшов з каналу: ANABEL FOREX SIGNALS
+2025-08-10 20:17:28,584 - INFO - [3] Вийшов з каналу: Jenny Trades Hub
+2025-08-10 20:17:28,699 - INFO - [3] Вийшов з каналу: WINNERS GOLDEN PIPS️️🏆
+2025-08-10 20:17:28,802 - INFO - [3] Вийшов з каналу: 𝐀𝐉𝐀𝐘 𝐓𝐑𝐀𝐃𝐄𝐑 📈
+2025-08-10 20:17:28,900 - INFO - [3] Вийшов з каналу: ForexDana Pocket Trading
+2025-08-10 20:17:28,979 - INFO - [3] Вийшов з каналу: Quotex Reviews
+2025-08-10 20:17:29,045 - INFO - [3] Вийшов з каналу: کتاب باز
+2025-08-10 20:17:29,119 - INFO - [3] Вийшов з каналу: XM GLOBAL FOREX TRADING SIGNAL
+2025-08-10 20:17:29,193 - INFO - [3] Вийшов з каналу: ABUJA ZONE FULLMARGIN
+2025-08-10 20:17:29,264 - INFO - [3] Вийшов з каналу: JACK | DAY TRADING
+2025-08-10 20:17:29,339 - INFO - [3] Вийшов з каналу: REVO GOLD FX
+2025-08-10 20:17:29,443 - INFO - [3] Вийшов з каналу: FBS Analytics
+2025-08-10 20:17:29,533 - INFO - [3] Вийшов з каналу: GOLD KILLER SCALPING
+2025-08-10 20:17:29,612 - INFO - [3] Вийшов з каналу: META TRADER 4&5 FOREX SIGNALS
+2025-08-10 20:17:29,699 - INFO - [3] Вийшов з каналу: GOLD FOREX SIGNALS
+2025-08-10 20:17:29,796 - INFO - [3] Вийшов з каналу: آتالانتا | Atalanta
+2025-08-10 20:17:29,877 - INFO - [3] Вийшов з каналу: 𝐌𝐚𝐬𝐭𝐞𝐫 𝐃𝐚𝐫𝐫𝐞𝐧 𝐅𝐗
+2025-08-10 20:17:29,966 - INFO - [3] Вийшов з каналу: NAMANGAN UY_JOY IJARA OLDI SOTDI
+2025-08-10 20:17:30,048 - INFO - [3] Вийшов з каналу: Evelyn Morgan | Options Trading
+2025-08-10 20:17:30,144 - INFO - [3] Вийшов з каналу: XenFX
+2025-08-10 20:17:30,223 - INFO - [3] Вийшов з каналу: Kelvin Gold Master
+2025-08-10 20:17:30,291 - INFO - [3] Вийшов з каналу: NOVATRADES 💎
+2025-08-10 20:17:30,365 - INFO - [3] Вийшов з каналу: 🎮GAMEON PSN🎮
+2025-08-10 20:17:30,435 - INFO - [3] Вийшов з каналу: 🎮PSN HIT&LOG
+2025-08-10 20:17:30,513 - INFO - [3] Вийшов з каналу: A1 TRADING /Forex & Futures
+2025-08-10 20:17:30,587 - INFO - [3] Вийшов з каналу: Mike’s Trading Channel 🧏🏻‍♂️
+2025-08-10 20:17:30,659 - INFO - [3] Вийшов з каналу: TrippaTrading | AI trading bot
+2025-08-10 20:17:30,735 - INFO - [3] Вийшов з каналу: Craig Percoco Signals
+2025-08-10 20:17:30,806 - INFO - [3] Вийшов з каналу: وام فوری بدون ضامن(بانک مرکزی)/ سرمایه گذاری
+2025-08-10 20:17:30,884 - INFO - [3] Вийшов з каналу: ANUU TECH SOLUTION
+2025-08-10 20:17:30,984 - INFO - [3] Вийшов з каналу: بيان البرهان
+2025-08-10 20:17:31,098 - INFO - [3] Вийшов з каналу: CRYPTOGIT
+2025-08-10 20:17:31,202 - INFO - [3] Вийшов з каналу: Philip DeFranco FX
+2025-08-10 20:17:31,307 - INFO - [3] Вийшов з каналу: Andres Garzaa
+2025-08-10 20:17:31,434 - INFO - [3] Вийшов з каналу: Gold Trader Mo🤴(new)
+2025-08-10 20:17:31,564 - INFO - [3] Вийшов з каналу: Javi Linares
+2025-08-10 20:17:31,701 - INFO - [3] Вийшов з каналу: ENRIQUE MORIS - Información
+2025-08-10 20:17:31,857 - INFO - [3] Вийшов з каналу: 𝖉𝖊𝖆𝖉.𝖑𝖎𝖐𝖊.𝖇𝖑𝖆𝖈𝖐.𝖒𝖊𝖙𝖆𝖑™️©️
+2025-08-10 20:17:32,023 - INFO - [3] Вийшов з каналу: ⚡𝗙𝗜𝗥𝗘 𝗣𝗜𝗣𝗦 𝗦𝗜𝗚𝗡𝗔𝗟𝗦📈
+2025-08-10 20:17:32,195 - INFO - [3] Вийшов з каналу: BEULAHKUM CONCEPTS
+2025-08-10 20:17:32,383 - INFO - [3] Вийшов з каналу: Ben, Gold Trader
+2025-08-10 20:17:32,569 - INFO - [3] Вийшов з каналу: The Trading Geek
+2025-08-10 20:17:32,729 - INFO - [3] Вийшов з каналу: DUBAI GOLD TRADERS SIGNAL
+2025-08-10 20:17:32,938 - INFO - [3] Вийшов з каналу: Crypto Classics Crypto Signals
+2025-08-10 20:17:33,118 - INFO - [3] Вийшов з каналу: امید شاهمرادی💎🦅
+2025-08-10 20:17:33,261 - INFO - [3] Вийшов з каналу: کانال آهنگ کوردی
+2025-08-10 20:17:33,410 - INFO - [3] Вийшов з каналу: XtremeQuality Scalping
+2025-08-10 20:17:33,553 - INFO - [3] Вийшов з каналу: CryptoManiaks
+2025-08-10 20:17:33,668 - INFO - [3] Вийшов з каналу: Crypto Dreams | Crypto Trading
+2025-08-10 20:17:33,781 - INFO - [3] Вийшов з каналу: کانال شهر نایسر
+2025-08-10 20:17:33,884 - INFO - [3] Вийшов з каналу: آهنگ فارسی
+2025-08-10 20:17:34,001 - INFO - [3] Вийшов з каналу: درآمد دلاری/ wallet finder
+2025-08-10 20:17:34,119 - INFO - [3] Вийшов з каналу: STANDARD TRADERS
+2025-08-10 20:17:34,223 - INFO - [3] Вийшов з каналу: CHANNSANKARAN TIPS
+2025-08-10 20:17:34,295 - INFO - [3] Вийшов з каналу: Crypto ahmetersxn
+2025-08-10 20:17:34,369 - INFO - [3] Вийшов з каналу: puyfx
+2025-08-10 20:17:34,440 - INFO - [3] Вийшов з каналу: Art Of Naked Chart
+2025-08-10 20:17:34,538 - INFO - [3] Вийшов з каналу: BlackSheepsOnEarth
+2025-08-10 20:17:34,611 - INFO - [3] Вийшов з каналу: META5 EXCLUSIVE TRADE
+2025-08-10 20:17:34,681 - INFO - [3] Вийшов з каналу: Exness Forex Signals
+2025-08-10 20:17:34,759 - INFO - [3] Вийшов з каналу: Rajabanks
+2025-08-10 20:17:34,870 - INFO - [3] Вийшов з каналу: Fxalexg
+2025-08-10 20:17:34,948 - INFO - [3] Вийшов з каналу: Ben Gold Trader
+2025-08-10 20:17:35,024 - INFO - [3] Вийшов з каналу: 𝐌𝐀𝐌𝐁𝐀 𝐅𝐗 𝐒𝐈𝐆𝐍𝐀𝐋𝐒 ®
+2025-08-10 20:17:35,105 - INFO - [3] Вийшов з каналу: Devil Traderr
+2025-08-10 20:17:35,179 - INFO - [3] Вийшов з каналу: Aj currency
+2025-08-10 20:17:35,248 - INFO - [3] Вийшов з каналу: Jduntrades
+2025-08-10 20:17:35,353 - INFO - [3] Вийшов з каналу: DTI | Lamboraul 💎
+2025-08-10 20:17:35,420 - INFO - [3] Вийшов з каналу: 𝐁𝐓𝐂𝐔𝐒𝐃 𝐄𝐓𝐇𝐔𝐒𝐃 𝐆𝐁𝐏𝐉𝐏𝐘 𝐔𝐒𝐃𝐉𝐏𝐘 𝐔𝐒𝟑𝟎
+2025-08-10 20:17:35,498 - INFO - [3] Вийшов з каналу: 🇺🇸𝗨𝗦𝟯𝟬 𝗗𝗢𝗪 𝗝𝗢𝗡𝗘𝗦 𝗦𝗜𝗚𝗡𝗔𝗟𝗦🇺🇸
+2025-08-10 20:17:35,569 - INFO - [3] Вийшов з каналу: Tradezella
+2025-08-10 20:17:35,642 - INFO - [3] Вийшов з каналу: Auto trade forex lord 👽💣|ربات اتو ترید فارکس لورد کریپتو|forex/gold /فارکس/سیگنال فارکس/سیگنال طلا
+2025-08-10 20:17:35,722 - INFO - [3] Вийшов з каналу: Umar Ashraf
+2025-08-10 20:17:35,797 - INFO - [3] Вийшов з каналу: METRICKZ GOLD TRADER
+2025-08-10 20:17:35,875 - INFO - [3] Вийшов з каналу: Gobal fx signal
+2025-08-10 20:17:35,949 - INFO - [3] Вийшов з каналу: META TRADER 5 SIGNAL📊🎖
+2025-08-10 20:17:36,021 - INFO - [3] Вийшов з каналу: GOLD SIGNAL DAILY🏆🎰🛎
+2025-08-10 20:17:36,099 - INFO - [3] Вийшов з каналу: TRADENET DAY TRADING ACADEMY 🌍
+2025-08-10 20:17:36,171 - INFO - [3] Вийшов з каналу: 𝐗-𝐌𝐞𝐧 𝐅𝐨𝐫𝐞𝐱 𝐔𝐠𝐚𝐧𝐝𝐚 🇺🇬
+2025-08-10 20:17:36,249 - INFO - [3] Вийшов з каналу: Alex Friedman | Crypto Signals
+2025-08-10 20:17:36,319 - INFO - [3] Вийшов з каналу: BabyG FX
+2025-08-10 20:17:36,400 - INFO - [3] Вийшов з каналу: Qalb Kitobidan🌱
+2025-08-10 20:17:36,476 - INFO - [3] Вийшов з каналу: ATy Gold and BTC
+2025-08-10 20:17:36,566 - INFO - [3] Вийшов з каналу: Unlock The G Club
+2025-08-10 20:17:36,636 - INFO - [3] Вийшов з каналу: FXPIPSKILLER
+2025-08-10 20:17:36,706 - INFO - [3] Вийшов з каналу: BEST FOREX GOLD SIGNALS🎗️
+2025-08-10 20:17:36,778 - INFO - [3] Вийшов з каналу: R. Linda Trading
+2025-08-10 20:17:36,876 - INFO - [3] Вийшов з каналу: PIPSWIN FOREX SIGNALS [Free] 🔔🏅
+2025-08-10 20:17:36,958 - INFO - [3] Вийшов з каналу: Binance Spot & futuRes Signals®️
+2025-08-10 20:17:37,034 - INFO - [3] Вийшов з каналу: BTCUSD GOLD XUAUSD SIGNALS
+2025-08-10 20:17:37,109 - INFO - [3] Вийшов з каналу: HABBY fOREX ACAdEMy
+2025-08-10 20:17:37,180 - INFO - [3] Вийшов з каналу: HABBY FOREX & JEFFERY BENSON
+2025-08-10 20:17:37,252 - INFO - [3] Вийшов з каналу: ONLY PROFIT ACADEMY 📊™️
+2025-08-10 20:17:37,320 - INFO - [3] Вийшов з каналу: Gold signals forex
+2025-08-10 20:17:37,396 - INFO - [3] Вийшов з каналу: FX HUNTER’S KAWUMBI CHART MASTERY✍️
+2025-08-10 20:17:37,464 - INFO - [3] Вийшов з каналу: Academy Scalpers Fx
+2025-08-10 20:17:37,539 - INFO - [3] Вийшов з каналу: 𝐓𝐑𝐀𝐃𝐄𝐖𝐈𝐒𝐄 𝐅𝐎𝐑𝐄𝐗 📊
+2025-08-10 20:17:37,635 - INFO - [3] Вийшов з каналу: Stonks FX 🇪🇺🇦🇺
+2025-08-10 20:17:37,721 - INFO - [3] Вийшов з каналу: 🇬🇧 ATFX FOREX SIGNALS 🇬🇧
+2025-08-10 20:17:37,808 - INFO - [3] Вийшов з каналу: اخبار دانشگاه غیر انتفاعی خیام
+2025-08-10 20:17:37,879 - INFO - [3] Вийшов з каналу: CALLISTO FX
+2025-08-10 20:17:37,953 - INFO - [3] Вийшов з каналу: ARRTRADE UMUM (NEW CH)
+2025-08-10 20:17:38,025 - INFO - [3] Вийшов з каналу: Trading Por AlexTrader
+2025-08-10 20:17:38,135 - INFO - [3] Вийшов з каналу: RUDY BANK INDICATOR
+2025-08-10 20:17:38,243 - INFO - [3] Вийшов з каналу: سەکۆی میدیای یەکێتی
+2025-08-10 20:17:38,327 - INFO - [3] Вийшов з каналу: شرکت خدمات پولی ( یعقوبی )
+2025-08-10 20:17:38,414 - INFO - [3] Вийшов з каналу: DEEPAK WADHWA OFFICIAL™
+2025-08-10 20:17:38,483 - INFO - [3] Вийшов з каналу: THE FOREX COMPLEX
+2025-08-10 20:17:38,555 - INFO - [3] Вийшов з каналу: S9 SCALPING TRADE.
+2025-08-10 20:17:38,625 - INFO - [3] Вийшов з каналу: The Trading Geek
+2025-08-10 20:17:38,694 - INFO - [3] Вийшов з каналу: KAI TRADES ⚡ OFFICIAL
+2025-08-10 20:17:38,768 - INFO - [3] Вийшов з каналу: Gold Trader Sunny 🏆
+2025-08-10 20:17:38,841 - INFO - [3] Вийшов з каналу: HUGO TRADER™
+2025-08-10 20:17:38,912 - INFO - [3] Вийшов з каналу: EZSignals - Forex, Gold, oil, Us30 VIP signals
+2025-08-10 20:17:38,982 - INFO - [3] Вийшов з каналу: [TP] MAFIA TRADING PRO
+2025-08-10 20:17:39,055 - INFO - [3] Вийшов з каналу: GOLD DADDY HENRY
+2025-08-10 20:17:39,137 - INFO - [3] Вийшов з каналу: GOLD TRADER SUNNY 🏆
+2025-08-10 20:17:39,209 - INFO - [3] Вийшов з каналу: ICT TRADERS CHANNAL
+2025-08-10 20:17:39,282 - INFO - [3] Вийшов з каналу: 𝐓𝐀𝐁𝐑𝐈𝐊𝐋𝐀𝐑 𝐋𝐎𝐘𝐈𝐇𝐀𝐒𝐈
+2025-08-10 20:17:39,361 - INFO - [3] Вийшов з каналу: SKY EXCHANGE CRYPTO
+2025-08-10 20:17:39,436 - INFO - [3] Вийшов з каналу: TMA OFFICIAL®
+2025-08-10 20:17:39,504 - INFO - [3] Вийшов з каналу: CAPO KAKI PROFIT
+2025-08-10 20:17:39,579 - INFO - [3] Вийшов з каналу: R.K DKWIN PREDICTOR 100%
+2025-08-10 20:17:39,663 - INFO - [3] Вийшов з каналу: UK TRADING ACADEMY
+2025-08-10 20:17:39,733 - INFO - [3] Вийшов з каналу: Apps VaultX
+2025-08-10 20:17:39,825 - INFO - [3] Вийшов з каналу: Verified Crypto Traders ®
+2025-08-10 20:17:39,927 - INFO - [3] Вийшов з каналу: Blockchain bullhorn 🐂
+2025-08-10 20:17:40,011 - INFO - [3] Вийшов з каналу: DERIV AND XNES TRADING SIGNALS
+2025-08-10 20:17:40,099 - INFO - [3] Вийшов з каналу: Wall street Queen Official®
+2025-08-10 20:17:40,180 - INFO - [3] Вийшов з каналу: Franklin Graham
+2025-08-10 20:17:40,257 - INFO - [3] Вийшов з каналу: MambaFx Trading
+2025-08-10 20:17:40,339 - INFO - [3] Вийшов з каналу: FXStreet Forex Signals
+2025-08-10 20:17:40,415 - INFO - [3] Вийшов з каналу: XAUUSD GOLD INSIDER
+2025-08-10 20:17:40,489 - INFO - [3] Вийшов з каналу: KOJOFOREX COMMUNITY 📈📉
+2025-08-10 20:17:40,570 - INFO - [3] Вийшов з каналу: APEX CAPITAL ©️
+2025-08-10 20:17:40,650 - INFO - [3] Вийшов з каналу: FXLIFESTYLE (FREE) SIGNALS
+2025-08-10 20:17:40,738 - INFO - [3] Вийшов з каналу: Premier بالعربي | Pro Trading Signals
+2025-08-10 20:17:40,830 - INFO - [3] Вийшов з каналу: ASMR TRADER
+2025-08-10 20:17:40,902 - INFO - [3] Вийшов з каналу: XAUUD SINGNAL EXPERT
+2025-08-10 20:17:40,982 - INFO - [3] Вийшов з каналу: XAUUD SINGNAL EXPERT
+2025-08-10 20:17:41,062 - INFO - [3] Вийшов з каналу: XAUUSD PIPS KILLER 🔥
+2025-08-10 20:17:41,156 - INFO - [3] Вийшов з каналу: KAMA Capital LLC
+2025-08-10 20:17:41,251 - INFO - [3] Вийшов з каналу: AHSIN FX
+2025-08-10 20:17:41,330 - INFO - [3] Вийшов з каналу: SuperTrades Academy Free👨‍💻
+2025-08-10 20:17:41,455 - INFO - [3] Вийшов з каналу: VIP 99% ACCURATE SIGNALS
+2025-08-10 20:17:41,574 - INFO - [3] Вийшов з каналу: ꜰᴀᴠ
+2025-08-10 20:17:41,655 - INFO - [3] Вийшов з каналу: BTCUSD EURUSD FOREX SIGNAL
+2025-08-10 20:17:41,725 - INFO - [3] Вийшов з каналу: 𝖫𝖾𝗀𝖺𝖼𝗒 𝖯𝗋𝗈 𝖳𝗋𝖺𝖽𝖾𝗋𝗌 FX
+2025-08-10 20:17:41,803 - INFO - [3] Вийшов з каналу: TRADEWISE FOREX📊
+2025-08-10 20:17:41,882 - INFO - [3] Вийшов з каналу: GTA FX 🌐
+2025-08-10 20:17:41,956 - INFO - [3] Вийшов з каналу: MINIMAL SCALPING GURU 📊
+2025-08-10 20:17:42,053 - INFO - [3] Вийшов з каналу: چشم انداز فاز10پردیس (کوی الهیه)💰💵🏫
+2025-08-10 20:17:42,141 - INFO - [3] Вийшов з каналу: Kharitonov Fx Trading (EN)
+2025-08-10 20:17:42,233 - INFO - [3] Вийшов з каналу: R/R Hunter
+2025-08-10 20:17:42,314 - INFO - [3] Вийшов з каналу: 📊💸 James Martin I FREE Signals📊💸
+2025-08-10 20:17:42,404 - INFO - [3] Вийшов з каналу: USOIL TRADING SIGNAL ®
+2025-08-10 20:17:42,501 - INFO - [3] Вийшов з каналу: 𝗙𝗢𝗥𝗘𝗫 𝗙𝗨𝗥𝗬 𝗘𝗔 𝗥𝗢𝗕𝗢𝗧 📈
+2025-08-10 20:17:42,573 - INFO - [3] Вийшов з каналу: LADYANNA FX
+2025-08-10 20:17:42,653 - INFO - [3] Вийшов з каналу: AKASH-X BITCOIN/BINARY TRADING PLATFORM 📊📈📉
+2025-08-10 20:17:42,723 - INFO - [3] Вийшов з каналу: FlippaTrading | AI Trading Bot
+2025-08-10 20:17:42,796 - INFO - [3] Вийшов з каналу: Class - Trading gold 🎯 🏆
+2025-08-10 20:17:42,864 - INFO - [3] Вийшов з каналу: FX GOLD XAUUSD FREE SIGNALS
+2025-08-10 20:17:42,938 - INFO - [3] Вийшов з каналу: United Kings™ Signals!
+2025-08-10 20:17:43,029 - INFO - [3] Вийшов з каналу: BCCI FATHER
+2025-08-10 20:17:43,106 - INFO - [3] Вийшов з каналу: Offer Brothers
+2025-08-10 20:17:43,177 - INFO - [3] Вийшов з каналу: Forex Hepa
+2025-08-10 20:17:43,247 - INFO - [3] Вийшов з каналу: آهنگ کرمانشاهی🎵
+2025-08-10 20:17:43,324 - INFO - [3] Вийшов з каналу: 𝐌𝐫 𝐂𝐡𝐞𝐫𝐫𝐲 𝐆𝐨𝐥𝐝 𝐒𝐢𝐠𝐧𝐚𝐥𝐬
+2025-08-10 20:17:43,398 - INFO - [3] Вийшов з каналу: 𝙑𝙖𝙣𝙘𝙚 𝙁𝙓
+2025-08-10 20:17:43,489 - INFO - [3] Вийшов з каналу: ازدواج موقت و صیغه حلال
+2025-08-10 20:17:43,559 - INFO - [3] Вийшов з каналу: The Trading Geek
+2025-08-10 20:17:43,633 - INFO - [3] Вийшов з каналу: 🌏VOLATILITY 75 INDEX[ FREE SIGNALS]
+2025-08-10 20:17:43,739 - INFO - [3] Вийшов з каналу: 𝗛𝗔𝗕𝗕𝗬 𝗙𝗢𝗥𝗘𝗫 𝗔𝗖𝗔𝗗𝗘𝗠𝗬 📈
+2025-08-10 20:17:43,831 - INFO - [3] Вийшов з каналу: 𝑻𝑯𝑬 𝑮𝑯𝑶𝑺𝑻 MENTOR
+2025-08-10 20:17:43,907 - INFO - [3] Вийшов з каналу: FX-GOLD TRADE
+2025-08-10 20:17:43,991 - INFO - [3] Вийшов з каналу: شیک شو (همدان)
+2025-08-10 20:17:44,065 - INFO - [3] Вийшов з каналу: Lewis Kelly Forex Signals
+2025-08-10 20:17:44,141 - INFO - [3] Вийшов з каналу: Hugosway Trader
+2025-08-10 20:17:44,222 - INFO - [3] Вийшов з каналу: 𝗧𝗿𝗮𝗱𝗶𝗻𝗴 𝗩𝗶𝗲𝘄 𝗙𝗼𝗿𝗲𝘅 𝗦𝗶𝗴𝗻𝗮𝗹𝘀📈
+2025-08-10 20:17:44,319 - INFO - [3] Вийшов з каналу: A1 TRADING | Indices, Commodities, Forex, Futures
+2025-08-10 20:17:44,432 - INFO - [3] Вийшов з каналу: Sureshot FX 🎯
+2025-08-10 20:17:44,556 - INFO - [3] Вийшов з каналу: UK ALPARI TRADERS (OFFICIAL)®
+2025-08-10 20:17:44,652 - INFO - [3] Вийшов з каналу: Forexpipgain📈💸
+2025-08-10 20:17:44,746 - INFO - [3] Вийшов з каналу: Edipow grow
+2025-08-10 20:17:44,820 - INFO - [3] Вийшов з каналу: Tiago Goetten - TELEGRAM OFICIAL
+2025-08-10 20:17:44,901 - INFO - [3] Вийшов з каналу: FX Open Forex Signals (FREE)
+2025-08-10 20:17:44,972 - INFO - [3] Вийшов з каналу: فصل بیداری
+2025-08-10 20:17:45,060 - INFO - [3] Вийшов з каналу: Apexbull Signals (FREE)
+2025-08-10 20:17:45,153 - INFO - [3] Вийшов з каналу: 𝗣𝗖𝗡𝗘𝗦𝗧𝗨𝗭 🖥
+2025-08-10 20:17:45,264 - INFO - [3] Вийшов з каналу: FIDELITY INVESTMENT. 🌍
+2025-08-10 20:17:45,371 - INFO - [3] Вийшов з каналу: Forex premium signals FX (Free)
+2025-08-10 20:17:45,463 - INFO - [3] Вийшов з каналу: Hot Forex Signals (FREE)
+2025-08-10 20:17:45,537 - INFO - [3] Вийшов з каналу: 𝑷𝒍𝒂𝒏𝒕 𝑴𝒖𝒔𝒊𝒄
+2025-08-10 20:17:45,635 - INFO - [3] Вийшов з каналу: Natiy creative.com
+2025-08-10 20:17:45,738 - INFO - [3] Вийшов з каналу: FOREX LEAGUE TRADING AND INVESTMENT
+2025-08-10 20:17:45,841 - INFO - [3] Вийшов з каналу: Gold Pro Trader
+2025-08-10 20:17:45,926 - INFO - [3] Вийшов з каналу: 19bot
+2025-08-10 20:17:46,001 - INFO - [3] Вийшов з каналу: کد تخفیف
+2025-08-10 20:17:46,070 - INFO - [3] Вийшов з каналу: کانال ازدواج آسان صیغه حلال دوستیابی
+2025-08-10 20:17:46,137 - INFO - [3] Вийшов з каналу: v2ray
+2025-08-10 20:17:46,214 - INFO - [3] Вийшов з каналу: 🌐💹 SMC Research Trading
+2025-08-10 20:17:46,312 - INFO - [3] Вийшов з каналу: HAMUZI COMMUNITY
+2025-08-10 20:17:46,426 - INFO - [3] Вийшов з каналу: FX GOLD XAUUSD FREE SIGNAL
+2025-08-10 20:17:46,550 - INFO - [3] Вийшов з каналу: OMEGA GOLD FOREX 💸
+2025-08-10 20:17:46,664 - INFO - [3] Вийшов з каналу: GARY GOLD LEGACY
+2025-08-10 20:17:46,784 - INFO - [3] Вийшов з каналу: SIMONGOLD FX REBORN
+2025-08-10 20:17:46,876 - INFO - [3] Вийшов з каналу: FX XAUUSD GOLD SIGNALS
+2025-08-10 20:17:46,964 - INFO - [3] Вийшов з каналу: Pine Trades Free Signals
+2025-08-10 20:17:47,056 - INFO - [3] Вийшов з каналу: Bernd Skorupinski - Online Trading Campus
+2025-08-10 20:17:47,163 - INFO - [3] Вийшов з каналу: Scarface Trades
+2025-08-10 20:17:47,247 - INFO - [3] Вийшов з каналу: IC FX market
+2025-08-10 20:17:47,358 - INFO - [3] Вийшов з каналу: Bybit ®️(Future/Spot)
+2025-08-10 20:17:47,466 - INFO - [3] Вийшов з каналу: (𝐌𝐘𝐂𝐇𝐀𝐋) 𝐆𝐎𝐋𝐃 𝐊𝐈𝐋𝐋𝐄𝐑
+2025-08-10 20:17:47,564 - INFO - [3] Вийшов з каналу: جعل کارنامه کنکور / امتحان نهایی / ادیت کارنامه / فتوشاپ / جعل اسناد / نوبیتکس / جعل اسناد کارنامه جعلی
+2025-08-10 20:17:47,655 - INFO - [3] Вийшов з каналу: FXT ACADEMY🥷🏿
+2025-08-10 20:17:47,737 - INFO - [3] Вийшов з каналу: 🇺🇸 US30 DOW JONES 🇺🇸
+2025-08-10 20:17:47,810 - INFO - [3] Вийшов з каналу: USH COMMUNITY OF TRADERS📊
+2025-08-10 20:17:47,889 - INFO - [3] Вийшов з каналу: SNIPERFX COMMUNITY
+2025-08-10 20:17:47,968 - INFO - [3] Вийшов з каналу: Goldex Al Channel
+2025-08-10 20:17:48,059 - INFO - [3] Вийшов з каналу: EUROUSD XAUUSD FOREX SIGNALS
+2025-08-10 20:17:48,198 - INFO - [3] Вийшов з каналу: 𝐗𝐀𝐔𝐔𝐒𝐃 𝐒𝐈𝐆𝐍𝐀𝐋 𝐅𝐈𝐍𝐃𝐄𝐑
+2025-08-10 20:17:48,332 - INFO - [3] Вийшов з каналу: خبير الأوبشن (أبو ديما)
+2025-08-10 20:17:48,452 - INFO - [3] Вийшов з каналу: 📈ZouZou_Trading📊
+2025-08-10 20:17:48,558 - INFO - [3] Вийшов з каналу: GOLD TRADER SHIRLEY 🫅 (NEW)
+2025-08-10 20:17:48,680 - INFO - [3] Вийшов з каналу: GTMO VIP 🤴🏻
+2025-08-10 20:17:48,826 - INFO - [3] Вийшов з каналу: 〖𝐌𝐀͢𝐒𝐇𝐇𝐀𝐃〗
+2025-08-10 20:17:49,016 - INFO - [3] Вийшов з каналу: United Kings™ Signals!
+2025-08-10 20:17:49,197 - INFO - [3] Вийшов з каналу: 💠 Sure Shot Forex 💠
+2025-08-10 20:17:49,361 - INFO - [3] Вийшов з каналу: Ben, Gold Trader
+2025-08-10 20:17:49,503 - INFO - [3] Вийшов з каналу: Coin Hunter🥷
+2025-08-10 20:17:49,629 - INFO - [3] Вийшов з каналу: 𝐗𝐌 𝐅𝐎𝐑𝐄𝐗 𝐁𝐑𝐎𝐊𝐄𝐑
+2025-08-10 20:17:49,801 - INFO - [3] Вийшов з каналу: 𝟙𝟘𝟘𝟘𝕡𝕚𝕡 𝔹𝕌𝕀𝕃𝔻𝔼ℝ
+2025-08-10 20:17:49,955 - INFO - [3] Вийшов з каналу: US30 TRADING DOW JONES 🇺🇸🇺🇸
+2025-08-10 20:17:50,105 - INFO - [3] Вийшов з каналу: ADAM ANALYST 📊
+2025-08-10 20:17:50,215 - INFO - [3] Вийшов з каналу: فروشگاه محصولات جنسی درجه 1
+2025-08-10 20:17:50,312 - INFO - [3] Вийшов з каналу: 👩🏻‍💻Hellena Trade Forecasts & Signals
+2025-08-10 20:17:50,440 - INFO - [3] Вийшов з каналу: علی احمدیانی💎
+2025-08-10 20:17:50,604 - INFO - [3] Вийшов з каналу: رامین تجنگی💎
+2025-08-10 20:17:50,798 - INFO - [3] Вийшов з каналу: 👑PAYPAL SERVICES👑FREE 💰💰
+2025-08-10 20:17:50,990 - INFO - [3] Вийшов з каналу: 19like
+2025-08-10 20:17:51,158 - INFO - [3] Вийшов з каналу: Aladine trading
+2025-08-10 20:17:51,407 - INFO - [3] Вийшов з каналу: Membersgram - Boost Telegram Channel & Group
+2025-08-10 20:17:51,625 - INFO - [3] Вийшов з каналу: Bexchange 💸💰
+2025-08-10 20:17:51,765 - INFO - [3] Вийшов з каналу: የኢትዮጵያ ፓስፖርት
+2025-08-10 20:17:51,864 - INFO - [3] Вийшов з каналу: Клуб анонимок
+2025-08-10 20:17:51,943 - INFO - [3] Вийшов з каналу: نمایش و همایش
+2025-08-10 20:17:52,041 - INFO - [3] Вийшов з каналу: TRADEPEX
+2025-08-10 20:17:52,110 - INFO - [3] Вийшов з каналу: TRADEPEK
+2025-08-10 20:17:52,195 - INFO - [3] Вийшов з каналу: دیجی بنیامین/ Dj beni ریمیکس/پادکست
+2025-08-10 20:17:52,275 - INFO - [3] Вийшов з каналу: Xwaves call
+2025-08-10 20:17:52,354 - INFO - [3] Вийшов з каналу: Flight Tickets USA ✈️ 🛫 🛬
+2025-08-10 20:17:52,426 - INFO - [3] Вийшов з каналу: 🦋آرایشی‌مراقبتی‌هستی‌
+2025-08-10 20:17:52,505 - INFO - [3] Вийшов з каналу: حيـن يسکـن الحـلـم أجنحتـي
+2025-08-10 20:17:52,580 - INFO - [3] Вийшов з каналу: Severance Season 2
+2025-08-10 20:17:52,674 - INFO - [3] Вийшов з каналу: CoinMaster ®
+2025-08-10 20:17:52,778 - INFO - [3] Вийшов з каналу: INTERACTIVE BROKERS
+2025-08-10 20:17:52,874 - INFO - [3] Вийшов з каналу: Tiznet|تیزنت
+2025-08-10 20:17:53,006 - INFO - [3] Вийшов з каналу: Sparkzxc
+2025-08-10 20:17:53,091 - INFO - [3] Вийшов з каналу: پارچه سرای آلان
+2025-08-10 20:17:53,178 - INFO - [3] Вийшов з каналу: لینک چنل های میلاد وینستون
+2025-08-10 20:17:53,265 - INFO - [3] Вийшов з каналу: BETPART
+2025-08-10 20:17:53,335 - INFO - [3] Вийшов з каналу: RAVEN Signals Pro
+2025-08-10 20:17:53,447 - INFO - [3] Вийшов з каналу: LOAN BTC RECEIVED
+2025-08-10 20:17:53,560 - INFO - [3] Вийшов з каналу: PAY AFTER ለሁሉም🇪🇹
+2025-08-10 20:17:53,561 - INFO - [3] Операція завершена: вийшов з 562 каналів, 0 груп, оброблено 570 архівних діалогів, помилок: 0
+2025-08-10 20:17:53,564 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-10 20:17:53,565 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:17:53,574 - INFO - [3] Бот зупинено
+2025-08-10 20:24:23,383 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-10 20:24:24,882 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:24:48,049 - INFO - Бота успішно запущено для акаунту: allshop
+2025-08-10 20:24:50,616 - INFO - [allshop] Вийшов з каналу: BOOM ACCESS LIMITED INVESTMENT COMPANY🇹🇯🇨🇭🇸🇱🇷🇼🇵🇱🇷🇸🇸🇸🇹🇷🇦🇫🇺🇸🇸🇾🇸🇩🇸🇸🇵🇷🇵🇦🇳
+2025-08-10 20:24:50,690 - INFO - [allshop] Вийшов з каналу: omid
+2025-08-10 20:24:50,769 - INFO - [allshop] Вийшов з каналу: ရည်းစားရှာမယ် စကားပြောမယ်
+2025-08-10 20:24:50,861 - INFO - [allshop] Вийшов з каналу: 𝐆𝐋𝐎𝐁𝐀𝐋 𝐂𝐇𝐀𝐓 🌍
+2025-08-10 20:24:50,955 - INFO - [allshop] Вийшов з каналу: ETF Signals Trader
+2025-08-10 20:24:51,042 - INFO - [allshop] Вийшов з каналу: [[ گروه قزوین گپ Qazvin ]]
+2025-08-10 20:24:51,123 - INFO - [allshop] Вийшов з каналу: Forex Trading Signals 🚀
+2025-08-10 20:24:51,197 - INFO - [allshop] Вийшов з каналу: SOVEREIGNS 👑
+2025-08-10 20:24:51,285 - INFO - [allshop] Вийшов з каналу: ForexLia
+2025-08-10 20:24:51,362 - INFO - [allshop] Вийшов з каналу: KOSON Tugʻilgan kun uchun tabriklar Barcha viloyatlar va chet eldagi yaqinlaringizni ham tabriklaymiz va yangi yil uchun ham
+2025-08-10 20:24:51,485 - INFO - [allshop] Вийшов з каналу: Universal Crypto Signals Pro
+2025-08-10 20:24:51,622 - INFO - [allshop] Вийшов з каналу: ᴅɪꜱᴄᴜꜱꜱɪᴏɴꜱ ɢʀᴏᴜᴘ
+2025-08-10 20:24:51,744 - INFO - [allshop] Вийшов з каналу: 🏅 GoldSignals.io 🏅
+2025-08-10 20:24:51,872 - INFO - [allshop] Вийшов з каналу: GOLD FOREX SIGNALS ( FREE) OFFICAL GOLD FOREX SIGNALS
+2025-08-10 20:24:51,974 - INFO - [allshop] Вийшов з каналу: FXCM FX SIGNALS 📈📉 (free)
+2025-08-10 20:24:52,049 - INFO - [allshop] Вийшов з каналу: FOREX_MASTERS_SIGNALS
+2025-08-10 20:24:52,134 - INFO - [allshop] Вийшов з каналу: BINANCE CRYPTO BULL ® 🌎 Free (Crypto Future|spot Signals) Trading signals
+2025-08-10 20:24:52,213 - INFO - [allshop] Вийшов з каналу: Forex Scalping Signals (Free)🚀
+2025-08-10 20:24:52,300 - INFO - [allshop] Вийшов з каналу: 𝐂𝐑𝐀𝐙𝐘𝐁𝐔𝐋𝐋 𝐒𝐈𝐆𝐍𝐀𝐋𝐒™® 📈
+2025-08-10 20:24:52,418 - INFO - [allshop] Вийшов з каналу: LEARN 2 TRADE FOREX
+2025-08-10 20:24:52,498 - INFO - [allshop] Вийшов з каналу: Exness forex signals (free)
+2025-08-10 20:24:52,581 - INFO - [allshop] Вийшов з каналу: FOREX SCALPING SIGNALS OFFICIAL
+2025-08-10 20:24:52,676 - INFO - [allshop] Вийшов з каналу: Golden Results Free Official 🔥
+2025-08-10 20:24:52,787 - INFO - [allshop] Вийшов з каналу: Forex Signals Official 👑
+2025-08-10 20:24:52,866 - INFO - [allshop] Вийшов з каналу: GOLD SNIPER OFFICIAL 🥇
+2025-08-10 20:24:52,944 - INFO - [allshop] Вийшов з каналу: GOLD FOREX SIGNALS (Free) OFFICIAL
+2025-08-10 20:24:53,027 - INFO - [allshop] Вийшов з каналу: CMC MARKETS FOREX SIGNALS
+2025-08-10 20:24:53,111 - INFO - [allshop] Вийшов з каналу: 20-Minute Trader
+2025-08-10 20:24:53,186 - INFO - [allshop] Вийшов з каналу: Crude Natural Gas Forex HowToSTATA
+2025-08-10 20:24:53,267 - INFO - [allshop] Вийшов з каналу: GOLD FOREX SIGNALS 🌍💵💶💷📈📉 UK
+2025-08-10 20:24:53,345 - INFO - [allshop] Вийшов з каналу: Forex Pro Signals🌀
+2025-08-10 20:24:53,430 - INFO - [allshop] Вийшов з каналу: World Trader Community 🌎
+2025-08-10 20:24:53,521 - INFO - [allshop] Вийшов з каналу: FXCM FX SIGNALS (Free)
+2025-08-10 20:24:53,624 - INFO - [allshop] Вийшов з каналу: 🏅GoldSignals. io🏅
+2025-08-10 20:24:53,720 - INFO - [allshop] Вийшов з каналу: Gold Signals Daily 🔔🏆
+2025-08-10 20:24:53,793 - INFO - [allshop] Вийшов з каналу: TopTrading Signals Official🔥
+2025-08-10 20:24:53,869 - INFO - [allshop] Вийшов з каналу: Daniel Fullmargin Indicator
+2025-08-10 20:24:54,006 - INFO - [allshop] Вийшов з каналу: BOOM_CRASH_INDEX TRADING SIGNALS
+2025-08-10 20:24:54,103 - INFO - [allshop] Вийшов з каналу: Secret Stocks by AK🎖
+2025-08-10 20:24:54,220 - INFO - [allshop] Вийшов з каналу: آریا بیوتی
+2025-08-10 20:24:54,339 - INFO - [allshop] Вийшов з каналу: Forex Scalping Signals (Free)🚀
+2025-08-10 20:24:54,452 - INFO - [allshop] Вийшов з каналу: PakDollah GBSI Trading Signals 📈
+2025-08-10 20:24:54,537 - INFO - [allshop] Вийшов з каналу: Magic Trader Signals
+2025-08-10 20:24:54,618 - INFO - [allshop] Вийшов з каналу: MCLEAN’S FX TRADING📉📈
+2025-08-10 20:24:54,714 - INFO - [allshop] Вийшов з каналу: IC Markets
+2025-08-10 20:24:54,786 - INFO - [allshop] Вийшов з каналу: Arixander X
+2025-08-10 20:24:54,873 - INFO - [allshop] Вийшов з каналу: Forexpipgrabber
+2025-08-10 20:24:54,966 - INFO - [allshop] Вийшов з каналу: FxProfitSignals
+2025-08-10 20:24:55,067 - INFO - [allshop] Вийшов з каналу: PipXpert - Forex Signals
+2025-08-10 20:24:55,151 - INFO - [allshop] Вийшов з каналу: FOREXFARO | SIGNALS & ANALYSIS
+2025-08-10 20:24:55,235 - INFO - [allshop] Вийшов з каналу: Elevating Forex | Free channel UK-> @ElevatingForex
+2025-08-10 20:24:55,349 - INFO - [allshop] Вийшов з каналу: 📉EURUSD USDCHF USDCAD AUDUSD GBPUSD USDJPY GBPJPY EURGBP USDNOK USDSEK CADCHF NZDUSD CHFJPY EURNZD EURCAD (CURRENCY MASTER)📈
+2025-08-10 20:24:55,461 - INFO - [allshop] Вийшов з каналу: Manara Trade ideas & Sessions™
+2025-08-10 20:24:55,550 - INFO - [allshop] Вийшов з каналу: Forex GDP
+2025-08-10 20:24:55,627 - INFO - [allshop] Вийшов з каналу: Forex GDP - Free Signals
+2025-08-10 20:24:55,711 - INFO - [allshop] Вийшов з каналу: ManaraFX Trading Signals 📈
+2025-08-10 20:24:55,828 - INFO - [allshop] Вийшов з каналу: GS PARTNERS
+2025-08-10 20:24:55,954 - INFO - [allshop] Вийшов з каналу: Magic Trader Signals
+2025-08-10 20:24:56,052 - INFO - [allshop] Вийшов з каналу: НАМАНГАН ИЖАРА, АРЕНДА УЙЛАР ОЛДИ- СОТДИ 🇺🇿🤝🏨💒
+2025-08-10 20:24:56,123 - INFO - [allshop] Вийшов з каналу: FirePips Forex Channel 📈
+2025-08-10 20:24:56,214 - INFO - [allshop] Вийшов з каналу: Market Edge Trading Hub
+2025-08-10 20:24:56,292 - INFO - [allshop] Вийшов з каналу: قلقلک
+2025-08-10 20:24:56,366 - INFO - [allshop] Вийшов з каналу: "🌘"
+2025-08-10 20:24:56,442 - INFO - [allshop] Вийшов з каналу: GOLD SCALPER
+2025-08-10 20:24:56,518 - INFO - [allshop] Вийшов з каналу: 📊 Free Forex & Crypto Signals – Tyson FX
+2025-08-10 20:24:56,600 - INFO - [allshop] Вийшов з каналу: GOLD CHAIN TRADING SIGNALS (free)
+2025-08-10 20:24:56,699 - INFO - [allshop] Вийшов з каналу: 📉EURUSD USDCHF USDCAD AUDUSD GBPUSD USDJPY GBPJPY EURGBP USDNOK CADCHF NZDUSD CHFJPY EURNZD (Free)
+2025-08-10 20:24:56,789 - INFO - [allshop] Вийшов з каналу: 1000Pips BUILDER (FOREX_ MARKET)
+2025-08-10 20:24:56,865 - INFO - [allshop] Вийшов з каналу: 𝐒𝐌𝐀𝐑𝐓 𝐌𝐎𝐍𝐄𝐘 𝐓𝐑𝐀𝐃𝐈𝐍𝐆
+2025-08-10 20:24:56,942 - INFO - [allshop] Вийшов з каналу: Manara ai Jifu Forex Ai Bot 🆓📊
+2025-08-10 20:24:57,016 - INFO - [allshop] Вийшов з каналу: EURO FX SIGNALS📊 free
+2025-08-10 20:24:57,091 - INFO - [allshop] Вийшов з каналу: BYBIT SIGNAL HUB®
+2025-08-10 20:24:57,173 - INFO - [allshop] Вийшов з каналу: Fayzli Honadon idishlari REKLAMA
+2025-08-10 20:24:57,251 - INFO - [allshop] Вийшов з каналу: 𝗢𝗞𝗫 𝗙𝘂𝘁𝘂𝗿𝗲𝘀 𝗧𝗿𝗮𝗱𝗲𝗿𝘀
+2025-08-10 20:24:57,320 - INFO - Got difference for channel 1243949124 updates
+2025-08-10 20:24:57,329 - INFO - [allshop] Вийшов з каналу: BINANCE KILLERS™
+2025-08-10 20:24:57,405 - INFO - [allshop] Вийшов з каналу: EAGLE📈POCKET OPTION
+2025-08-10 20:24:57,485 - INFO - [allshop] Вийшов з каналу: Scalping Lab
+2025-08-10 20:24:57,561 - INFO - [allshop] Вийшов з каналу: FX_SNIPERBOT03
+2025-08-10 20:24:57,635 - INFO - [allshop] Вийшов з каналу: FOREX QUEEN (VIP) 👑 ®
+2025-08-10 20:24:57,730 - INFO - [allshop] Вийшов з каналу: NASDAQ100 SIGNALS
+2025-08-10 20:24:57,809 - INFO - [allshop] Вийшов з каналу: Fat Pig Signals ®
+2025-08-10 20:24:57,881 - INFO - [allshop] Вийшов з каналу: Rogue Snipers (Forex)
+2025-08-10 20:24:57,954 - INFO - [allshop] Вийшов з каналу: ПСИХОЛОГ Малика Досбергенова
+2025-08-10 20:24:58,028 - INFO - [allshop] Вийшов з каналу: شــرک
+2025-08-10 20:24:58,104 - INFO - [allshop] Вийшов з каналу: Lengchai Double G 📊💹💸💰
+2025-08-10 20:24:58,192 - INFO - [allshop] Вийшов з каналу: (لیــــــلی آزاد) 🍁🎤📖
+2025-08-10 20:24:58,268 - INFO - [allshop] Вийшов з каналу: 𝗠𝗿-(𝗔𝗤𝗖) -𝗚𝗢𝗟𝗗 𝗖𝗹𝘂𝗯
+2025-08-10 20:24:58,342 - INFO - [allshop] Вийшов з каналу: AT Forex signals
+2025-08-10 20:24:58,422 - INFO - [allshop] Вийшов з каналу: FX MARKET MAKERS 📈
+2025-08-10 20:24:58,493 - INFO - [allshop] Вийшов з каналу: GANZA OP COMEBACK
+2025-08-10 20:24:58,570 - INFO - [allshop] Вийшов з каналу: Youseff Trader Official ™️
+2025-08-10 20:24:58,652 - INFO - [allshop] Вийшов з каналу: META 5 TRADE SIGNAL
+2025-08-10 20:24:58,727 - INFO - [allshop] Вийшов з каналу: PLUS+500 XAUUSD SIGNALS
+2025-08-10 20:24:58,820 - INFO - [allshop] Вийшов з каналу: LOWKEY FX FREE CHANNEL
+2025-08-10 20:24:58,897 - INFO - [allshop] Вийшов з каналу: Online Cashout Tutorial (MoneyMakerTutorials2025)
+2025-08-10 20:24:58,973 - INFO - [allshop] Вийшов з каналу: ✂️_ CHEVARLARGA_ISH_BOR🔥
+2025-08-10 20:24:59,084 - INFO - [allshop] Вийшов з каналу: Popcorn Today 🍿
+2025-08-10 20:24:59,181 - INFO - [allshop] Вийшов з каналу: NASDAQ100 GOLD TRADING SIGNAL📉
+2025-08-10 20:24:59,259 - INFO - [allshop] Вийшов з каналу: SUNIL BHATIA™(2016)
+2025-08-10 20:24:59,347 - INFO - [allshop] Вийшов з каналу: Betting Guruji Aryan™
+2025-08-10 20:24:59,433 - INFO - [allshop] Вийшов з каналу: The Inner Circle Trader (ICT)
+2025-08-10 20:24:59,513 - INFO - [allshop] Вийшов з каналу: XAUUSD FOREX SCHOOL OF TRADER
+2025-08-10 20:24:59,587 - INFO - [allshop] Вийшов з каналу: VIP LIFETIME 99% ACCURATE SIGNALS
+2025-08-10 20:24:59,721 - INFO - [allshop] Вийшов з каналу: MT4 and MT5 Copytrading Signals
+2025-08-10 20:24:59,882 - INFO - [allshop] Вийшов з каналу: Xauusd Trading Signal (Free)
+2025-08-10 20:25:00,066 - INFO - [allshop] Вийшов з каналу: Crypto World® 🌎 Free (Crypto Future|Spot Signals)
+2025-08-10 20:25:00,294 - INFO - [allshop] Вийшов з каналу: EURO/USD FOREX SIGNALS
+2025-08-10 20:25:00,523 - INFO - [allshop] Вийшов з каналу: 9.0 | Shermuhammad's IELTS
+2025-08-10 20:25:00,709 - INFO - [allshop] Вийшов з каналу: Callisto Fx
+2025-08-10 20:25:00,887 - INFO - [allshop] Вийшов з каналу: INSPECTOR ZAIBO PRO FOREX
+2025-08-10 20:25:01,077 - INFO - [allshop] Вийшов з каналу: BTC Tech&Fund Analysis 📊📈
+2025-08-10 20:25:01,205 - INFO - [allshop] Вийшов з каналу: Casper SMC smart trading blueprint
+2025-08-10 20:25:01,315 - INFO - [allshop] Вийшов з каналу: ⚡Thomas Kralow Alert🔹
+2025-08-10 20:25:01,429 - INFO - [allshop] Вийшов з каналу: Mamba Forex Signals
+2025-08-10 20:25:01,547 - INFO - [allshop] Вийшов з каналу: META TRADER 5 SIGNALS
+2025-08-10 20:25:01,625 - INFO - [allshop] Вийшов з каналу: TRADE PRIME SCALPING FX
+2025-08-10 20:25:01,712 - INFO - [allshop] Вийшов з каналу: Arixander X
+2025-08-10 20:25:01,787 - INFO - [allshop] Вийшов з каналу: GOLD KING
+2025-08-10 20:25:01,865 - INFO - [allshop] Вийшов з каналу: RAJPOOT TRADER
+2025-08-10 20:25:01,942 - INFO - [allshop] Вийшов з каналу: KP FOREX TRADING
+2025-08-10 20:25:02,020 - INFO - [allshop] Вийшов з каналу: Whales Crypto Trading1
+2025-08-10 20:25:02,096 - INFO - [allshop] Вийшов з каналу: CUE BANKS FOREX ACADEMY
+2025-08-10 20:25:02,192 - INFO - [allshop] Вийшов з каналу: Bader trader
+2025-08-10 20:25:02,268 - INFO - [allshop] Вийшов з каналу: BTCUSD FOREX TRADING SIGNALS🌏🇺🇸📉
+2025-08-10 20:25:02,344 - INFO - [allshop] Вийшов з каналу: Online daromat 🇺🇿
+2025-08-10 20:25:02,422 - INFO - [allshop] Вийшов з каналу: SMOKE FOREX 📊
+2025-08-10 20:25:02,494 - INFO - [allshop] Вийшов з каналу: Pound King Forex Trading
+2025-08-10 20:25:02,571 - INFO - [allshop] Вийшов з каналу: Unlock The G Club
+2025-08-10 20:25:02,650 - INFO - [allshop] Вийшов з каналу: 𝐓𝐑𝐀𝐃𝐄𝐕𝐈𝐒𝐈𝐎𝐍 𝐇𝐔𝐁🇺🇸
+2025-08-10 20:25:02,731 - INFO - [allshop] Вийшов з каналу: KOJOFOREX COMMUNITY 📈📉
+2025-08-10 20:25:02,813 - INFO - [allshop] Вийшов з каналу: VIP LIFETIME 99% ACCURATE SIGNALS
+2025-08-10 20:25:02,917 - INFO - [allshop] Вийшов з каналу: VIP 99% ACCURATE SIGNALS
+2025-08-10 20:25:03,001 - INFO - [allshop] Вийшов з каналу: SBI FX TRADE
+2025-08-10 20:25:03,076 - INFO - [allshop] Вийшов з каналу: FX GOLD XAUUSD FREE SIGNALS
+2025-08-10 20:25:03,153 - INFO - [allshop] Вийшов з каналу: FXPROEXPERT.COM
+2025-08-10 20:25:03,230 - INFO - [allshop] Вийшов з каналу: CYBERUPDATE^^2025
+2025-08-10 20:25:03,310 - INFO - [allshop] Вийшов з каналу: Daniel Ramsey
+2025-08-10 20:25:03,419 - INFO - [allshop] Вийшов з каналу: Unfolded.
+2025-08-10 20:25:03,509 - INFO - [allshop] Вийшов з каналу: Binance Spot & FutuRes Signals
+2025-08-10 20:25:03,585 - INFO - [allshop] Вийшов з каналу: Alex Friedman | Crypto Futures
+2025-08-10 20:25:03,663 - INFO - [allshop] Вийшов з каналу: Coin SignaIs
+2025-08-10 20:25:03,740 - INFO - [allshop] Вийшов з каналу: BitcoinHabebeTG
+2025-08-10 20:25:03,824 - INFO - [allshop] Вийшов з каналу: MANISH TRADER 🟦
+2025-08-10 20:25:03,898 - INFO - [allshop] Вийшов з каналу: Sergio Gold Signals!
+2025-08-10 20:25:03,972 - INFO - [allshop] Вийшов з каналу: WESTERN FX/BINARY
+2025-08-10 20:25:04,062 - INFO - [allshop] Вийшов з каналу: PIPS30 OFFICIAL FOREX SIGNAL
+2025-08-10 20:25:04,140 - INFO - [allshop] Вийшов з каналу: FX GOLD XAUUSD FREE SIGNALS(free)
+2025-08-10 20:25:04,218 - INFO - [allshop] Вийшов з каналу: Weiss Crypto Ratings
+2025-08-10 20:25:04,294 - INFO - [allshop] Вийшов з каналу: 𝗙𝗢𝗥𝗘𝗫 𝗣𝗜𝗣𝗦 𝗪𝗢𝗥𝗟𝗗
+2025-08-10 20:25:04,374 - INFO - [allshop] Вийшов з каналу: FXCM FOREX SIGNALS (Free)🌏
+2025-08-10 20:25:04,451 - INFO - [allshop] Вийшов з каналу: Blockchainplus
+2025-08-10 20:25:04,571 - INFO - [allshop] Вийшов з каналу: Forexpipgain📈💸
+2025-08-10 20:25:04,676 - INFO - [allshop] Вийшов з каналу: GOLD EMPIRE ®️
+2025-08-10 20:25:04,797 - INFO - [allshop] Вийшов з каналу: AL TRADEPRENEUR
+2025-08-10 20:25:04,941 - INFO - [allshop] Вийшов з каналу: TMC FX
+2025-08-10 20:25:05,075 - INFO - [allshop] Вийшов з каналу: Liquidity Trading
+2025-08-10 20:25:05,183 - INFO - [allshop] Вийшов з каналу: Cornix AutoTrading signals
+2025-08-10 20:25:05,286 - INFO - [allshop] Вийшов з каналу: The Moving Average (TMAfx)
+2025-08-10 20:25:05,430 - INFO - [allshop] Вийшов з каналу: 🏆 بزرگترین گروه املاک ایران
+2025-08-10 20:25:05,520 - INFO - [allshop] Вийшов з каналу: ACCURATE 99% VIP FOREX TRADING SIGNALS 💯📊📉📈
+2025-08-10 20:25:05,599 - INFO - [allshop] Вийшов з каналу: FOREX FUSION SIGNAL 📊📈📉
+2025-08-10 20:25:05,682 - INFO - [allshop] Вийшов з каналу: صندوق اعطای وام و سرمایه گذاری(اکسیر فارکس)
+2025-08-10 20:25:05,759 - INFO - [allshop] Вийшов з каналу: CRYPTOGOD SIGNALS
+2025-08-10 20:25:05,846 - INFO - [allshop] Вийшов з каналу: AnonimFX - EN 🇬🇧
+2025-08-10 20:25:05,928 - INFO - [allshop] Вийшов з каналу: 𝐅𝐗𝐂 𝐒𝐢𝐠𝐧𝐚𝐥𝐬 (𝐅𝐫𝐞𝐞 𝐂𝐡𝐚𝐧𝐧𝐞𝐥™)💸
+2025-08-10 20:25:06,006 - INFO - [allshop] Вийшов з каналу: HONEST STOCK MARKETS
+2025-08-10 20:25:06,080 - INFO - [allshop] Вийшов з каналу: BYBIT SIGNALS TRADING
+2025-08-10 20:25:06,155 - INFO - [allshop] Вийшов з каналу: Crypto Capo TG
+2025-08-10 20:25:06,232 - INFO - [allshop] Вийшов з каналу: GOLD FOREX TRADING SIGNALS (FREE)
+2025-08-10 20:25:06,318 - INFO - [allshop] Вийшов з каналу: VIP 99% ACCURATE SIGNALS
+2025-08-10 20:25:06,410 - INFO - [allshop] Вийшов з каналу: Eaconomy Trading Signals 📈
+2025-08-10 20:25:06,490 - INFO - [allshop] Вийшов з каналу: TFXC SIGNALS UK 🇬🇧🔥
+2025-08-10 20:25:06,567 - INFO - [allshop] Вийшов з каналу: IG GROUP FOREX TRADING SIGNALS
+2025-08-10 20:25:06,655 - INFO - [allshop] Вийшов з каналу: Golden Boy Trader
+2025-08-10 20:25:06,739 - INFO - [allshop] Вийшов з каналу: TRADE VIBE
+2025-08-10 20:25:06,811 - INFO - [allshop] Вийшов з каналу: UNKNOWN TRADERS ACADEMY
+2025-08-10 20:25:06,885 - INFO - [allshop] Вийшов з каналу: 𝙂𝙤𝙡𝙙 𝙋𝙧𝙤𝙛𝙞𝙩 𝙎𝙞𝙜𝙣𝙖𝙡𝙨
+2025-08-10 20:25:06,988 - INFO - [allshop] Вийшов з каналу: GHP 🦁 VIP-JACKPOT 🇳🇱 FX
+2025-08-10 20:25:07,065 - INFO - [allshop] Вийшов з каналу: Bybit Pro (Future/Spot) ™️
+2025-08-10 20:25:07,137 - INFO - [allshop] Вийшов з каналу: RAN TRADE🇮🇩
+2025-08-10 20:25:07,215 - INFO - [allshop] Вийшов з каналу: ICC MAFIA FOREX TRADING COMMUNITY 🇱🇷
+2025-08-10 20:25:07,312 - INFO - [allshop] Вийшов з каналу: NFP News Signals Free ®
+2025-08-10 20:25:07,397 - INFO - [allshop] Вийшов з каналу: PAUL GOLD HUNTER
+2025-08-10 20:25:07,479 - INFO - [allshop] Вийшов з каналу: اتوگالری|max
+2025-08-10 20:25:07,557 - INFO - [allshop] Вийшов з каналу: XAUUSD GOLD SIGNAL
+2025-08-10 20:25:07,632 - INFO - [allshop] Вийшов з каналу: Wolf of Trading®
+2025-08-10 20:25:07,707 - INFO - [allshop] Вийшов з каналу: XAUUSD GOLD SIGNALS
+2025-08-10 20:25:07,786 - INFO - [allshop] Вийшов з каналу: Exness Forex Signals
+2025-08-10 20:25:07,878 - INFO - [allshop] Вийшов з каналу: XAUUSD TRADING SIGNALS (free)
+2025-08-10 20:25:07,952 - INFO - [allshop] Вийшов з каналу: SMC Forex Strategies ✨️
+2025-08-10 20:25:08,032 - INFO - [allshop] Вийшов з каналу: GBP/JPY SIGNALS
+2025-08-10 20:25:08,110 - INFO - [allshop] Вийшов з каналу: Gold Forex Signals (Free)
+2025-08-10 20:25:08,194 - INFO - [allshop] Вийшов з каналу: Wolf of Trading®
+2025-08-10 20:25:08,286 - INFO - [allshop] Вийшов з каналу: MANARA FOREX SIGNALS
+2025-08-10 20:25:08,364 - INFO - [allshop] Вийшов з каналу: FOREX USOIL GOLD SIGNALS
+2025-08-10 20:25:08,442 - INFO - [allshop] Вийшов з каналу: BTCUSD TRADING SIGNALS 📊
+2025-08-10 20:25:08,517 - INFO - [allshop] Вийшов з каналу: 🇬🇧 SCHOOL OF TRADES 🇬🇧💥
+2025-08-10 20:25:08,669 - INFO - [allshop] Вийшов з каналу: Axim Trade Signals
+2025-08-10 20:25:08,740 - INFO - [allshop] Вийшов з каналу: GARY GOLD TRADER
+2025-08-10 20:25:08,816 - INFO - [allshop] Вийшов з каналу: SYNTHETICX SIGNALS
+2025-08-10 20:25:08,895 - INFO - [allshop] Вийшов з каналу: Btcusd Xauusd Trading Signals🌎🇺🇸
+2025-08-10 20:25:08,971 - INFO - [allshop] Вийшов з каналу: 𝐆𝐋𝐎𝐁𝐀𝐋 𝐗 𝐀𝐂𝐀𝐃𝐄𝐌𝐘 ACCOUNT MANAGEMENT SERVICE 📊
+2025-08-10 20:25:09,045 - INFO - [allshop] Вийшов з каналу: Tabriklarim_izxorlarim 🥳 💐❤️
+2025-08-10 20:25:09,129 - INFO - [allshop] Вийшов з каналу: STARDROPE FOREX SIGNALS
+2025-08-10 20:25:09,205 - INFO - [allshop] Вийшов з каналу: ForexSignals.io
+2025-08-10 20:25:09,284 - INFO - [allshop] Вийшов з каналу: 📈 João Pires Invest
+2025-08-10 20:25:09,361 - INFO - [allshop] Вийшов з каналу: ForexSignals.io 🇬🇧
+2025-08-10 20:25:09,447 - INFO - [allshop] Вийшов з каналу: TRADING 212 PIP SIGNALS
+2025-08-10 20:25:09,533 - INFO - [allshop] Вийшов з каналу: US CRYPTO LEAKS
+2025-08-10 20:25:09,619 - INFO - [allshop] Вийшов з каналу: FREE SIGNALS FOREX
+2025-08-10 20:25:09,696 - INFO - [allshop] Вийшов з каналу: NASDAQ GOLD US30 SIGNALS
+2025-08-10 20:25:09,773 - INFO - [allshop] Вийшов з каналу: 𝑩𝑰𝑵𝑨𝑵𝑪𝑬 𝑴𝑨𝑹𝑲𝑬𝑻 𝑭𝑬𝑨𝑻𝑼𝑹𝑬𝑺 𝑺𝑰𝑮𝑵𝑨𝑳𝑺
+2025-08-10 20:25:09,851 - INFO - [allshop] Вийшов з каналу: GOLD EMPIRE
+2025-08-10 20:25:09,938 - INFO - [allshop] Вийшов з каналу: KELVIN GOLD MASTER ⭕️
+2025-08-10 20:25:10,048 - INFO - [allshop] Вийшов з каналу: GARY GOLD TRADER
+2025-08-10 20:25:10,146 - INFO - [allshop] Вийшов з каналу: Bukhari Forex Academy
+2025-08-10 20:25:10,270 - INFO - [allshop] Вийшов з каналу: Top Gold Trading School
+2025-08-10 20:25:10,398 - INFO - [allshop] Вийшов з каналу: Octa Forex Signals Free
+2025-08-10 20:25:10,494 - INFO - [allshop] Вийшов з каналу: Belajar crypto
+2025-08-10 20:25:10,619 - INFO - [allshop] Вийшов з каналу: FOREX GLOBAL SIGNALS
+2025-08-10 20:25:10,727 - INFO - [allshop] Вийшов з каналу: VIP 99% ACCURATE SIGNALS
+2025-08-10 20:25:10,829 - INFO - [allshop] Вийшов з каналу: 🥳Best Deals 🥳
+2025-08-10 20:25:10,909 - INFO - [allshop] Вийшов з каналу: Coin Bureau Insider Free Crypto & Forex Signals
+2025-08-10 20:25:10,989 - INFO - [allshop] Вийшов з каналу: 💄💄Jiĝachi optom parfumeriya 💄💄
+2025-08-10 20:25:11,069 - INFO - [allshop] Вийшов з каналу: XAUUSD PIPS SCALPER
+2025-08-10 20:25:11,150 - INFO - [allshop] Вийшов з каналу: MYC SIGNALS
+2025-08-10 20:25:11,228 - INFO - [allshop] Вийшов з каналу: 𓄂𝐐𝐔𝐄𝐄𝐍 ™𝟐𝟎𝐤 𝐜𝐡𝐚𝐧𝐧𝐞𝐥 𝐛𝐚𝐧
+2025-08-10 20:25:11,303 - INFO - [allshop] Вийшов з каналу: Hareg Media
+2025-08-10 20:25:11,403 - INFO - [allshop] Вийшов з каналу: TradeHub FX📈
+2025-08-10 20:25:11,477 - INFO - [allshop] Вийшов з каналу: فن برتر کشتی
+2025-08-10 20:25:11,553 - INFO - [allshop] Вийшов з каналу: Achik Trader T20
+2025-08-10 20:25:11,630 - INFO - [allshop] Вийшов з каналу: GOLD KILLER 1000PIPS
+2025-08-10 20:25:11,705 - INFO - [allshop] Вийшов з каналу: Arsha Capital Fokus Flip
+2025-08-10 20:25:11,780 - INFO - [allshop] Вийшов з каналу: Trading Cartel Scalping
+2025-08-10 20:25:11,854 - INFO - [allshop] Вийшов з каналу: TRADING VIEW FX SIGNALS (FREE)
+2025-08-10 20:25:11,936 - INFO - [allshop] Вийшов з каналу: TRADING CARTEL OFFICIAL
+2025-08-10 20:25:12,012 - INFO - [allshop] Вийшов з каналу: The Daily Traders💯
+2025-08-10 20:25:12,092 - INFO - [allshop] Вийшов з каналу: PipsPeakSignals
+2025-08-10 20:25:12,174 - INFO - [allshop] Вийшов з каналу: Elite Forex Traders ®
+2025-08-10 20:25:12,273 - INFO - [allshop] Вийшов з каналу: 💯 99% FX SCALPING - FOREX & GOLD SCALPING
+2025-08-10 20:25:12,348 - INFO - [allshop] Вийшов з каналу: Trading Cartel Scalping
+2025-08-10 20:25:12,420 - INFO - [allshop] Вийшов з каналу: ANKIT GOLD MASTER
+2025-08-10 20:25:12,499 - INFO - [allshop] Вийшов з каналу: Bitorex Signals
+2025-08-10 20:25:12,573 - INFO - [allshop] Вийшов з каналу: Forex Expert Management$
+2025-08-10 20:25:12,657 - INFO - [allshop] Вийшов з каналу: Neider Rivera Trader
+2025-08-10 20:25:12,740 - INFO - [allshop] Вийшов з каналу: KSA CRYPTO CALLS
+2025-08-10 20:25:12,835 - INFO - [allshop] Вийшов з каналу: Linkedln Renting and Learning
+2025-08-10 20:25:12,911 - INFO - [allshop] Вийшов з каналу: Forex.Doc by San Shone
+2025-08-10 20:25:12,997 - INFO - [allshop] Вийшов з каналу: Yarimi University
+2025-08-10 20:25:13,073 - INFO - [allshop] Вийшов з каналу: FX GOAT TRADING (signals free )™
+2025-08-10 20:25:13,155 - INFO - [allshop] Вийшов з каналу: Kharitonov FX Trading (EN)
+2025-08-10 20:25:13,233 - INFO - [allshop] Вийшов з каналу: FOREX FURY EA ROBOT 📈
+2025-08-10 20:25:13,324 - INFO - [allshop] Вийшов з каналу: Jenny Trades Hub
+2025-08-10 20:25:13,427 - INFO - [allshop] Вийшов з каналу: WINNERS GOLDEN PIPS️️🏆
+2025-08-10 20:25:13,517 - INFO - [allshop] Вийшов з каналу: GARY GOLD TRADER
+2025-08-10 20:25:13,599 - INFO - [allshop] Вийшов з каналу: TRADE LIKE MALIKA
+2025-08-10 20:25:13,679 - INFO - [allshop] Вийшов з каналу: TRADE LIKE MALIKA
+2025-08-10 20:25:13,764 - INFO - [allshop] Вийшов з каналу: ABUJA ZONE FULLMARGIN
+2025-08-10 20:25:13,839 - INFO - [allshop] Вийшов з каналу: JACK | DAY TRADING
+2025-08-10 20:25:13,922 - INFO - [allshop] Вийшов з каналу: Assets EmpireX
+2025-08-10 20:25:13,998 - INFO - [allshop] Вийшов з каналу: کاریابی اکبر - هرات
+2025-08-10 20:25:14,074 - INFO - [allshop] Вийшов з каналу: FBS Analytics
+2025-08-10 20:25:14,158 - INFO - [allshop] Вийшов з каналу: GOLD KILLER SCALPING
+2025-08-10 20:25:14,236 - INFO - [allshop] Вийшов з каналу: META TRADER 4&5 FOREX SIGNALS
+2025-08-10 20:25:14,312 - INFO - [allshop] Вийшов з каналу: GOLD FOREX SIGNALS
+2025-08-10 20:25:14,405 - INFO - [allshop] Вийшов з каналу: 𝐌𝐚𝐬𝐭𝐞𝐫 𝐃𝐚𝐫𝐫𝐞𝐧 𝐅𝐗
+2025-08-10 20:25:14,495 - INFO - [allshop] Вийшов з каналу: Evelyn Morgan | Options Trading
+2025-08-10 20:25:14,577 - INFO - [allshop] Вийшов з каналу: Kelvin Gold Master
+2025-08-10 20:25:14,653 - INFO - [allshop] Вийшов з каналу: NOVATRADES 💎
+2025-08-10 20:25:14,726 - INFO - [allshop] Вийшов з каналу: 🎮GAMEON PSN🎮
+2025-08-10 20:25:14,807 - INFO - [allshop] Вийшов з каналу: A1 TRADING /Forex & Futures
+2025-08-10 20:25:14,881 - INFO - [allshop] Вийшов з каналу: Tori Trades
+2025-08-10 20:25:14,959 - INFO - [allshop] Вийшов з каналу: Craig Percoco Signals
+2025-08-10 20:25:15,091 - INFO - [allshop] Вийшов з каналу: وام فوری بدون ضامن(بانک مرکزی)/ سرمایه گذاری
+2025-08-10 20:25:15,179 - INFO - [allshop] Вийшов з каналу: ANUU TECH SOLUTION
+2025-08-10 20:25:15,251 - INFO - [allshop] Вийшов з каналу: DustBag Calls
+2025-08-10 20:25:15,333 - INFO - [allshop] Вийшов з каналу: Philip DeFranco FX
+2025-08-10 20:25:15,459 - INFO - [allshop] Вийшов з каналу: 🇬🇧 UK40 APEX AXIS OFFICIAL 🇬🇧
+2025-08-10 20:25:15,549 - INFO - [allshop] Вийшов з каналу: Andres Garzaa
+2025-08-10 20:25:15,625 - INFO - [allshop] Вийшов з каналу: Xm forex trading signals TM
+2025-08-10 20:25:15,702 - INFO - [allshop] Вийшов з каналу: GOLD AMAZING SIGNAL ©📈📉
+2025-08-10 20:25:15,787 - INFO - [allshop] Вийшов з каналу: Gold Trader Mo🤴(new)
+2025-08-10 20:25:15,866 - INFO - [allshop] Вийшов з каналу: CRIPTO 🧠 por Bernardo Pascowitch [OFICIAL]
+2025-08-10 20:25:15,940 - INFO - [allshop] Вийшов з каналу: CAPITAL TRADING ®️
+2025-08-10 20:25:16,018 - INFO - [allshop] Вийшов з каналу: Javi Linares
+2025-08-10 20:25:16,100 - INFO - [allshop] Вийшов з каналу: ENRIQUE MORIS - Información
+2025-08-10 20:25:16,184 - INFO - [allshop] Вийшов з каналу: BEULAHKUM CONCEPTS
+2025-08-10 20:25:16,270 - INFO - [allshop] Вийшов з каналу: GARY GOLD LEGACY
+2025-08-10 20:25:16,365 - INFO - [allshop] Вийшов з каналу: Forex Pips Grabber
+2025-08-10 20:25:16,481 - INFO - [allshop] Вийшов з каналу: 🇪🇹TIPSWAYBET
+2025-08-10 20:25:16,576 - INFO - [allshop] Вийшов з каналу: Arvin Mobile
+2025-08-10 20:25:16,681 - INFO - [allshop] Вийшов з каналу: The Trading Geek
+2025-08-10 20:25:16,795 - INFO - [allshop] Вийшов з каналу: ELITE FOREX SCALPER
+2025-08-10 20:25:16,915 - INFO - [allshop] Вийшов з каналу: DUBAI GOLD SCALPERS CLUB
+2025-08-10 20:25:17,019 - INFO - [allshop] Вийшов з каналу: KNIGHTS OF GOLD AND FOREX ANALYSIS
+2025-08-10 20:25:17,143 - INFO - [allshop] Вийшов з каналу: Mamba Forex signals
+2025-08-10 20:25:17,279 - INFO - [allshop] Вийшов з каналу: Vollybal
+2025-08-10 20:25:17,407 - INFO - [allshop] Вийшов з каналу: امید شاهمرادی💎🦅
+2025-08-10 20:25:17,561 - INFO - [allshop] Вийшов з каналу: کانال آهنگ کوردی
+2025-08-10 20:25:17,734 - INFO - [allshop] Вийшов з каналу: آهنگ فارسی
+2025-08-10 20:25:17,884 - INFO - [allshop] Вийшов з каналу: CHANNSANKARAN TIPS
+2025-08-10 20:25:18,042 - INFO - [allshop] Вийшов з каналу: BlackSheepsOnEarth
+2025-08-10 20:25:18,205 - INFO - [allshop] Вийшов з каналу: Zenpn
+2025-08-10 20:25:18,366 - INFO - [allshop] Вийшов з каналу: Goldsignal.io
+2025-08-10 20:25:18,563 - INFO - [allshop] Вийшов з каналу: META5 TRADE📈
+2025-08-10 20:25:18,719 - INFO - [allshop] Вийшов з каналу: META5 EXCLUSIVE TRADE
+2025-08-10 20:25:18,889 - INFO - [allshop] Вийшов з каналу: Exness Forex Signals
+2025-08-10 20:25:19,043 - INFO - [allshop] Вийшов з каналу: Rajabanks
+2025-08-10 20:25:19,169 - INFO - [allshop] Вийшов з каналу: Fxalexg
+2025-08-10 20:25:19,316 - INFO - [allshop] Вийшов з каналу: Nourtrades
+2025-08-10 20:25:19,442 - INFO - [allshop] Вийшов з каналу: Ben Gold Trader
+2025-08-10 20:25:19,553 - INFO - [allshop] Вийшов з каналу: RLinda Trading
+2025-08-10 20:25:19,664 - INFO - [allshop] Вийшов з каналу: Aj currency
+2025-08-10 20:25:19,756 - INFO - [allshop] Вийшов з каналу: Jduntrades
+2025-08-10 20:25:19,878 - INFO - [allshop] Вийшов з каналу: DTI | Lamboraul 💎
+2025-08-10 20:25:20,103 - INFO - [allshop] Вийшов з каналу: 𝐁𝐓𝐂𝐔𝐒𝐃 𝐄𝐓𝐇𝐔𝐒𝐃 𝐆𝐁𝐏𝐉𝐏𝐘 𝐔𝐒𝐃𝐉𝐏𝐘 𝐔𝐒𝟑𝟎
+2025-08-10 20:25:20,261 - INFO - [allshop] Вийшов з каналу: 🇺🇸𝗨𝗦𝟯𝟬 𝗗𝗢𝗪 𝗝𝗢𝗡𝗘𝗦 𝗦𝗜𝗚𝗡𝗔𝗟𝗦🇺🇸
+2025-08-10 20:25:20,417 - INFO - [allshop] Вийшов з каналу: Tradezella
+2025-08-10 20:25:20,545 - INFO - [allshop] Вийшов з каналу: Umar Ashraf
+2025-08-10 20:25:20,631 - INFO - [allshop] Вийшов з каналу: Eaconomy signals
+2025-08-10 20:25:20,709 - INFO - [allshop] Вийшов з каналу: 𝖦𝖠𝖱𝖸 𝖦𝖮𝖫𝖣 𝖫𝖤𝖦𝖠𝖢𝖸
+2025-08-10 20:25:20,799 - INFO - [allshop] Вийшов з каналу: META TRADER 5 SIGNAL📊🎖
+2025-08-10 20:25:20,913 - INFO - [allshop] Вийшов з каналу: Cryptotoy
+2025-08-10 20:25:21,015 - INFO - [allshop] Вийшов з каналу: CHEATKOTT - Your Daily News
+2025-08-10 20:25:21,105 - INFO - [allshop] Вийшов з каналу: Funny 😂 kulgili 🤣
+2025-08-10 20:25:21,189 - INFO - [allshop] Вийшов з каналу: 𝐗-𝐌𝐞𝐧 𝐅𝐨𝐫𝐞𝐱 𝐔𝐠𝐚𝐧𝐝𝐚 🇺🇬
+2025-08-10 20:25:21,276 - INFO - [allshop] Вийшов з каналу: Jeet Fans Club – Official Page
+2025-08-10 20:25:21,368 - INFO - [allshop] Вийшов з каналу: Alex Friedman | Crypto Signals
+2025-08-10 20:25:21,497 - INFO - [allshop] Вийшов з каналу: GARY GOLD LEGACY
+2025-08-10 20:25:21,645 - INFO - [allshop] Вийшов з каналу: ATy Gold and BTC
+2025-08-10 20:25:21,762 - INFO - [allshop] Вийшов з каналу: FXPIPSKILLER
+2025-08-10 20:25:21,856 - INFO - [allshop] Вийшов з каналу: BEST FOREX GOLD SIGNALS🎗️
+2025-08-10 20:25:21,948 - INFO - [allshop] Вийшов з каналу: Binance Spot & futuRes Signals®️
+2025-08-10 20:25:22,024 - INFO - [allshop] Вийшов з каналу: BTCUSD GOLD XUAUSD SIGNALS
+2025-08-10 20:25:22,101 - INFO - [allshop] Вийшов з каналу: HABBY fOREX ACAdEMy
+2025-08-10 20:25:22,176 - INFO - [allshop] Вийшов з каналу: FX HUNTER’S KAWUMBI CHART MASTERY✍️
+2025-08-10 20:25:22,256 - INFO - [allshop] Вийшов з каналу: DiegoVtrader📈
+2025-08-10 20:25:22,332 - INFO - [allshop] Вийшов з каналу: 𝐓𝐑𝐀𝐃𝐄𝐖𝐈𝐒𝐄 𝐅𝐎𝐑𝐄𝐗 📊
+2025-08-10 20:25:22,423 - INFO - [allshop] Вийшов з каналу: Stonks FX 🇪🇺🇦🇺
+2025-08-10 20:25:22,501 - INFO - [allshop] Вийшов з каналу: ☾♱𝖆𝖘𝖍𝖇𝖔𝖗𝖓♱
+2025-08-10 20:25:22,578 - INFO - [allshop] Вийшов з каналу: CALLISTO FX
+2025-08-10 20:25:22,667 - INFO - [allshop] Вийшов з каналу: ARRTRADE UMUM (NEW CH)
+2025-08-10 20:25:22,759 - INFO - [allshop] Вийшов з каналу: Trading Por AlexTrader
+2025-08-10 20:25:22,834 - INFO - [allshop] Вийшов з каналу: RUDY BANK INDICATOR
+2025-08-10 20:25:22,911 - INFO - [allshop] Вийшов з каналу: FX_SNIPERBOT02
+2025-08-10 20:25:22,989 - INFO - [allshop] Вийшов з каналу: سەکۆی میدیای یەکێتی
+2025-08-10 20:25:23,087 - INFO - [allshop] Вийшов з каналу: شرکت خدمات پولی ( یعقوبی )
+2025-08-10 20:25:23,168 - INFO - [allshop] Вийшов з каналу: THE FOREX COMPLEX
+2025-08-10 20:25:23,242 - INFO - [allshop] Вийшов з каналу: PLUTO FX SIGNALS
+2025-08-10 20:25:23,315 - INFO - [allshop] Вийшов з каналу: S9 SCALPING TRADE.
+2025-08-10 20:25:23,409 - INFO - [allshop] Вийшов з каналу: The Trading Geek
+2025-08-10 20:25:23,502 - INFO - [allshop] Вийшов з каналу: The Trading Geek
+2025-08-10 20:25:23,612 - INFO - [allshop] Вийшов з каналу: MAHA GAMES🇮🇳🇮🇳🇮🇳
+2025-08-10 20:25:23,725 - INFO - [allshop] Вийшов з каналу: VictoryPips FX 🚀 official
+2025-08-10 20:25:23,858 - INFO - [allshop] Вийшов з каналу: [TP] MAFIA TRADING PRO
+2025-08-10 20:25:23,984 - INFO - [allshop] Вийшов з каналу: GOLD DADDY HENRY
+2025-08-10 20:25:24,155 - INFO - [allshop] Вийшов з каналу: ICT TRADERS CHANNAL
+2025-08-10 20:25:24,284 - INFO - [allshop] Вийшов з каналу: JKY | TRADEZ | 📈
+2025-08-10 20:25:24,419 - INFO - [allshop] Вийшов з каналу: Crypto roar...
+2025-08-10 20:25:24,541 - INFO - [allshop] Вийшов з каналу: SKY EXCHANGE CRYPTO
+2025-08-10 20:25:24,658 - INFO - [allshop] Вийшов з каналу: TMA OFFICIAL®
+2025-08-10 20:25:24,771 - INFO - [allshop] Вийшов з каналу: CAPO KAKI PROFIT
+2025-08-10 20:25:24,895 - INFO - [allshop] Вийшов з каналу: R.K DKWIN PREDICTOR 100%
+2025-08-10 20:25:25,016 - INFO - [allshop] Вийшов з каналу: Alex Gold Killer
+2025-08-10 20:25:25,117 - INFO - [allshop] Вийшов з каналу: Crypto Insight
+2025-08-10 20:25:25,240 - INFO - [allshop] Вийшов з каналу: XNESS AOREX USDT
+2025-08-10 20:25:25,370 - INFO - [allshop] Вийшов з каналу: TRADE POOL OFFICIAL CHAT
+2025-08-10 20:25:25,498 - INFO - [allshop] Вийшов з каналу: MambaFx Trading
+2025-08-10 20:25:25,632 - INFO - [allshop] Вийшов з каналу: FXStreet Forex Signals
+2025-08-10 20:25:25,764 - INFO - [allshop] Вийшов з каналу: XAUUSD GOLD INSIDER
+2025-08-10 20:25:25,902 - INFO - [allshop] Вийшов з каналу: KOJOFOREX COMMUNITY 📈📉
+2025-08-10 20:25:26,076 - INFO - [allshop] Вийшов з каналу: Premier بالعربي | Pro Trading Signals
+2025-08-10 20:25:26,261 - INFO - [allshop] Вийшов з каналу: Indicadores NinjaTrader 8 Gratuitos 📈📊📉
+2025-08-10 20:25:26,488 - INFO - [allshop] Вийшов з каналу: XAUUD SINGNAL EXPERT
+2025-08-10 20:25:26,743 - INFO - [allshop] Вийшов з каналу: XAUUSD PIPS KILLER 🔥
+2025-08-10 20:25:26,968 - INFO - [allshop] Вийшов з каналу: USOIL/CRUDE OIL SIGNALS(free)
+2025-08-10 20:25:27,143 - INFO - [allshop] Вийшов з каналу: AHSIN FX
+2025-08-10 20:25:27,322 - INFO - [allshop] Вийшов з каналу: 𝖫𝖾𝗀𝖺𝖼𝗒 𝖯𝗋𝗈 𝖳𝗋𝖺𝖽𝖾𝗋𝗌 FX
+2025-08-10 20:25:27,516 - INFO - [allshop] Вийшов з каналу: GTA FX 🌐
+2025-08-10 20:25:27,656 - INFO - [allshop] Вийшов з каналу: Forex GDP - Free Signals
+2025-08-10 20:25:27,765 - INFO - [allshop] Вийшов з каналу: 𝑴𝒐𝒐𝒏𝑮𝒐𝒅𝒅𝒆𝒔𝒔
+2025-08-10 20:25:27,835 - INFO - [allshop] Вийшов з каналу: MILLIONAIRE FOREX TRADER'S
+2025-08-10 20:25:27,918 - INFO - [allshop] Вийшов з каналу: Forex Place Signals
+2025-08-10 20:25:27,992 - INFO - [allshop] Вийшов з каналу: چشم انداز فاز10پردیس (کوی الهیه)💰💵🏫
+2025-08-10 20:25:28,072 - INFO - [allshop] Вийшов з каналу: Kharitonov Fx Trading (EN)
+2025-08-10 20:25:28,168 - INFO - [allshop] Вийшов з каналу: AIPhaRobot
+2025-08-10 20:25:28,247 - INFO - [allshop] Вийшов з каналу: USOIL TRADING SIGNAL ®
+2025-08-10 20:25:28,327 - INFO - [allshop] Вийшов з каналу: 𝗙𝗢𝗥𝗘𝗫 𝗙𝗨𝗥𝗬 𝗘𝗔 𝗥𝗢𝗕𝗢𝗧 📈
+2025-08-10 20:25:28,414 - INFO - [allshop] Вийшов з каналу: AKASH-X BITCOIN/BINARY TRADING PLATFORM 📊📈📉
+2025-08-10 20:25:28,491 - INFO - [allshop] Вийшов з каналу: Class - Trading gold 🎯 🏆
+2025-08-10 20:25:28,567 - INFO - [allshop] Вийшов з каналу: Broker Killers Official
+2025-08-10 20:25:28,649 - INFO - [allshop] Вийшов з каналу: BRB FX
+2025-08-10 20:25:28,723 - INFO - [allshop] Вийшов з каналу: (GOLD) إشارات فوركس عربية مجانية
+2025-08-10 20:25:28,799 - INFO - [allshop] Вийшов з каналу: Forex Hepa
+2025-08-10 20:25:28,883 - INFO - [allshop] Вийшов з каналу: آهنگ کرمانشاهی🎵
+2025-08-10 20:25:28,961 - INFO - [allshop] Вийшов з каналу: 𝐌𝐫 𝐂𝐡𝐞𝐫𝐫𝐲 𝐆𝐨𝐥𝐝 𝐒𝐢𝐠𝐧𝐚𝐥𝐬
+2025-08-10 20:25:29,035 - INFO - [allshop] Вийшов з каналу: 𝙑𝙖𝙣𝙘𝙚 𝙁𝙓
+2025-08-10 20:25:29,112 - INFO - [allshop] Вийшов з каналу: ازدواج موقت و صیغه حلال
+2025-08-10 20:25:29,186 - INFO - [allshop] Вийшов з каналу: The Trading Geek
+2025-08-10 20:25:29,266 - INFO - [allshop] Вийшов з каналу: Crypto Exchange Development 🇨🇵🇳🇦🇨🇬
+2025-08-10 20:25:29,344 - INFO - [allshop] Вийшов з каналу: 𝗛𝗔𝗕𝗕𝗬 𝗙𝗢𝗥𝗘𝗫 𝗔𝗖𝗔𝗗𝗘𝗠𝗬 📈
+2025-08-10 20:25:29,424 - INFO - [allshop] Вийшов з каналу: 𝗠 𝗢 𝗡 𝗞 𝗜
+2025-08-10 20:25:29,504 - INFO - [allshop] Вийшов з каналу: Inspired Analyst
+2025-08-10 20:25:29,578 - INFO - [allshop] Вийшов з каналу: 𝑻𝑯𝑬 𝑮𝑯𝑶𝑺𝑻 MENTOR
+2025-08-10 20:25:29,650 - INFO - [allshop] Вийшов з каналу: DOCTOR PIPS OFFICIAL
+2025-08-10 20:25:29,726 - INFO - [allshop] Вийшов з каналу: ALIFF THE TRADER
+2025-08-10 20:25:29,800 - INFO - [allshop] Вийшов з каналу: شیک شو (همدان)
+2025-08-10 20:25:29,922 - INFO - [allshop] Вийшов з каналу: Lewis Kelly Forex Signals
+2025-08-10 20:25:29,997 - INFO - [allshop] Вийшов з каналу: AS Trading - Crypto
+2025-08-10 20:25:30,070 - INFO - [allshop] Вийшов з каналу: ALANO GOLD FREE SIGNALS
+2025-08-10 20:25:30,147 - INFO - [allshop] Вийшов з каналу: Global Fx Insights
+2025-08-10 20:25:30,223 - INFO - [allshop] Вийшов з каналу: GoldTeam TRADING 🏆
+2025-08-10 20:25:30,302 - INFO - [allshop] Вийшов з каналу: Sureshot FX 🎯
+2025-08-10 20:25:30,311 - INFO - Got difference for account updates
+2025-08-10 20:25:30,375 - INFO - [allshop] Вийшов з каналу: Blum: All Crypto – One App
+2025-08-10 20:25:30,459 - INFO - [allshop] Вийшов з каналу: UK ALPARI TRADERS (OFFICIAL)®
+2025-08-10 20:25:30,533 - INFO - [allshop] Вийшов з каналу: ANN Zerofloat 🇵🇸
+2025-08-10 20:25:30,606 - INFO - [allshop] Вийшов з каналу: Ralph Wiggans FREE BETS⚽
+2025-08-10 20:25:30,685 - INFO - [allshop] Вийшов з каналу: Forexpipgain📈💸
+2025-08-10 20:25:30,759 - INFO - [allshop] Вийшов з каналу: JASON NOAH FX
+2025-08-10 20:25:30,840 - INFO - [allshop] Вийшов з каналу: FXIFY
+2025-08-10 20:25:30,924 - INFO - [allshop] Вийшов з каналу: Julio Immigrationtvv
+2025-08-10 20:25:31,001 - INFO - [allshop] Вийшов з каналу: работы в Фергане
+2025-08-10 20:25:31,074 - INFO - [allshop] Вийшов з каналу: Tiago Goetten - TELEGRAM OFICIAL
+2025-08-10 20:25:31,148 - INFO - [allshop] Вийшов з каналу: FX Open Forex Signals (FREE)
+2025-08-10 20:25:31,224 - INFO - [allshop] Вийшов з каналу: The Meme Times
+2025-08-10 20:25:31,301 - INFO - [allshop] Вийшов з каналу: 𝗣𝗖𝗡𝗘𝗦𝗧𝗨𝗭 🖥
+2025-08-10 20:25:31,387 - INFO - [allshop] Вийшов з каналу: PEPPERSTONE FX SIGNALS™
+2025-08-10 20:25:31,473 - INFO - [allshop] Вийшов з каналу: Hot Forex Signals (FREE)
+2025-08-10 20:25:31,598 - INFO - [allshop] Вийшов з каналу: FOREX LEAGUE TRADING AND INVESTMENT
+2025-08-10 20:25:31,679 - INFO - [allshop] Вийшов з каналу: Crypto Capo TG
+2025-08-10 20:25:31,754 - INFO - [allshop] Вийшов з каналу: کد تخفیف
+2025-08-10 20:25:31,828 - INFO - [allshop] Вийшов з каналу: v2ray
+2025-08-10 20:25:31,914 - INFO - [allshop] Вийшов з каналу: SAVAGE FX FREE COMMUNITY
+2025-08-10 20:25:31,988 - INFO - [allshop] Вийшов з каналу: NSTrades
+2025-08-10 20:25:32,066 - INFO - [allshop] Вийшов з каналу: AD_FX
+2025-08-10 20:25:32,138 - INFO - [allshop] Вийшов з каналу: GARY GOLD LEGACY
+2025-08-10 20:25:32,215 - INFO - [allshop] Вийшов з каналу: GK GOLD KINGDOM ®
+2025-08-10 20:25:32,301 - INFO - [allshop] Вийшов з каналу: FX XAUUSD GOLD SIGNALS
+2025-08-10 20:25:32,378 - INFO - [allshop] Вийшов з каналу: JEN'S Trading Journal
+2025-08-10 20:25:32,497 - INFO - [allshop] Вийшов з каналу: Pine Trades Free Signals
+2025-08-10 20:25:32,571 - INFO - [allshop] Вийшов з каналу: IC FX market
+2025-08-10 20:25:32,645 - INFO - [allshop] Вийшов з каналу: نکات و اصطلاحات حقوقی
+2025-08-10 20:25:32,724 - INFO - [allshop] Вийшов з каналу: Kelvin Gold FX ™️
+2025-08-10 20:25:32,799 - INFO - [allshop] Вийшов з каналу: Bybit ®️(Future/Spot)
+2025-08-10 20:25:32,876 - INFO - [allshop] Вийшов з каналу: (𝐌𝐘𝐂𝐇𝐀𝐋) 𝐆𝐎𝐋𝐃 𝐊𝐈𝐋𝐋𝐄𝐑
+2025-08-10 20:25:32,952 - INFO - [allshop] Вийшов з каналу: Turbo Traders International ⚡️
+2025-08-10 20:25:33,032 - INFO - [allshop] Вийшов з каналу: جعل کارنامه کنکور / امتحان نهایی / ادیت کارنامه / فتوشاپ / جعل اسناد / نوبیتکس / جعل اسناد کارنامه جعلی
+2025-08-10 20:25:33,108 - INFO - [allshop] Вийшов з каналу: USH COMMUNITY OF TRADERS📊
+2025-08-10 20:25:33,186 - INFO - [allshop] Вийшов з каналу: Goldex Al Channel
+2025-08-10 20:25:33,258 - INFO - [allshop] Вийшов з каналу: خبير الأوبشن (أبو ديما)
+2025-08-10 20:25:33,347 - INFO - [allshop] Вийшов з каналу: S|N
+2025-08-10 20:25:33,426 - INFO - [allshop] Вийшов з каналу: MyFlashTrading
+2025-08-10 20:25:33,506 - INFO - [allshop] Вийшов з каналу: United Kings™ Signals!
+2025-08-10 20:25:33,586 - INFO - [allshop] Вийшов з каналу: GARY GOLD LEGACY
+2025-08-10 20:25:33,662 - INFO - [allshop] Вийшов з каналу: 💠 Sure Shot Forex 💠
+2025-08-10 20:25:33,734 - INFO - [allshop] Вийшов з каналу: Ben, Gold Trader
+2025-08-10 20:25:33,812 - INFO - [allshop] Вийшов з каналу: CAPO KAKI PROFIT
+2025-08-10 20:25:33,892 - INFO - [allshop] Вийшов з каналу: 𝐗𝐌 𝐅𝐎𝐑𝐄𝐗 𝐁𝐑𝐎𝐊𝐄𝐑
+2025-08-10 20:25:33,969 - INFO - [allshop] Вийшов з каналу: 𝟙𝟘𝟘𝟘𝕡𝕚𝕡 𝔹𝕌𝕀𝕃𝔻𝔼ℝ
+2025-08-10 20:25:34,043 - INFO - [allshop] Вийшов з каналу: ADAM ANALYST 📊
+2025-08-10 20:25:34,117 - INFO - [allshop] Вийшов з каналу: cTrader Trading Platform
+2025-08-10 20:25:34,201 - INFO - [allshop] Вийшов з каналу: فروشگاه محصولات جنسی درجه 1
+2025-08-10 20:25:34,277 - INFO - [allshop] Вийшов з каналу: 👩🏻‍💻Hellena Trade Forecasts & Signals
+2025-08-10 20:25:34,351 - INFO - [allshop] Вийшов з каналу: Fixed Master Tips️️
+2025-08-10 20:25:34,433 - INFO - [allshop] Вийшов з каналу: علی احمدیانی💎
+2025-08-10 20:25:34,509 - INFO - [allshop] Вийшов з каналу: آوات بوکانی♥️💣
+2025-08-10 20:25:34,583 - INFO - [allshop] Вийшов з каналу: Ҳамдам Аллаёр👉👉👉Ижодимга йўл!
+2025-08-10 20:25:34,659 - INFO - [allshop] Вийшов з каналу: كابوس⚡تسريب🥷 [ الرسمية ]
+2025-08-10 20:25:34,737 - INFO - [allshop] Вийшов з каналу: زینب صفدری | روانشناسی
+2025-08-10 20:25:34,815 - INFO - [allshop] Вийшов з каналу: 19like
+2025-08-10 20:25:34,920 - INFO - [allshop] Вийшов з каналу: CasinoRoots/LiveStyle
+2025-08-10 20:25:35,031 - INFO - [allshop] Вийшов з каналу: Membersgram - Boost Telegram Channel & Group
+2025-08-10 20:25:35,170 - INFO - [allshop] Вийшов з каналу: Bexchange 💸💰
+2025-08-10 20:25:35,330 - INFO - [allshop] Вийшов з каналу: የኢትዮጵያ ፓስፖርት
+2025-08-10 20:25:35,516 - INFO - [allshop] Вийшов з каналу: TRADEPEX
+2025-08-10 20:25:35,651 - INFO - [allshop] Вийшов з каналу: TRADEPEK
+2025-08-10 20:25:35,815 - INFO - [allshop] Вийшов з каналу: سیوان گاگلی
+2025-08-10 20:25:35,944 - INFO - [allshop] Вийшов з каналу: دیجی بنیامین/ Dj beni ریمیکس/پادکست
+2025-08-10 20:25:36,070 - INFO - [allshop] Вийшов з каналу: Xwaves call
+2025-08-10 20:25:36,150 - INFO - [allshop] Вийшов з каналу: Flight Tickets USA ✈️ 🛫 🛬
+2025-08-10 20:25:36,229 - INFO - [allshop] Вийшов з каналу: 🦋آرایشی‌مراقبتی‌هستی‌
+2025-08-10 20:25:36,329 - INFO - [allshop] Вийшов з каналу: 💕 𝐎𝐥𝐢𝐬_𝐎𝐫𝐳𝐮𝐥𝐚𝐫 💔
+2025-08-10 20:25:36,429 - INFO - [allshop] Вийшов з каналу: BradPitt Lovers
+2025-08-10 20:25:36,523 - INFO - [allshop] Вийшов з каналу: Severance Season 2
+2025-08-10 20:25:36,606 - INFO - [allshop] Вийшов з каналу: CoinMaster ®
+2025-08-10 20:25:36,688 - INFO - [allshop] Вийшов з каналу: virtual_number2024
+2025-08-10 20:25:36,767 - INFO - [allshop] Вийшов з каналу: INTERACTIVE BROKERS
+2025-08-10 20:25:36,855 - INFO - [allshop] Вийшов з каналу: CRYPTOSYSTEM
+2025-08-10 20:25:36,937 - INFO - [allshop] Вийшов з каналу: Tiznet|تیزنت
+2025-08-10 20:25:37,022 - INFO - [allshop] Вийшов з каналу: پارچه سرای آلان
+2025-08-10 20:25:37,116 - INFO - [allshop] Вийшов з каналу: Пььпь
+2025-08-10 20:25:37,194 - INFO - [allshop] Вийшов з каналу: DollarBank Academy
+2025-08-10 20:25:37,266 - INFO - [allshop] Вийшов з каналу: Ducat Protocol Announcements
+2025-08-10 20:25:37,352 - INFO - [allshop] Вийшов з каналу: BETPART
+2025-08-10 20:25:37,428 - INFO - [allshop] Вийшов з каналу: BETMART
+2025-08-10 20:25:37,514 - INFO - [allshop] Вийшов з каналу: RAVEN Signals Pro
+2025-08-10 20:25:37,590 - INFO - [allshop] Вийшов з каналу: Wolfx Signals
+2025-08-10 20:25:37,664 - INFO - [allshop] Вийшов з каналу: Forex GDP
+2025-08-10 20:25:37,746 - INFO - [allshop] Вийшов з каналу: 🎧Pacnansky_Muzon🤤
+2025-08-10 20:25:37,824 - INFO - [allshop] Вийшов з каналу: Шаблони
+2025-08-10 20:25:37,824 - INFO - [allshop] Операція завершена: вийшов з 500 каналів, 0 груп, оброблено 508 всіх діалогів, помилок: 0
+2025-08-10 20:25:37,827 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-10 20:25:37,828 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-10 20:25:37,836 - INFO - [allshop] Бот зупинено
